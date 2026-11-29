@@ -727,21 +727,28 @@ def test_struck_period_is_not_next_year():
 
 def test_yuvent_and_public_blog_keep_direct_links():
     from collector.sources import open_sources as S
+    # 날짜를 고정하면 그날이 지나 마감 처리돼 테스트가 깨진다(11-28 수집 중단). 오늘 기준 상대 날짜로 쓴다.
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    pub = today - dt.timedelta(days=3)
+    end1 = today + dt.timedelta(days=10)
+    end2 = today + dt.timedelta(days=14)
+    pub_z = f"{pub.isoformat()}T01:00:00.000Z"
+    pub_k = f"{pub.isoformat()}T11:01:33+09:00"
     ev, why = S._yuvent_item({
         "id": "y1", "title": "구독자 경품 이벤트", "youtubeVideoId": "abc",
         "videoUrl": "https://www.youtube.com/watch?v=abc",
-        "description": "11월 27일까지 댓글 추첨. 응모 https://form.naver.com/response/AbC12",
-        "publishedAt": "2026-11-15T22:00:00.000Z", "endDate": None,
+        "description": f"{end1.month}월 {end1.day}일까지 댓글 추첨. 응모 https://form.naver.com/response/AbC12",
+        "publishedAt": pub_z, "endDate": None,
         "channel": {"name": "채널"},
     })
-    assert ev and ev["url"].endswith("v=abc") and ev["form_url"].endswith("/AbC12") and ev["end"] == "2026-11-27", why
-    entry = {"title": {"$t": "11월 30일 18시 마감｜국립중앙도서관 설문 이벤트｜커피 100명"},
-             "published": {"$t": "2026-11-15T11:01:33+09:00"},
+    assert ev and ev["url"].endswith("v=abc") and ev["form_url"].endswith("/AbC12") and ev["end"] == end1.isoformat(), why
+    entry = {"title": {"$t": f"{end2.month}월 {end2.day}일 18시 마감｜국립중앙도서관 설문 이벤트｜커피 100명"},
+             "published": {"$t": pub_k},
              "category": [{"term": "국립중앙도서관"}, {"term": "설문조사 이벤트"}],
              "link": [{"rel": "alternate", "href": "https://gonggongevent.blogspot.com/2026/11/x.html"}],
              "content": {"$t": '<a href="https://form.naver.com/response/Zz9">참여</a> <a href="https://www.youtube.com/watch?v=vid1">영상</a>'}}
     ev, why = S._gg_item(entry)
-    assert ev and ev["form_url"].endswith("/Zz9") and "youtube.com" in ev["url"] and ev["end"] == "2026-11-30" and ev["endTime"] == "18:00", why
+    assert ev and ev["form_url"].endswith("/Zz9") and "youtube.com" in ev["url"] and ev["end"] == end2.isoformat() and ev["endTime"] == "18:00", why
     ig = dict(entry, content={"$t": '<a href="https://www.instagram.com/nationallibraryofkorea/p/DfgGB3tRfCq/">원문</a>'})
     ev, why = S._gg_item(ig)
     assert ev and "/p/DfgGB3tRfCq" in ev["url"], why
