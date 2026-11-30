@@ -13314,6 +13314,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-f81b0660d1": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1156052",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-11-30",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-f88934b4b8": {
    "candidate_url": "https://www.mrblog.net/campaigns/1156421",
    "destination_checked": false,
@@ -37114,6 +37128,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-3aef252aab": {
+   "candidate_url": "https://www.youtube.com/watch?v=QSxvOizxfE0",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-11-30",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-3c3eeb4488": {
    "candidate_url": "https://www.youtube.com/watch?v=K9lfeYLgJFo",
    "destination_checked": false,
@@ -40812,6 +40840,20 @@
   },
   "yv-e0029a9ec8": {
    "candidate_url": "https://www.youtube.com/watch?v=xz2pnP85HfI",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-11-30",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-e013766b9f": {
+   "candidate_url": "https://www.youtube.com/watch?v=Zu6EIukqUG8",
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
@@ -73399,6 +73441,10 @@
   },
   "https://www.mrblog.net/campaigns/1156023": {
    "at": "2026-11-27",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1156052": {
+   "at": "2026-11-30",
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1156053": {
