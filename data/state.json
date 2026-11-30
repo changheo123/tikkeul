@@ -760,11 +760,13 @@
    "13304": "skip:유료 조건: 결제",
    "13305": "ck-5445196ebc",
    "13306": "ck-726f1b6364",
-   "13312": "ck-55b9502622"
+   "13312": "ck-55b9502622",
+   "13321": "ck-91e58e3bef",
+   "13322": "ck-716a46cd88"
   }
  },
  "eventhouse": {
-  "lastFull": 1795980316.285924,
+  "lastFull": 1796003717.139023,
   "prizeAllDone": true,
   "prizeFixDone": true
  },
@@ -993,6 +995,7 @@
    "307": "skip:이벤트 신호 없음",
    "308": "ek-3e0f83cc51",
    "31": "ek-632667547e",
+   "310": "ek-af53d4aa0b",
    "32": "ek-cb4e5208b4",
    "33": "ek-b6692ea5df",
    "34": "ek-f1f836cb4e",
@@ -1062,7 +1065,7 @@
   "https://vo.la/O5a6KCv": "https://m.blog.naver.com/ok_hira/224442524892"
  },
  "fails": {
-  "busan": 30,
+  "busan": 31,
   "contestkorea": 0,
   "danawa": 0,
   "eventhouse": 0,
@@ -1070,8 +1073,8 @@
   "events_kr": 0,
   "gangnam": 1,
   "gonggongevent": 0,
-  "korissue": 160,
-  "korissue_orgs": 158,
+  "korissue": 161,
+  "korissue_orgs": 159,
   "mohw": 0,
   "mrblog": 0,
   "reviewnote": 0,
@@ -5954,15 +5957,15 @@
  },
  "lastOk": {
   "busan": "2026-11-27T15:32:33+09:00",
-  "contestkorea": "2026-11-30T08:09:04+09:00",
-  "danawa": "2026-11-30T08:09:04+09:00",
-  "eventhouse": "2026-11-30T09:03:41+09:00",
+  "contestkorea": "2026-11-30T10:55:02+09:00",
+  "danawa": "2026-11-30T10:55:02+09:00",
+  "eventhouse": "2026-11-30T10:55:02+09:00",
   "eventhouse_search": "2026-11-30T09:03:41+09:00",
-  "events_kr": "2026-11-30T09:03:41+09:00",
+  "events_kr": "2026-11-30T10:55:02+09:00",
   "gonggongevent": "2026-11-30T09:03:41+09:00",
   "korissue": "2026-11-22T21:35:01+09:00",
   "korissue_orgs": "2026-11-22T23:22:53+09:00",
-  "mohw": "2026-11-30T09:03:41+09:00",
+  "mohw": "2026-11-30T10:55:02+09:00",
   "mrblog": "2026-11-30T09:03:41+09:00",
   "reviewnote": "2026-11-30T09:03:41+09:00",
   "sbs": "2026-11-30T09:03:41+09:00",
@@ -5972,20 +5975,20 @@
  },
  "lastRun": {
   "busan": "2026-11-27T15:32:33+09:00",
-  "contestkorea": "2026-11-30T08:09:04+09:00",
-  "danawa": "2026-11-30T08:09:04+09:00",
-  "eventhouse": "2026-11-30T09:03:41+09:00",
+  "contestkorea": "2026-11-30T10:55:02+09:00",
+  "danawa": "2026-11-30T10:55:02+09:00",
+  "eventhouse": "2026-11-30T10:55:02+09:00",
   "eventhouse_search": "2026-11-30T09:03:41+09:00",
-  "events_kr": "2026-11-30T09:03:41+09:00",
+  "events_kr": "2026-11-30T10:55:02+09:00",
   "gonggongevent": "2026-11-30T09:03:41+09:00",
   "korissue": "2026-11-22T21:35:01+09:00",
   "korissue_orgs": "2026-11-22T23:22:53+09:00",
-  "mohw": "2026-11-30T09:03:41+09:00",
+  "mohw": "2026-11-30T10:55:02+09:00",
   "mrblog": "2026-11-30T09:03:41+09:00",
-  "naver": "2026-11-30T08:09:04+09:00",
+  "naver": "2026-11-30T10:55:02+09:00",
   "reviewnote": "2026-11-30T09:03:41+09:00",
   "sbs": "2026-11-30T09:03:41+09:00",
-  "telegram": "2026-11-30T08:09:04+09:00",
+  "telegram": "2026-11-30T10:55:02+09:00",
   "touredu": "2026-11-30T09:03:41+09:00",
   "wevity": "2026-11-30T10:00:23+09:00",
   "youtube": "2026-11-30T09:03:41+09:00",
@@ -5996,6 +5999,9 @@
   "contestkorea": {},
   "danawa": {},
   "eventhouse": {
+   "320842": "유료 조건: 구매",
+   "321087": "유료 조건: 결제",
+   "321225": "유료 조건: 구매",
    "321475": "유료 조건: 구매"
   },
   "eventhouse_search": {},
@@ -6148,6 +6154,12 @@
    "final": null,
    "status": "not_form",
    "to": "https://gtechbots.com/loading?n2026=3NqAaV"
+  },
+  "https://bit.ly/3VMJMjG": {
+   "at": "2026-11-30",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScWeJyyz0kDcTxhgk_NyKa7poQVR38N6FHofbyQr_DwBB1aqQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScWeJyyz0kDcTxhgk_NyKa7poQVR38N6FHofbyQr_DwBB1aqQ/viewform?usp=send_form"
   },
   "https://bit.ly/3YHGRYT": {
    "at": "2026-11-23",
@@ -6748,6 +6760,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSca0D9pUO4ydTXcnQwa9AeTLeQPQ5XMfJIAP32jEdYWIzNtgQ/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSca0D9pUO4ydTXcnQwa9AeTLeQPQ5XMfJIAP32jEdYWIzNtgQ/viewform?usp=send_form"
+  },
+  "https://forms.gle/SSZghmhfXgJLvdZA8": {
+   "at": "2026-11-30",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScfwPaWBJsjm2OA-lJUiKYZfVyfJXWT6owmqzPWV6fUaMEKgg/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScfwPaWBJsjm2OA-lJUiKYZfVyfJXWT6owmqzPWV6fUaMEKgg/viewform?usp=send_form"
   },
   "https://forms.gle/ShNrjez5PQ4jYru57": {
    "at": "2026-11-11",
