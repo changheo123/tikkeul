@@ -8,11 +8,16 @@
 
 | 파일 | 용도 |
 |---|---|
-| `feed/work/practical.json` | 기프티콘·상품권·전자기기이면서 응모 주소가 있고, 유료·종료 등 불가 사유가 없는 것. 먼저 이것을 읽는다. 거주지 제한은 `region: true`로 표시만 하고 빼지 않는다 |
+| `feed/work/practical.json` | 기프티콘·상품권·포인트·전자기기·실물(생활용품·식품·화장품·굿즈)이면서 응모 주소가 있고, 유료·종료·현장 방문이 아닌 것. 먼저 이것을 읽는다. 거주지 제한은 `region: true`로 표시만 하고 빼지 않는다 |
 | `feed/work/practical_nationwide.json` | `practical.json`과 같고, `region`이 true인 항목만 뺀 것 |
 | `feed/work/gifticon.json` | 기프티콘(커피·편의점·치킨·그 외) |
-| `feed/work/giftcard.json` | 상품권·페이·포인트 |
+| `feed/work/giftcard.json` | 상품권·금액권 |
+| `feed/work/points.json` | 포인트·페이·마일리지·캐시·적립금·상금 |
 | `feed/work/electronics.json` | 전자기기 |
+| `feed/work/household.json` | 생활용품 |
+| `feed/work/food.json` | 배송되는 식품 |
+| `feed/work/beauty.json` | 화장품 |
+| `feed/work/goods.json` | 굿즈 |
 | `feed/work.json` | 진행 중 전체. 최신 등록순 |
 | `feed/work/index.json` | `cursor`(생성 시각), 건수, 날짜 파일 목록 |
 | `feed/work/changed/YYYY-MM-DD.json` | 그 날 등록되거나 내용이 바뀐 항목(종료로 바뀐 것도 포함) |
@@ -33,7 +38,7 @@
 - `requires_visit`: `{required, basis, reason}`. 현장에 가야 하면 true. `practical.json`에는 넣지 않는다.
 - `ineligible`: `{blocked, reasons}`. `reasons`는 `ended` `paid` `purchase` `fee` `show_invite` `account_open` `donation`.
 - `mission.steps[]`: `action`(`comment` `subscribe` `follow` `like` `fill_form` `quiz` …), `keyword`, `answer`, `fields`, `platform`. `mission.deadline`, `mission.announce_at`, `mission.announce_methods`.
-- `prize.category`: `gifticon` `giftcard` `electronics` `household` `other`. 기프티콘 `subtype`은 `coffee` `convenience` `chicken` `other`. `value_krw`는 글에 적힌 금액(`stated`)이거나, 아메리카노·치킨처럼 흔한 상품의 대략값(`catalog`). 경품이 여러 개면 실용 경품(기프티콘·상품권·전자기기)을 대표로 둔다.
+- `prize.category`: `gifticon` `giftcard` `points` `electronics` `household` `food` `beauty` `goods` `other`. `points`는 네이버페이·카카오페이·토스 포인트·마일리지·캐시·적립금·현금·상금이다. `food` `beauty` `household` `goods`는 배송되는 실물이다. 기프티콘 `subtype`은 `coffee` `convenience` `chicken` `other`. `value_krw`는 글에 적힌 금액(`stated`)이거나, 아메리카노·치킨처럼 흔한 상품의 대략값(`catalog`). 경품이 여러 개면 그 가운데 실용 경품을 대표로 둔다. 가격만 깎는 할인쿠폰, 응모권, 식사권·매장 체험, 체험단 원고료는 `other`이고 `practical.json`에 넣지 않는다.
 - `first_seen`, `updated_at`: 이 사이트에 처음 들어온 시각과 마지막으로 내용이 바뀐 시각. 없는 옛 항목은 등록일 0시(한국 시간). `id`는 같은 폼·게시물이 나중에 더 보여도 먼저 등록된 것을 유지한다.
 
 `practical.json`은 짧은 항목만 있다. 마감이 가까운 순이고, 마감이 같으면 금액이 큰 순이다. `site_account`와 `region`은 참/거짓/미확인이다. 거주지 제한 항목도 여기 있고, 빼려면 `practical_nationwide.json`을 쓴다. 전체 필드는 `feed/work.json`에서 같은 `id`로 본다. `index.json`의 `counts.practical`에 로그인·사이트 가입·지역·전국 건수가 있다.

@@ -7,10 +7,11 @@ from .enrich import enrich
 from . import notices as N
 from . import worktags as W
 
-SCHEMA_VERSION = "1.2"
+SCHEMA_VERSION = "1.3"
 TZ = "+09:00"
 DAY_WINDOW = 30
-PRACTICAL = ("gifticon", "giftcard", "electronics")
+# 1.3: 포인트·실물(생활용품·식품·화장품·굿즈)을 더한다. 할인쿠폰·응모권·식사권·체험단은 넣지 않는다.
+PRACTICAL = ("gifticon", "giftcard", "electronics", "points", "household", "food", "beauty", "goods")
 
 
 def _stamp(e):
@@ -259,10 +260,10 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
     }
     out = {"feed/work.json": head | {"count": len(ordered), "events": ordered}}
     practical = {}
-    for cat, name in (("gifticon", "gifticon"), ("giftcard", "giftcard"), ("electronics", "electronics")):
+    for cat in PRACTICAL:
         picked = [r for r in ordered if r["prize"]["category"] == cat and _eligible(r)]
         practical[cat] = picked
-        out[f"feed/work/{name}.json"] = head | {"filter": cat, "count": len(picked), "events": picked}
+        out[f"feed/work/{cat}.json"] = head | {"filter": cat, "count": len(picked), "events": picked}
     union = []
     seen = set()
     for cat in PRACTICAL:
@@ -292,6 +293,7 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
         "site_account": _flat_count(union, "site_account"),
         "region": _flat_count(union, "region"),
         "nationwide": len(nationwide),
+        "by_category": {cat: len(practical[cat]) for cat in PRACTICAL},
     }
 
     start = dt.date.fromisoformat(today) - dt.timedelta(days=DAY_WINDOW - 1)
@@ -315,6 +317,11 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
             "gifticon": site + "feed/work/gifticon.json",
             "giftcard": site + "feed/work/giftcard.json",
             "electronics": site + "feed/work/electronics.json",
+            "points": site + "feed/work/points.json",
+            "household": site + "feed/work/household.json",
+            "food": site + "feed/work/food.json",
+            "beauty": site + "feed/work/beauty.json",
+            "goods": site + "feed/work/goods.json",
             "days": days[::-1],
             "changed": changes[::-1],
         },
@@ -369,7 +376,7 @@ SCHEMA = {
             "mission": {"type": "object"},
             "prize": {"type": "object", "properties": {
                 "name": _S,
-                "category": {"enum": ["gifticon", "giftcard", "electronics", "household", "other"]},
+                "category": {"enum": ["gifticon", "giftcard", "electronics", "points", "household", "food", "beauty", "goods", "other"]},
                 "subtype": {"enum": ["coffee", "convenience", "chicken", "other", "audio", "pc", "phone", "tablet", "watch", "console", None]},
                 "value_krw": _I, "value_basis": {"enum": ["stated", "catalog", None]}, "winners": _I, "raw": _S,
             }},

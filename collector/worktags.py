@@ -60,16 +60,44 @@ _CONV = re.compile(r"GS25|CU|세븐일레븐|이마트\s*24|emart24|편의점", 
 _CHICKEN = re.compile(r"치킨|교촌|굽네|bhc|BBQ|네네치킨|처갓집", re.I)
 _COFFEE = re.compile(r"아메리카노|라떼|스타벅스|투썸|메가\s*(?:MGC|커피)?|컴포즈|이디야|할리스|빽다방|커피|할리스", re.I)
 _CHEAP_COFFEE = re.compile(r"메가|컴포즈|빽다방|이디야")
-_GIFTICON = re.compile(r"기프티콘|기프트콘|해피콘|교환권|모바일\s*(?:상품권|쿠폰|금액권)|금액권|배스킨|배라|파리바게|던킨|크리스피|도미노|피자헛")
+_GIFTICON = re.compile(r"기프티콘|기프트콘|해피콘|교환권|모바일\s*(?:상품권|쿠폰|금액권)|금액권|배스킨|배라|파리바게|던킨|크리스피|도미노|피자헛|팝콘")
 _GIFTCARD = re.compile(
     r"상품권|원\s*권|원권|네이버\s*페이|네이버\s*(?:모바일\s*)?포인트|카카오\s*페이|온누리|문화\s*상품권|기프트\s*카드|포인트|적립금"
     r"|배민|배달의\s*민족|여기어때|신세계|롯데|현대\s*백화점|이마트|홈플러스|쿠팡|요기요|컬쳐|해피머니"
     r"|도서\s*상품권|주유권|GS\s*칼텍스|모바일\s*상품권"
     r"|지니(?:\s*뮤직)?|멜론|넷플릭스|유튜브\s*프리미엄|CGV|메가박스")
 _COUPON_MONEY = re.compile(r"(?:쿠폰|금액권|상품권).{0,12}\d|\d[\d,]*\s*(?:만\s*)?원.{0,12}(?:쿠폰|금액권|상품권|원\s*권)")
-_HOME = re.compile(r"텀블러|에코백|수건|타월|세제|휴지|물티슈|우산|캐리어|파우치|샴푸|치약|칫솔|양말|다이어리|달력")
+_HOME = re.compile(
+    r"텀블러|에코백|수건|타월|세제|휴지|물티슈|우산|캐리어|파우치|샴푸|치약|칫솔|양말|다이어리|달력"
+    r"|머그|식기|침구|이불|베개|러그|오븐웨어|손난로|내복|장갑|(?<!골든)글러브|조명|담요|방향제|비누|슬리퍼|채칼"
+)
+_POINTS = re.compile(
+    r"네이버\s*페이|카카오\s*페이|토스\s*(?:페이|포인트)|삼성\s*페이|마일리지|적립금"
+    r"|(?<![가-힣])포인트|(?<![가-힣])캐시(?!미어)(?![가-힣])|현금|상금"
+)
+_FOOD = re.compile(
+    r"한우|과일|(?<![가-힣])사과(?![하합문])|딸기|귤|감귤|식품|스낵|과자|쿠키|초콜릿|(?<![가-힣])라면"
+    r"|떡볶이|(?<![가-힣])빵|식빵|호빵|(?<![가-힣])쌀|삼겹|갈비"
+    r"|수염차|민트티|녹차|홍차|쌍화|(?<![가-힣])꿀(?![가-힣팁잠벌])|김치|생수|우유|두유|유산균|영양제|콜라겐|닭불고기|밀키트"
+    r"|반찬|새우젓|호떡|마카롱|팥죽|아이스크림|피자|치킨|맥심|원두|커피믹스|콜라(?!겐|보)"
+)
+_BEAUTY = re.compile(
+    r"화장품|선크림|에센스|세럼|틴트|립밤|향수(?!\s*탐방)|마스크팩|미스트|핸드크림|로션|스킨케어|클렌저|토너"
+    r"|파운데이션|쿠션|치크|퍼퓸|브러쉬|(?<!아이스)크림"
+)
+_GOODS = re.compile(
+    r"굿즈|키링|스티커|인형|엽서|책갈피|아트북|포스터|뱃지|포토카드|피규어|미니어처|도서(?!관)|단행본"
+    r"|골프볼|키캡|벽걸이|필통|여권케이스|북케이스|포켓북"
+)
+# 금액이 있어도 가격만 깎는 쿠폰, 추첨권, 관람권, 일당은 경품이 아니다.
+_SKIP_PRIZE = re.compile(
+    r"응모권|식사권|매장\s*체험|시식|초대권|예매권|입장권|관람\s*(?:권|티켓)|관람권"
+    r"|워크숍|수강|출연료|제작\s*지원금|활동비|실증비"
+)
+_DISCOUNT = re.compile(r"할인\s*(?:쿠폰|권|코드)|%\s*할인|\d+\s*%[^.\n]{0,16}할인")
+_SPENDABLE = re.compile(r"상품권|금액권|기프티콘|네이버\s*페이|카카오\s*페이|(?<![가-힣])포인트|적립금")
 _AMERICANO = re.compile(r"아메리카노")
-_EXPERIENCE = re.compile(r"체험\s*제공|체험단\s*모집|원고료")
+_EXPERIENCE = re.compile(r"체험\s*제공|체험단|원고료|식사권|매장\s*체험")
 _ACCESSORY = re.compile(r"케이스|파우치|커버|거치대|필름|스트랩|키링|스티커")
 _KIND_ACTION = {"댓글": "comment", "퀴즈": "quiz", "설문": "fill_form", "투표": "vote"}
 _HINT = {"insta": "instagram", "yt": "youtube", "x": "x", "naver": "naver", "kakao": "kakao"}
@@ -620,10 +648,9 @@ def _experience_only(text):
     return not (_GIFTICON.search(text or "") or _GIFTCARD.search(text or "") or _COUPON_MONEY.search(text or ""))
 
 
-def _one_prize(text, elec):
-    """한 문구의 (category, subtype). 실용 경품이 아니면 None.
-    같은 문구에 기기와 상품권이 같이 있으면 기기를 대표로 둔다. 케이스·거치대는 기기가 아니다."""
-    if not text or _experience_only(text):
+def _classify_prize(text, elec):
+    """할인·응모권을 뺀 문구의 경품. 없으면 None."""
+    if not text or not text.strip():
         return None
     # '드론으로 촬영'은 경품이 아니라 촬영 방법이다.
     device_text = re.sub(r"드론\s*으로", "", text)
@@ -637,11 +664,37 @@ def _one_prize(text, elec):
         return "gifticon", "coffee"
     if _GIFTICON.search(text):
         return "gifticon", "other"
-    if _GIFTCARD.search(text) or _COUPON_MONEY.search(text):
+    if _POINTS.search(text) and not _DISCOUNT.search(text):
+        return "points", None
+    if (_GIFTCARD.search(text) or _COUPON_MONEY.search(text)) and not (_DISCOUNT.search(text) and not re.search(r"상품권|금액권", text)):
         return "giftcard", None
+    # 화장품·생활용품·굿즈를 식품보다 먼저 본다. '콜라겐 파운데이션', '조명과 우유', '떡볶이 미니어처'가 식품으로 가지 않게.
+    if _BEAUTY.search(text):
+        return "beauty", None
     if _HOME.search(text):
         return "household", None
+    if _GOODS.search(text):
+        return "goods", None
+    if _FOOD.search(text):
+        return "food", None
     return None
+
+
+def _one_prize(text, elec):
+    """한 문구의 (category, subtype). 실용 경품이 아니면 None.
+    같은 문구에 기기와 상품권이 같이 있으면 기기를 대표로 둔다. 케이스·거치대는 기기가 아니다.
+    할인만 되는 쿠폰, 응모권, 식사권, 관람권은 경품으로 보지 않는다.
+    그 문구 안에 다른 실물·금액권이 있으면 그 경품은 남긴다."""
+    if not text or _experience_only(text):
+        return None
+    body = text
+    if not _SPENDABLE.search(text):
+        if _DISCOUNT.search(body):
+            body = _DISCOUNT.sub(" ", body)
+        if _SKIP_PRIZE.search(body):
+            body = _SKIP_PRIZE.sub(" ", body)
+            body = re.sub(r"CGV|메가박스|롯데\s*시네마", " ", body)
+    return _classify_prize(body, elec)
 
 
 def _prize_texts(e):

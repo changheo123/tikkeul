@@ -80,7 +80,7 @@ def test_prize_categories_and_value():
     cat, sub, value, basis = W.prize_tag(ev(prize="메가커피 아메리카노"))
     assert cat == "gifticon" and sub == "coffee" and value == 2000 and basis == "catalog"
     cat, sub, _, _ = W.prize_tag(ev(prize="네이버페이 1만원"))
-    assert cat == "giftcard" and value_of(ev(prize="네이버페이 1만원")) == 10000
+    assert cat == "points" and value_of(ev(prize="네이버페이 1만원")) == 10000
     cat, sub, _, _ = W.prize_tag(ev(prize="에어팟 프로", elec=["audio"]))
     assert cat == "electronics" and sub == "audio"
     cat, sub, _, _ = W.prize_tag(ev(prize="BHC 치킨 기프티콘"))
@@ -108,7 +108,7 @@ def test_feed_order_days_and_filters():
     assert ids[0] == "new" and "ended" not in ids
     assert out["feed/work/days/2026-12-01.json"]["count"] == 2
     assert {r["id"] for r in out["feed/work/gifticon.json"]["events"]} == {"new"}  # paid는 빼고, 주소 있는 커피만
-    assert [r["id"] for r in out["feed/work/giftcard.json"]["events"]] == ["old"]
+    assert [r["id"] for r in out["feed/work/points.json"]["events"]] == ["old"]
     assert [r["id"] for r in out["feed/work/electronics.json"]["events"]] == ["elec"]
     assert out["feed/work/index.json"]["cursor"] == "2026-12-01T12:00:00+09:00"
     assert stats["category"]["gifticon"] >= 1
@@ -181,6 +181,8 @@ def test_prize_misses_and_experience_meals():
     cat, _, value, basis = W.prize_tag(ev(prize="배달의 민족 5,000원 쿠폰"))
     assert cat == "giftcard" and value == 5000
     cat, sub, _, _ = W.prize_tag(ev(prize="KOICA 여권케이스 3명", prizeAll=["KOICA 여권케이스 3명", "GS25 1000원권 50명"]))
+    assert cat == "goods"
+    cat, sub, _, _ = W.prize_tag(ev(prize="안내 페이지 확인 필요", prizeAll=["안내 페이지 확인 필요", "GS25 1000원권 50명"]))
     assert cat == "gifticon" and sub == "convenience"
     cat, _, _, _ = W.prize_tag(ev(prize="3만원 식사권 (체험 제공)"))
     assert cat == "other"
@@ -191,6 +193,33 @@ def test_prize_misses_and_experience_meals():
     assert W.prize_tag(ev(prize="헬스장 1개월 이용권"))[0] == "other"
     assert W.prize_tag(ev(prize="withsome 스타 스트로베리 에어팟/버즈 케이스"))[0] == "other"
     assert W.prize_tag(ev(prize="4K 드론으로 찍은 영상, 창원사랑상품권 이벤트"))[0] == "giftcard"
+    assert W.prize_tag(ev(prize="카카오페이 5천 포인트"))[0] == "points"
+    assert W.prize_tag(ev(prize="토스 포인트 3,000원"))[0] == "points"
+    assert W.prize_tag(ev(prize="백산수 앱 마일리지 10,000점"))[0] == "points"
+    assert W.prize_tag(ev(prize="상금 50만 원"))[0] == "points"
+    assert W.prize_tag(ev(prize="적립금 5,000원"))[0] == "points"
+    assert W.prize_tag(ev(prize="무신사 스토어 5만원 할인쿠폰"))[0] == "other"
+    assert W.prize_tag(ev(prize="공식몰 10% 추가 할인 쿠폰"))[0] == "other"
+    assert W.prize_tag(ev(prize="영화 예매 응모권 1매"))[0] == "other"
+    assert W.prize_tag(ev(prize="극장 예매권 2매"))[0] == "other"
+    assert W.prize_tag(ev(prize="포몽드 극세사 침구 체험단"))[0] == "other"
+    assert W.prize_tag(ev(prize="따옴 유기농 사과 1박스"))[0] == "food"
+    assert W.prize_tag(ev(prize="한우 세트 1kg"))[0] == "food"
+    assert W.prize_tag(ev(prize="썸머홀릭 울트라 스포츠 선크림"))[0] == "beauty"
+    assert W.prize_tag(ev(prize="텀블러"))[0] == "household"
+    assert W.prize_tag(ev(prize="기념 키링"))[0] == "goods"
+    assert W.prize_tag(ev(prize="소정의 선물"))[0] == "other"
+    assert W.prize_tag(ev(prize="이니스프리 X 다마고치 콜라보 에디션"))[0] == "other"
+    assert W.prize_tag(ev(prize="캐시부쌤 구독자 이벤트"))[0] == "other"
+    assert W.prize_tag(ev(prize="우주덕후라면 천체사진 공모전"))[0] == "other"
+    assert W.prize_tag(ev(prize="CGV 관람권 2매"))[0] == "other"
+    assert W.prize_tag(ev(prize="CGV 관람권 2매 + CGV 팝콘 콤보"))[0] == "gifticon"
+    assert W.prize_tag(ev(prize="CGV 2인 예매권 · 배달의민족 1만 원권 · 투썸플레이스 아박"))[0] == "gifticon"
+    assert W.prize_tag(ev(prize="리얼콜라겐 스틱 파운데이션"))[0] == "beauty"
+    assert W.prize_tag(ev(prize="김치 비법 채칼 무료나눔"))[0] == "household"
+    assert W.prize_tag(ev(prize="떡볶이 미니어처"))[0] == "goods"
+    assert W.prize_tag(ev(prize="KBO 골든글러브 시상식 입장권 1매"))[0] == "other"
+    assert W.prize_tag(ev(prize="레디홈 폴리글러브 200매"))[0] == "household"
 
 
 def test_deadline_clock_and_compact_practical():
