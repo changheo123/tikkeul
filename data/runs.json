@@ -1,5 +1,182 @@
 [
  {
+  "active": 2944,
+  "added": 53,
+  "at": "2026-11-19T09:52:06+09:00",
+  "broken": 0,
+  "dates": 0,
+  "elec": 69,
+  "form": {
+   "direct": 0,
+   "eh_checked": 1,
+   "eh_found": 0,
+   "page_err": 0,
+   "page_found": 0,
+   "pages": 0,
+   "short_ok": 0
+  },
+  "formDedupe": 0,
+  "links": {
+   "checked": 60,
+   "dead": 0,
+   "error": 1,
+   "ok": 58,
+   "skip": 16
+  },
+  "merged": 115,
+  "originals": 0,
+  "prizeFill": {
+   "left": 198,
+   "page": 0,
+   "page_err": 0,
+   "pages": 0,
+   "text": 0,
+   "title": 0,
+   "truncated": {
+    "checked": 0,
+    "err": 0,
+    "restored": 0
+   }
+  },
+  "proof": 624,
+  "pruned": 0,
+  "quality": {
+   "excluded": 0,
+   "flagged": 27,
+   "merged": 0
+  },
+  "rejected": 0,
+  "requests": 94,
+  "restricted": {
+   "restricted": 4212,
+   "review": 20
+  },
+  "sec": 369.7,
+  "seeded": 0,
+  "shifted": {
+   "ended": 0,
+   "realigned": 0
+  },
+  "sources": {
+   "busan": {
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /minwon/eventresult (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7aae40c33cb0>, 'Connection to www.busan.go.kr timed out. (connect timeout=20)'))",
+    "status": "error",
+    "trace": "kages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /minwon/eventresult (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7aae40c33cb0>, 'Connection to www.busan.go.kr timed out. (connect timeout=20)'))\n"
+   },
+   "contestkorea": {
+    "status": "wait"
+   },
+   "danawa": {
+    "status": "wait"
+   },
+   "eventhouse": {
+    "status": "wait"
+   },
+   "eventhouse_search": {
+    "listed": 28,
+    "merged": 26,
+    "new": 1,
+    "requests": 20,
+    "sec": 21.7,
+    "skipped": 1,
+    "status": "ok"
+   },
+   "events_kr": {
+    "status": "wait"
+   },
+   "gangnam": {
+    "status": "off"
+   },
+   "gonggongevent": {
+    "listed": 60,
+    "merged": 12,
+    "new": 0,
+    "requests": 3,
+    "sec": 3.5,
+    "skipped": 48,
+    "status": "ok"
+   },
+   "korissue": {
+    "status": "wait"
+   },
+   "korissue_orgs": {
+    "status": "wait"
+   },
+   "mohw": {
+    "status": "wait"
+   },
+   "mrblog": {
+    "listed": 29,
+    "merged": 17,
+    "new": 7,
+    "requests": 1,
+    "sec": 2.0,
+    "skipped": 5,
+    "status": "ok"
+   },
+   "naver": {
+    "status": "wait"
+   },
+   "reviewnote": {
+    "listed": 83,
+    "merged": 36,
+    "new": 44,
+    "requests": 1,
+    "sec": 0.7,
+    "skipped": 3,
+    "status": "ok"
+   },
+   "sbs": {
+    "listed": 15,
+    "merged": 7,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.6,
+    "skipped": 8,
+    "status": "ok"
+   },
+   "telegram": {
+    "status": "wait"
+   },
+   "touredu": {
+    "listed": 2,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.3,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "wevity": {
+    "status": "wait"
+   },
+   "youtube": {
+    "reason": "YT_API_KEY 없음",
+    "status": "unconfigured"
+   },
+   "yuvent": {
+    "listed": 60,
+    "merged": 17,
+    "new": 1,
+    "requests": 3,
+    "sec": 4.7,
+    "skipped": 42,
+    "status": "ok"
+   }
+  },
+  "total": 7896,
+  "verify": {
+   "checked": 53,
+   "due": 53,
+   "failed": 0,
+   "no_request": 2,
+   "rendered": 25,
+   "requests": 51,
+   "stale_ended": 0
+  },
+  "viaLeft": 452
+ },
+ {
   "active": 3012,
   "added": 68,
   "at": "2026-11-19T10:49:53+09:00",
@@ -52775,53 +52952,52 @@
   "viaLeft": 586
  },
  {
-  "active": 3285,
-  "added": 527,
+  "active": 2766,
+  "added": 1,
   "archive": {
    "alias_pruned": 0,
    "archived": 0,
    "files": 0,
    "shortlinks_pruned": 0,
-   "verify_pruned": 1
+   "verify_pruned": 0
   },
-  "at": "2026-12-01T21:35:54+09:00",
+  "at": "2026-12-01T21:41:22+09:00",
   "broken": 0,
   "dates": 0,
-  "elec": 52,
+  "elec": 39,
   "form": {
-   "direct": 11,
+   "direct": 0,
    "eh_checked": 1,
    "eh_found": 0,
-   "page_err": 5,
-   "page_found": 7,
-   "pages": 68,
-   "short_ok": 36
+   "page_err": 0,
+   "page_found": 0,
+   "pages": 0,
+   "short_ok": 0
   },
-  "formDedupe": 9,
+  "formDedupe": 0,
   "links": {
    "checked": 60,
    "dead": 0,
-   "error": 2,
-   "ok": 18,
-   "skip": 90
+   "error": 0,
+   "ok": 60,
+   "skip": 1
   },
-  "merged": 271,
+  "merged": 257,
   "notices": {
-   "due": 18,
+   "due": 0,
    "failed": 0,
-   "fetched": 18,
-   "hosts": 6,
-   "ok": 14,
+   "fetched": 0,
+   "ok": 0,
    "pruned": 0,
-   "sec": 20.7,
+   "sec": 0.0,
    "skipped_budget": 0
   },
   "originals": 0,
   "prizeFill": {
-   "left": 349,
+   "left": 336,
    "page": 0,
    "page_err": 0,
-   "pages": 2,
+   "pages": 0,
    "text": 0,
    "title": 0,
    "truncated": {
@@ -52830,20 +53006,20 @@
     "restored": 0
    }
   },
-  "proof": 493,
+  "proof": 419,
   "pruned": 0,
   "quality": {
-   "excluded": 1,
-   "flagged": 72,
+   "excluded": 0,
+   "flagged": 30,
    "merged": 0
   },
   "rejected": 0,
-  "requests": 92,
+  "requests": 86,
   "restricted": {
-   "restricted": 2968,
-   "review": 21
+   "restricted": 2963,
+   "review": 18
   },
-  "sec": 812.0,
+  "sec": 187.0,
   "seeded": 0,
   "shifted": {
    "ended": 0,
@@ -52851,9 +53027,9 @@
   },
   "sources": {
    "busan": {
-    "error": "ReadTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Read timed out. (read timeout=20)",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /minwon/eventresult (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7a269f778830>, 'Connection to www.busan.go.kr timed out. (connect timeout=20)'))",
     "status": "error",
-    "trace": "al/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/.local/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/.local/lib/python3.12/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Read timed out. (read timeout=20)\n"
+    "trace": "kages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /minwon/eventresult (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7a269f778830>, 'Connection to www.busan.go.kr timed out. (connect timeout=20)'))\n"
    },
    "contestkorea": {
     "status": "wait"
@@ -52861,21 +53037,12 @@
    "danawa": {
     "status": "wait"
    },
-   "ddalkak": {
-    "listed": 159,
-    "merged": 5,
-    "new": 35,
-    "requests": 41,
-    "sec": 48.4,
-    "skipped": 119,
-    "status": "ok"
-   },
    "eventhouse": {
     "listed": 400,
     "merged": 257,
     "new": 1,
     "requests": 10,
-    "sec": 12.0,
+    "sec": 12.6,
     "skipped": 2,
     "status": "ok"
    },
@@ -52900,19 +53067,19 @@
    "korissue": {
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
     "status": "error",
-    "trace": "^^^^^^^^^^^^^^^^\n  File \"/agent/repos/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/agent/repos/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/home/ubuntu/.local/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
+    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
    },
    "korissue_orgs": {
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=10877&keyword=CJ%EA%B7%B8%EB%A3%B9",
     "status": "error",
-    "trace": "rissue_orgs\n    listed += _kor_page(f.doc(f\"{KOR}?parent={pid}&keyword={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/agent/repos/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/home/ubuntu/.local/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=10877&keyword=CJ%EA%B7%B8%EB%A3%B9\n"
+    "trace": "ge(f.doc(f\"{KOR}?parent={pid}&keyword={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=10877&keyword=CJ%EA%B7%B8%EB%A3%B9\n"
    },
    "mohw": {
     "listed": 12,
     "merged": 0,
     "new": 0,
     "requests": 1,
-    "sec": 3.2,
+    "sec": 3.1,
     "skipped": 0,
     "status": "ok"
    },
@@ -52924,15 +53091,6 @@
    },
    "reviewnote": {
     "status": "wait"
-   },
-   "rss_feeds": {
-    "listed": 0,
-    "merged": 0,
-    "new": 0,
-    "requests": 0,
-    "sec": 0.0,
-    "skipped": 0,
-    "status": "ok"
    },
    "sbs": {
     "status": "wait"
@@ -52951,125 +53109,18 @@
    },
    "yuvent": {
     "status": "wait"
-   },
-   "zzalzzal": {
-    "listed": 562,
-    "merged": 9,
-    "new": 491,
-    "requests": 1,
-    "sec": 2.5,
-    "skipped": 62,
-    "status": "ok"
    }
   },
-  "total": 5892,
+  "total": 5366,
   "verify": {
-   "checked": 479,
-   "due": 521,
+   "checked": 1,
+   "due": 1,
    "failed": 0,
-   "no_request": 366,
+   "no_request": 1,
    "rendered": 0,
-   "requests": 120,
+   "requests": 0,
    "stale_ended": 0
   },
-  "viaLeft": 609
- },
- {
-  "active": 3274,
-  "added": 75,
-  "archive": {
-   "alias_pruned": 0,
-   "archived": 0,
-   "files": 0,
-   "shortlinks_pruned": 0,
-   "verify_pruned": 83
-  },
-  "at": "2026-12-01T21:51:46+09:00",
-  "broken": 0,
-  "dates": 0,
-  "elec": 53,
-  "form": {
-   "direct": 3,
-   "eh_checked": 0,
-   "eh_found": 0,
-   "page_err": 4,
-   "page_found": 3,
-   "pages": 17,
-   "short_ok": 11
-  },
-  "formDedupe": 3,
-  "links": {
-   "checked": 60,
-   "dead": 0,
-   "error": 1,
-   "ok": 21,
-   "skip": 237
-  },
-  "merged": 425,
-  "notices": {
-   "due": 20,
-   "failed": 2,
-   "fetched": 20,
-   "hosts": 11,
-   "ok": 13,
-   "pruned": 0,
-   "sec": 17.7,
-   "skipped_budget": 0
-  },
-  "originals": 0,
-  "prizeFill": {
-   "left": 347,
-   "page": 0,
-   "page_err": 0,
-   "pages": 0,
-   "text": 0,
-   "title": 0,
-   "truncated": {
-    "checked": 0,
-    "err": 0,
-    "restored": 0
-   }
-  },
-  "proof": 499,
-  "pruned": 0,
-  "quality": {
-   "excluded": 1,
-   "flagged": 92,
-   "merged": 0
-  },
-  "rejected": 0,
-  "requests": 27,
-  "restricted": {
-   "restricted": 2968,
-   "review": 22
-  },
-  "sec": 308.0,
-  "seeded": 0,
-  "shifted": {
-   "ended": 0,
-   "realigned": 0
-  },
-  "sources": {
-   "zzalzzal": {
-    "listed": 677,
-    "merged": 425,
-    "new": 75,
-    "requests": 1,
-    "sec": 1.6,
-    "skipped": 177,
-    "status": "ok"
-   }
-  },
-  "total": 5967,
-  "verify": {
-   "checked": 114,
-   "due": 114,
-   "failed": 0,
-   "no_request": 42,
-   "rendered": 0,
-   "requests": 78,
-   "stale_ended": 0
-  },
-  "viaLeft": 616
+  "viaLeft": 587
  }
 ]
