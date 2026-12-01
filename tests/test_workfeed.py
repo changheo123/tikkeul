@@ -54,7 +54,7 @@ def test_login_identity_region_ineligible():
     ident = W.requires_identity(W.blob(e))
     assert ident["required"] is True and "pass" in ident["methods"]
     region = W.region_restriction(e)
-    assert region["restricted"] is True and "서울시" in region["regions"]
+    assert region["restricted"] is True and "서울특별시" in region["regions"]
     bad = W.ineligible(e, "커피를 구매한 고객 대상 이벤트", "2026-12-01")
     assert bad["blocked"] is True and "purchase" in bad["reasons"]
     assert W.ineligible(ev(status="ended"), "", "2026-12-01")["reasons"] == ["ended"]
@@ -222,9 +222,12 @@ def test_deadline_clock_and_compact_practical():
     assert ids == ["soon", "rich", "later"]  # 마감 빠른 순, 같은 날이면 금액 큰 순. 방문·지난 시각은 제외
     row = out["feed/work/practical.json"]["events"][0]
     assert set(row) <= {"id", "title", "entry_url", "entry_kind", "form_id", "notice_url", "deadline",
-                        "deadline_time_known", "prize", "requires_login", "requires_identity_verification",
-                        "region_restriction", "requires_visit", "mission"}
+                        "deadline_time_known", "prize", "requires_login", "site_account",
+                        "requires_identity_verification", "region", "region_restriction", "requires_visit", "mission"}
+    assert {"site_account", "region"} <= set(row)
     assert "sources" not in row and row["requires_login"]["basis"] == "inferred"
+    assert out["feed/work/practical_nationwide.json"]["count"] == len(ids)
+    assert out["feed/work/index.json"]["counts"]["practical"]["site_account"]["false"] == len(ids)
     assert "gone" not in [r["id"] for r in out["feed/work.json"]["events"]]
     changed = {r["id"]: r["status"] for r in out["feed/work/changed/2026-12-01.json"]["events"]}
     assert changed.get("gone") == "ended"
@@ -290,3 +293,105 @@ def test_zzal_and_ddalkak_and_rss_parse():
                                '<a href="https://docs.google.com/forms/d/e/FORMID/viewform">폼</a>', "sample")
     assert why is None and "FORMID" in rss["form_url"]
     assert extra._rss_item("기사", "https://news.example/2", "본문만 있는 기사", "sample")[0] is None
+
+
+def test_site_account_is_separate_from_session_login():
+    naver = ev(url="https://form.naver.com/response/AbCdEf")
+    login = W.requires_login(naver, "")
+    site = W.requires_site_account(naver, "", login)
+    assert login["required"] is True and login["platforms"] == ["naver"]
+    assert site == {"required": False, "site": None, "basis": "inferred"}
+    yt = ev(url="https://www.youtube.com/watch?v=abcdefghijk", kind="댓글")
+    assert W.requires_site_account(yt, "", W.requires_login(yt, ""))["required"] is False
+    ig = ev(url="https://www.instagram.com/reel/AbCdEfGhIj/", platHint="insta")
+    assert W.requires_site_account(ig, "", W.requires_login(ig, ""))["required"] is False
+    x = ev(url="https://x.com/too_cool_md/status/2126565430156464342", platHint="x")
+    assert W.requires_site_account(x, "", W.requires_login(x, ""))["required"] is False
+    # 세션 플랫폼 가입 문장은 그 사이트 회원이 아니다
+    named = ev(url="https://form.naver.com/response/AbCdEf", needs=["네이버 회원가입 후 참여"])
+    assert W.requires_site_account(named, "네이버 회원가입 후 참여")["required"] is False
+    own = ev(url="https://brand.example/event", needs=["회원가입 후 응모"])
+    got = W.requires_site_account(own, "회원가입 후 응모")
+    assert got["required"] is True and got["basis"] == "stated"
+    free = ev(url="https://brand.example/event", needs=["회원가입 없이 참여"])
+    assert W.requires_site_account(free, "회원가입 없이 참여")["required"] is False
+    assert W.requires_site_account(free, "회원가입 없이 참여")["basis"] == "stated"
+    note = ev(url="https://reviewnote.co.kr/event/1", org="리뷰노트")
+    got = W.requires_site_account(note, "")
+    assert got["required"] is True and got["site"] == "리뷰노트" and got["basis"] == "inferred"
+    idea = ev(url="https://idea.epeople.go.kr/event", title="국민생각함 기프티콘")
+    assert W.requires_site_account(idea, "")["site"] == "국민생각함"
+    ebs = ev(url="https://www.ebs.co.kr/event", org="EBS")
+    assert W.requires_site_account(ebs, "")["site"] == "EBS"
+    mib = ev(url="https://mrblog.net/event/1", org="미블")
+    assert W.requires_site_account(mib, "")["site"] == "미블"
+    # 카카오는 피클 세션이 아니라서 사이트 가입 여부를 확정하지 않는다
+    kakao = ev(url="https://store.kakao.com/event", platHint="kakao")
+    assert W.requires_site_account(kakao, "")["required"] is None
+    unknown = ev(url="https://news.example/notice")
+    assert W.requires_site_account(unknown, "")["required"] is None
+
+
+def test_region_names_and_false_positive_traps():
+    suncheon = W.region_restriction(ev(title="순천시민 기프티콘"), "순천시민만 참여")
+    assert suncheon["restricted"] is True and "순천시" in suncheon["regions"] and suncheon["basis"] == "stated"
+    icheon = W.region_restriction(ev(title="이천시 거주자 상품권"), "이천시 거주자 대상")
+    assert icheon["restricted"] is True and "이천시" in icheon["regions"]
+    yongsan = W.region_restriction(ev(title="용산구민 이벤트"), "용산구민에 한함")
+    assert yongsan["restricted"] is True and "용산구" in yongsan["regions"]
+    title_only = W.region_restriction(ev(title="순천시 기프티콘 나눔"), "")
+    assert title_only["restricted"] is True and title_only["regions"] == ["순천시"] and title_only["basis"] == "inferred"
+    hall = W.region_restriction(ev(title="기프티콘 나눔", org="순천시청"), "")
+    assert hall["restricted"] is True and "순천시" in hall["regions"] and hall["basis"] == "inferred"
+    # 시청이 열어도 전국 행사면 지역 제한이 아니다
+    nation = W.region_restriction(ev(title="전국 누구나 기프티콘", org="서울시청"), "전국 누구나 참여")
+    assert nation["restricted"] is False and nation["basis"] == "stated"
+    # 지점·매장·장소·리뷰노트 매장 제목은 방문이지 거주지가 아니다
+    branch = ev(title="스타벅스 이천점 방문 이벤트", needs=["매장 방문"], tags=["방문 필요"])
+    assert W.region_restriction(branch, "이천점에서 매장 방문")["restricted"] is False
+    assert W.requires_visit(branch)["required"] is True
+    venue = W.region_restriction(ev(title="팝업 장소: 용산구"), "장소: 용산구")
+    assert venue["restricted"] is False
+    store = ev(title="[경북/경산시] 순대국 체험단", is_restricted=True,
+               restriction_reason="현장 방문 필요: 지역 매장 방문·포장 체험단", tags=["방문 필요"])
+    assert W.region_restriction(store, W.blob(store))["restricted"] is False
+    gift = W.region_restriction(ev(title="창원사랑상품권 이벤트"), "4K 드론으로 찍은 영상, 창원사랑상품권")
+    assert gift["restricted"] is False
+    # 짧은 광역 이름과 여러 곳의 구는 접미가 있을 때만. 강남구 안의 남구는 다른 지역이 아니다.
+    assert W.region_restriction(ev(title="서울 우유 기프티콘"), "")["restricted"] is False
+    assert W.region_restriction(ev(title="중고 휴대폰 이벤트"), "")["restricted"] is False
+    gangnam = W.region_restriction(ev(title="강남구 게시물 좋아요 이벤트"), "")
+    assert gangnam["regions"] == ["강남구"]
+    assert "동구" not in W.region_restriction(ev(title="성동구 인스타 이벤트"), "")["regions"]
+    gwangju = W.region_restriction(ev(title="[광주시의회] 경기도 광주시의회 유튜브 구독 이벤트"), "")
+    assert "광주광역시" not in gwangju["regions"] and "광주시" in gwangju["regions"]
+    award = W.region_restriction(ev(title="청소년 컨퍼런스"), "대상, 금상, 은상 (제주도지사상)")
+    assert award["restricted"] is False
+    assert W.region_restriction(ev(title="청도 명소 퍼즐"), "")["restricted"] is False
+    assert W.region_restriction(ev(title="고성능 스피커 이벤트"), "")["restricted"] is False
+    inquiry = ev(url="https://www.youtube.com/watch?v=abcdefghijk", kind="댓글")
+    assert W.requires_site_account(inquiry, "회원가입 문의 1666-2200")["required"] is False
+    # 시가 아닌 보건소 관내도 제한으로 남긴다. 이름 목록은 비어도 된다
+    songtan = W.region_restriction(ev(title="송탄보건소 이벤트"), "송탄보건소 관내 거주자")
+    assert songtan["restricted"] is True
+    both = W.region_restriction(ev(title="레벨업 공모전"), "참가 대상 확인 (서울, 경기 거주)")
+    assert both["restricted"] is True and "서울특별시" in both["regions"] and "경기도" in both["regions"]
+    gyeongnam = W.region_restriction(ev(title="경남도민 상품권"), "경남도민만")
+    assert gyeongnam["restricted"] is True and "경상남도" in gyeongnam["regions"]
+
+
+def test_practical_keeps_region_and_nationwide_drops_it():
+    events = {
+        "local": {**_raw("local"), "title": "순천시민 기프티콘", "prize": "스타벅스 아메리카노",
+                  "url": "https://form.naver.com/response/LOCAL1", "end": "2026-12-09"},
+        "open": {**_raw("open"), "title": "전국 누구나 기프티콘", "prize": "메가커피 아메리카노",
+                 "url": "https://www.youtube.com/watch?v=abcdefghijk", "end": "2026-12-11"},
+    }
+    out, _stats = WF.build(events, SITE, "2026-12-01", "2026-12-01T12:00:00+09:00")
+    practical = {r["id"]: r for r in out["feed/work/practical.json"]["events"]}
+    nation = {r["id"] for r in out["feed/work/practical_nationwide.json"]["events"]}
+    assert practical["local"]["region"] is True and practical["local"]["site_account"] is False
+    assert "local" in {r["id"] for r in out["feed/work/practical.json"]["events"]}
+    assert "local" not in nation and "open" in nation
+    counts = out["feed/work/index.json"]["counts"]["practical"]
+    assert counts["region"]["true"] == 1 and counts["nationwide"] == 1

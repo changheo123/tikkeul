@@ -1,4 +1,4 @@
-# 작업 피드 (schema 1.0)
+# 작업 피드 (schema 1.2)
 
 피클처럼 이벤트를 대신 넣는 프로그램용이다. 화면 HTML을 읽지 않는다. 매시간 수집 뒤에 다시 만든다. 인증 없음. 시각은 한국 시간(`+09:00`).
 
@@ -6,7 +6,8 @@
 
 | 파일 | 내용 |
 |---|---|
-| `feed/work/practical.json` | 짧은 항목. 기프티콘·상품권·전자기기 + 응모 주소 있음 + 불가·현장 방문 아님. 마감 가까운 순, 같으면 금액 큰 순 |
+| `feed/work/practical.json` | 짧은 항목. 기프티콘·상품권·전자기기 + 응모 주소 있음 + 불가·현장 방문 아님. 거주지 제한은 `region`으로 표시하고 빼지 않는다. 마감 가까운 순, 같으면 금액 큰 순 |
+| `feed/work/practical_nationwide.json` | `practical.json`에서 `region`이 true인 항목을 뺀 것 |
 | `feed/work/gifticon.json` | 기프티콘만 |
 | `feed/work/giftcard.json` | 상품권·페이·포인트만 |
 | `feed/work/electronics.json` | 전자기기만 |
@@ -29,7 +30,11 @@
 
 `entry_url`은 폼이나 게시물이다. `notice_url`은 공지다. 둘은 다를 수 있다. 안내 페이지만 있으면 `entry_url`은 null이다. 짤짤보드에서 온 X 글은 `status` 주소이면서 리트윗·팔로우·인용일 때만 `entry_url`이 된다. 모음 계정이 퍼온 글은 그 조건을 못 채우면 빠진다.
 
-`requires_login.required`, `requires_identity_verification.required`, `region_restriction.restricted`, `requires_visit.required`는 true/false/null이다. `basis`가 `stated`면 글에 적힌 것이고 `inferred`면 주소로 정한 것이다. null은 확인하지 못한 것이다. 지역 제한은 거주지만이다. 매장에 가야 하는 이벤트는 `requires_visit`이고 지역 제한이 아니다.
+`requires_login.required`, `requires_site_account.required`, `requires_identity_verification.required`, `region_restriction.restricted`, `requires_visit.required`는 true/false/null이다. 1.1의 필드는 그대로 두고 1.2에서 `requires_site_account`, 짧은 항목의 `site_account`·`region`, `practical_nationwide.json`을 더했다. `basis`가 `stated`면 글에 적힌 것이고 `inferred`면 주소·이름으로 정한 것이다. null은 확인하지 못한 것이다.
+
+`requires_login.platforms`는 세션 플랫폼(`naver` `google` `youtube` `instagram` `x` `kakao`)이다. `requires_site_account`는 그 이벤트 사이트나 앱의 자체 회원이다. 국민생각함·EBS·리뷰노트·미블, 브랜드 몰·공공기관 회원가입이 여기 해당한다. 네이버·구글·유튜브·인스타·X 세션만 필요하면 `required`는 false다. 짧은 항목은 `site_account`에 그 값만 있다.
+
+지역 제한은 거주지만이다. 제목·주최(시청·구청)·본문의 시·군·구·도와 시민·구민·군민·도민·거주자·관내·주민등록을 본다. 매장·지점·장소만 있는 지명은 `requires_visit`이고 지역 제한이 아니다. 시청이 주최여도 전국 행사면 제한이 아니다. 짧은 항목의 `region`이 true여도 `practical.json`에는 남고, `practical_nationwide.json`에는 없다.
 
 로그인 추론: 네이버 폼·블로그·카페는 네이버, 유튜브 참여는 유튜브, 인스타 게시물은 인스타, X 게시물은 X. 구글 폼은 파일 업로드·이메일 수집·구글 계정이 있을 때만 로그인, 아니면 불필요. 글에 '없이'라고 있으면 그 문장이 우선한다.
 
@@ -41,4 +46,4 @@
 
 `sources`는 같은 폼·같은 게시물로 합친 출처 주소다. `form_id`가 같으면 한 건이다.
 
-필드 이름과 열거값은 1.x에서 바꾸거나 지우지 않고 추가만 한다.
+필드 이름과 열거값은 1.x에서 바꾸거나 지우지 않고 추가만 한다. `index.json`의 `counts.site_account`는 진행 중 전체이고, `counts.practical`은 짧은 목록의 로그인·사이트 가입·지역·전국 건수다.
