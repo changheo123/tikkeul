@@ -571,6 +571,13 @@ def main(argv=None):
                 sid = state.get("alias", {}).get(sid, sid)
                 if sid in db["events"]:
                     db["events"][sid]["lastSeen"] = today
+            # 이번 규칙에서 빠진 글(믿을 수 없는 X 게시물 등)은 진행 중에서 내린다
+            for rid in r.get("rejected") or []:
+                rid = state.get("alias", {}).get(rid, rid)
+                old = db["events"].get(rid)
+                if old and old.get("status") == "active":
+                    old["status"] = "ended"
+                    old["updatedAt"] = now.isoformat(timespec="seconds")
             run["sources"][name] = {"status": "ok", "listed": r.get("listed", 0), "new": stats["added"] - added0,
                                     "merged": stats["merged"] - merged0, "skipped": len(r.get("skipped", {})),
                                     "requests": f.count - req0, "sec": round(time.time() - s0, 1)}

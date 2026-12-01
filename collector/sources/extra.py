@@ -10,12 +10,18 @@ from lxml import html as LH
 
 from ..common import clean, text_of, today_kst
 from .. import forms
-from ..extract import build_event
+from ..extract import build_event, make_id
 
 ZZ = "https://zzalzzalboard.xyz/api/events"
 DK = "https://ddalkak.work/events.json"
 _SKIP_HOST = re.compile(r"ddalkak\.work|schema\.org|gstatic\.com|googleapis\.com|jsdelivr|w3\.org|fonts\.", re.I)
 _PLAT = {"instagram": "insta", "youtube": "yt", "x": "x", "twitter": "x", "naver": "naver", "blog": "naver"}
+# 모음 계정의 글을 공식 응모 게시물로 쓰지 않는다.
+_X_AGG = {"asyoopupa"}
+_X_STATUS = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/([^/?#]+)/status/(\d+)", re.I)
+_X_HOST = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/", re.I)
+_X_ACTION = re.compile(r"리트윗|리포스트|인용|(?<![A-Za-z])(?:RT|QT)(?![A-Za-z])|retweet|quote|팔로우|follow", re.I)
+_X_NOT_ACTION = re.compile(r"설문|구글\s*폼|네이버\s*폼|퀴즈")
 
 
 def _day(value):
@@ -72,6 +78,29 @@ def _prize_line(prizes):
     return " · ".join(parts) or None, winners or None
 
 
+def _x_status(url):
+    """(계정, 글번호, 정규 주소). status 글이 아니면 None."""
+    m = _X_STATUS.search(url or "")
+    if not m:
+        return None
+    return m.group(1), m.group(2), f"https://x.com/{m.group(1)}/status/{m.group(2)}"
+
+
+def _zz_x_entry(it):
+    """X 응모로 믿을 게시물. status 글이고 방법이 리트윗·팔로우·인용일 때만.
+    모음 계정(@asyoopupa)과 'X 그록봇'이 퍼온 글은 이 조건을 못 채우면 공식 응모 글이 아니다."""
+    got = _x_status(it.get("applyUrl") or "")
+    if not got:
+        return None
+    user, _num, canon = got
+    if user.lower() in _X_AGG:
+        return None
+    method = it.get("entryMethod") or ""
+    if _X_NOT_ACTION.search(method) or not _X_ACTION.search(method):
+        return None
+    return canon
+
+
 # ---- 짤짤보드 ----
 def _zz_item(it, today):
     title = clean(it.get("title") or "")
@@ -85,6 +114,12 @@ def _zz_item(it, today):
     source = (it.get("sourceUrl") or "").split("#")[0].strip()
     if not apply.startswith("http"):
         return None, "응모 주소 없음"
+    # X 주소는 위 규칙을 통과한 status 글만 응모 주소로 쓴다. 인스타·구글폼·네이버폼은 그대로 받는다.
+    if _X_HOST.search(apply):
+        canon = _zz_x_entry(it)
+        if not canon:
+            return None, "X 응모 게시물 아님"
+        apply = canon
     prize, count = _prize_line(it.get("prizes"))
     steps = [clean(s) for s in (it.get("entrySteps") or []) if clean(s)][:5]
     ann = clean(it.get("winnerAnnouncementDate") or "")
@@ -111,6 +146,9 @@ def _zz_item(it, today):
     if direct:
         ev["form_url"] = direct
         ev.setdefault("formLinks", []).append(direct)
+        ev["entry_url"] = direct
+    else:
+        ev["entry_url"] = apply
     return _remember(ev, body, [apply, source]), None
 
 
@@ -122,18 +160,21 @@ def zzalzzal(f, state, cfg):
     today = today_kst().isoformat()
     items = sorted(items, key=lambda it: it.get("createdAt") or "", reverse=True)
     cap = cfg.get("max_items") or len(items)
-    events, skipped, seen, listed = [], {}, [], 0
+    events, skipped, seen, listed, rejected = [], {}, [], 0, []
     for it in items:
-        if len(events) >= cap:
-            break
-        listed += 1
         ev, why = _zz_item(it, today)
+        # 한도에 걸린 뒤의 글도, 이미 받아 둔 믿을 수 없는 X 글은 진행 중에서 빼야 한다
+        if why == "X 응모 게시물 아님":
+            rejected.append(make_id("zz", str(it.get("id") or it.get("applyUrl") or "")))
+        if len(events) >= cap:
+            continue
+        listed += 1
         if ev:
             events.append(ev)
             seen.append(ev["id"])
         else:
             skipped[str(it.get("id") or listed)] = why
-    return {"events": events, "seen": seen, "listed": listed, "skipped": skipped}
+    return {"events": events, "seen": seen, "listed": listed, "skipped": skipped, "rejected": rejected}
 
 
 # ---- 딸깍 ----

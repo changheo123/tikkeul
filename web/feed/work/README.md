@@ -27,7 +27,7 @@
 
 ## 항목
 
-`entry_url`은 폼이나 게시물이다. `notice_url`은 공지다. 둘은 다를 수 있다. 안내 페이지만 있으면 `entry_url`은 null이다.
+`entry_url`은 폼이나 게시물이다. `notice_url`은 공지다. 둘은 다를 수 있다. 안내 페이지만 있으면 `entry_url`은 null이다. 짤짤보드에서 온 X 글은 `status` 주소이면서 리트윗·팔로우·인용일 때만 `entry_url`이 된다. 모음 계정이 퍼온 글은 그 조건을 못 채우면 빠진다.
 
 `requires_login.required`, `requires_identity_verification.required`, `region_restriction.restricted`, `requires_visit.required`는 true/false/null이다. `basis`가 `stated`면 글에 적힌 것이고 `inferred`면 주소로 정한 것이다. null은 확인하지 못한 것이다. 지역 제한은 거주지만이다. 매장에 가야 하는 이벤트는 `requires_visit`이고 지역 제한이 아니다.
 

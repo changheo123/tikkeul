@@ -36,6 +36,8 @@
 
 `practical.json`은 짧은 항목만 있다. 마감이 가까운 순이고, 마감이 같으면 금액이 큰 순이다. 전체 필드는 `feed/work.json`에서 같은 `id`로 본다.
 
+짤짤보드(`zzalzzalboard.xyz/api/events`)의 `entry_url`은 `applyUrl`이다. 인스타 게시물·구글폼·네이버폼은 그대로 받는다. X는 `x.com` 또는 `twitter.com`의 `status` 글이고 참여 방법이 리트윗·팔로우·인용일 때만 응모 주소로 쓴다. `@asyoopupa` 같은 모음 계정의 글과 `X 그록봇`이 퍼온 글은 그 조건을 못 채우면 넣지 않는다.
+
 `null`은 확인하지 못했다는 뜻이다. `basis: stated`인 `required: false`는 글에 '없이'라고 적혀 있을 때다. `basis: inferred`는 규칙으로 정한 값이다. 네이버 폼·블로그·카페, 유튜브·인스타·X 참여는 로그인이 필요하고, 구글 폼은 파일 업로드·이메일 수집·구글 계정이 아니면 로그인 불필요로 본다.
 
 응모 전에 `notice_url`의 조건을 확인하고, 로그인이 필요한 계정·본인인증은 사람 계정을 쓴다. `auto` 피드(`feed/auto.json`)는 사람 계정 없이 폼만으로 끝나는 더 좁은 목록이다.

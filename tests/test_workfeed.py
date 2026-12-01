@@ -253,9 +253,29 @@ def test_zzal_and_ddalkak_and_rss_parse():
           "sourcePlatform": "instagram", "announcementMethod": "DM"}
     ev, why = extra._zz_item(it, today)
     assert why is None and ev["url"].startswith("https://www.instagram.com/p/")
+    assert ev["entry_url"].startswith("https://www.instagram.com/p/")
     assert ev["steps"][1].startswith("댓글") and ev["count"] == 5
     old, _ = extra._zz_item({**it, "applicationPeriod": {"endDate": "2026-11-01"}}, today)
     assert old is None
+    x = {**it, "id": "x-1", "sourcePlatform": "x", "sourceType": "X 그록봇", "sourceAccount": "@too_cool_md",
+         "entryMethod": "팔로우 + RT", "applyUrl": "https://twitter.com/too_cool_md/status/2126565430156464342?s=20",
+         "sourceUrl": "https://twitter.com/too_cool_md/status/2126565430156464342?s=20"}
+    ev, why = extra._zz_item(x, today)
+    assert why is None and ev["entry_url"] == "https://x.com/too_cool_md/status/2126565430156464342"
+    quiz = {**x, "entryMethod": "퀴즈 3문항 풀고 SNS 공유", "applyUrl": "https://x.com/boksul_/status/2127064015109321104"}
+    assert extra._zz_item(quiz, today)[1] == "X 응모 게시물 아님"
+    agg = {**x, "sourceAccount": "@asyoopupa", "entryMethod": "팔로우 + RT",
+           "applyUrl": "https://x.com/asyoopupa/status/2126825929070748007"}
+    assert extra._zz_item(agg, today)[1] == "X 응모 게시물 아님"
+    form = {**agg, "entryMethod": "네이버 폼 설문 응답 후 연락처 입력",
+            "applyUrl": "https://form.naver.com/response/DWMHNmBlWBx",
+            "sourceUrl": "https://x.com/asyoopupa/status/2126512172356514236"}
+    ev, why = extra._zz_item(form, today)
+    assert why is None and ev["entry_url"].startswith("https://form.naver.com/response/")
+    gform = {**it, "applyUrl": "https://docs.google.com/forms/d/e/FORMID/viewform", "sourcePlatform": "x",
+             "sourceType": "X 그록봇", "entryMethod": "구글폼 설문 참여"}
+    ev, why = extra._zz_item(gform, today)
+    assert why is None and "FORMID" in ev["entry_url"]
 
     page = {"links": ["https://form.naver.com/response/AbCdEf"], "text": "이름과 연락처를 입력"}
     item = {"id": "ok-1", "title": "설문 이벤트", "host": {"name": "옥천군"}, "page": "https://ddalkak.work/events/ok-1",
