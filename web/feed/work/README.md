@@ -1,4 +1,4 @@
-# 작업 피드 (schema 1.2)
+# 작업 피드 (schema 1.3)
 
 피클처럼 이벤트를 대신 넣는 프로그램용이다. 화면 HTML을 읽지 않는다. 매시간 수집 뒤에 다시 만든다. 인증 없음. 시각은 한국 시간(`+09:00`).
 
@@ -6,11 +6,16 @@
 
 | 파일 | 내용 |
 |---|---|
-| `feed/work/practical.json` | 짧은 항목. 기프티콘·상품권·전자기기 + 응모 주소 있음 + 불가·현장 방문 아님. 거주지 제한은 `region`으로 표시하고 빼지 않는다. 마감 가까운 순, 같으면 금액 큰 순 |
+| `feed/work/practical.json` | 짧은 항목. 기프티콘·상품권·포인트·전자기기·실물 + 응모 주소 있음 + 불가·현장 방문 아님. 거주지 제한은 `region`으로 표시하고 빼지 않는다. 마감 가까운 순, 같으면 금액 큰 순 |
 | `feed/work/practical_nationwide.json` | `practical.json`에서 `region`이 true인 항목을 뺀 것 |
 | `feed/work/gifticon.json` | 기프티콘만 |
-| `feed/work/giftcard.json` | 상품권·페이·포인트만 |
+| `feed/work/giftcard.json` | 상품권·금액권만 |
+| `feed/work/points.json` | 포인트·페이·마일리지·캐시·적립금·상금만 |
 | `feed/work/electronics.json` | 전자기기만 |
+| `feed/work/household.json` | 생활용품만 |
+| `feed/work/food.json` | 배송 식품만 |
+| `feed/work/beauty.json` | 화장품만 |
+| `feed/work/goods.json` | 굿즈만 |
 | `feed/work.json` | 진행 중 전체, 최신 등록순 |
 | `feed/work/index.json` | cursor, 건수, 날짜 파일 |
 | `feed/work/changed/YYYY-MM-DD.json` | 그 날 새로 들어오거나 바뀐 항목 |
@@ -42,7 +47,7 @@
 
 `mission.steps`의 `action`은 `comment`, `subscribe`, `follow`, `like`, `fill_form`, `quiz` 등이다. 댓글 키워드는 `keyword`, 글에 적힌 퀴즈 정답은 `answer`, 입력 항목은 `fields`다. 정답은 글에 '정답은 …'처럼 적혀 있을 때만 채운다.
 
-`prize.category`는 `gifticon`, `giftcard`, `electronics`, `household`, `other`다. 기프티콘 `subtype`은 `coffee`(커피), `convenience`(편의점), `chicken`(치킨), `other`다. `value_basis`가 `catalog`이면 글에 금액이 없어 흔한 상품 가격으로 어림한 값이다.
+`prize.category`는 `gifticon`, `giftcard`, `points`, `electronics`, `household`, `food`, `beauty`, `goods`, `other`다. 1.2까지의 값은 그대로 두고 1.3에서 `points`, `food`, `beauty`, `goods`를 더했다. `points`는 네이버페이·카카오페이·토스 포인트·마일리지·캐시·적립금·현금·상금이다. `household` `food` `beauty` `goods`는 집으로 받는 실물이다. 가격만 깎는 할인쿠폰, 응모권, 식사권·매장 체험, 체험단처럼 서비스만 있는 것은 `other`라서 `practical.json`에 없다. 기프티콘 `subtype`은 `coffee`(커피), `convenience`(편의점), `chicken`(치킨), `other`다. `value_basis`가 `catalog`이면 글에 금액이 없어 흔한 상품 가격으로 어림한 값이다.
 
 `sources`는 같은 폼·같은 게시물로 합친 출처 주소다. `form_id`가 같으면 한 건이다.
 

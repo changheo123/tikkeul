@@ -37,8 +37,8 @@ GitHub Actions(수집·빌드)와 GitHub Pages(호스팅)만 써서 월 운영�
 
 사람은 지금 화면을 그대로 쓴다. 피클은 `feed/work/`만 읽는다. 규칙으로 만들고 LLM은 쓰지 않는다. 필드와 받는 순서는 `AGENTS.md`와 `feed/work/README.md`에 있다.
 
-- `https://changheo123.github.io/tikkeul/feed/work/practical.json` — 기프티콘·상품권·전자기기이고 응모 주소가 있는 것
-- `feed/work/gifticon.json`, `giftcard.json`, `electronics.json` — 경품별
+- `https://changheo123.github.io/tikkeul/feed/work/practical.json` — 기프티콘·상품권·포인트·전자기기·실물이고 응모 주소가 있는 것
+- `feed/work/gifticon.json`, `giftcard.json`, `points.json`, `electronics.json`, `household.json`, `food.json`, `beauty.json`, `goods.json` — 경품별
 - `feed/work.json` — 진행 중 전체(최신 등록순), `feed/work/index.json` — cursor
 - `feed/work/changed/YYYY-MM-DD.json` — 그 날 새로 들어오거나 바뀐 항목만
 
