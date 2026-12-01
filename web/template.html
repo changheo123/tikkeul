@@ -181,9 +181,13 @@ dialog::backdrop { background: var(--shade); }
   dialog { margin: auto; border-radius: 22px; }
 }
 @media (min-width: 1040px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .slogan { display: block; } }
+.ai-feed { margin: 0; padding: 5px 16px 6px; font-size: 12px; line-height: 1.45; color: var(--muted); background: var(--soft); }
+.ai-feed a { color: var(--emerald); text-decoration: underline; text-underline-offset: 2px; }
 </style>
 
 <header class="top">
+  <p class="ai-feed">AI용 최적 피드: <a href="__SITE_URL__feed/work/practical.json">__SITE_URL__feed/work/practical.json</a><br>
+  전국만 보려면 <a href="__SITE_URL__feed/work/practical_nationwide.json">practical_nationwide.json</a>, 필드 설명은 <a href="__SITE_URL__feed/work/README.md">README.md</a>.</p>
   <div class="wrap">
     <div class="brand">
       <h1><a class="logo" href="#"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v9H4z"/><path d="M4 10l2.2-4h11.6L20 10"/><path d="M12 6v13"/></svg></span>티끌모아 티끌</a></h1>
