@@ -6,7 +6,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| `feed/work/practical.json` | 기프티콘·상품권·전자기기 + 응모 주소 있음 + 불가 아님 |
+| `feed/work/practical.json` | 짧은 항목. 기프티콘·상품권·전자기기 + 응모 주소 있음 + 불가·현장 방문 아님. 마감 가까운 순, 같으면 금액 큰 순 |
 | `feed/work/gifticon.json` | 기프티콘만 |
 | `feed/work/giftcard.json` | 상품권·페이·포인트만 |
 | `feed/work/electronics.json` | 전자기기만 |
@@ -20,16 +20,18 @@
 
 ## 이어 받기
 
-1. 처음에는 `practical.json`(또는 필요한 경품 파일)을 받는다.
-2. `index.json`의 `cursor`를 저장한다.
-3. 다음부터는 `cursor`의 날짜 이후 `changed/YYYY-MM-DD.json`만 받는다.
-4. `updated_at`이 저장한 시각보다 늦지 않으면 건너뛴다. `id`로 같은 항목을 구분한다.
+1. 처음에는 `practical.json`을 받는다. 항목은 `id`, `entry_url`, 마감, 경품, 로그인·본인인증·지역·방문, 미션 행동만 있다. 같은 `id`의 전체 필드는 `feed/work.json`에 있다.
+2. `index.json`의 `cursor`(한국 시각)와 `cursor_date`를 저장한다.
+3. 다음부터는 `cursor_date`의 `changed/YYYY-MM-DD.json`과 그 다음 날을 다시 받는다. 같은 날 나중에 바뀐 항목이 그 파일에 있다.
+4. `updated_at`이 저장한 `cursor`보다 늦지 않으면 건너뛴다. `id`로 같은 항목을 구분한다. `status: merged`는 `merged_into`로 합쳐져 빠진 항목이다. `status: ended`는 마감된 항목이다.
 
 ## 항목
 
 `entry_url`은 폼이나 게시물이다. `notice_url`은 공지다. 둘은 다를 수 있다. 안내 페이지만 있으면 `entry_url`은 null이다.
 
-`requires_login.required`, `requires_identity_verification.required`, `region_restriction.restricted`는 true/false/null이다. null은 글에서 확인하지 못한 것이다.
+`requires_login.required`, `requires_identity_verification.required`, `region_restriction.restricted`, `requires_visit.required`는 true/false/null이다. `basis`가 `stated`면 글에 적힌 것이고 `inferred`면 주소로 정한 것이다. null은 확인하지 못한 것이다. 지역 제한은 거주지만이다. 매장에 가야 하는 이벤트는 `requires_visit`이고 지역 제한이 아니다.
+
+로그인 추론: 네이버 폼·블로그·카페는 네이버, 유튜브 참여는 유튜브, 인스타 게시물은 인스타, X 게시물은 X. 구글 폼은 파일 업로드·이메일 수집·구글 계정이 있을 때만 로그인, 아니면 불필요. 글에 '없이'라고 있으면 그 문장이 우선한다.
 
 `ineligible.blocked`가 true면 `reasons`에 `ended`(종료), `paid`(유료), `purchase`(구매), `fee`(참가비), `show_invite`(공연초대), `account_open`(계좌·카드), `donation`(기부) 중 해당 값이 있다. 경품 파일에는 이 항목을 넣지 않는다.
 

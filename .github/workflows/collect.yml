@@ -60,6 +60,22 @@ jobs:
       - name: 사이트 빌드(건수·링크·스크립트 검증)
         run: python build.py
 
+      - name: 작업 피드 생성 확인
+        run: |
+          python - << 'PY'
+          import json
+          from pathlib import Path
+          root = Path("_site/feed/work")
+          idx = json.loads((root / "index.json").read_text(encoding="utf-8"))
+          practical = json.loads((root / "practical.json").read_text(encoding="utf-8"))
+          assert idx.get("schema") == "tikkeul.work", idx.get("schema")
+          assert str(idx.get("cursor", "")).endswith("+09:00"), idx.get("cursor")
+          assert (root / "changed" / f"{idx['cursor_date']}.json").is_file()
+          assert practical.get("shape") == "compact" and "events" in practical
+          assert (Path("_site/feed/work.json")).is_file()
+          print("work feed", idx["counts"]["active"], "entry", idx["counts"]["with_entry_url"], "practical", practical["count"])
+          PY
+
       - name: 실제 브라우저 점검
         run: |
           python -m http.server 8765 --bind 127.0.0.1 --directory _site &

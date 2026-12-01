@@ -121,6 +121,129 @@ def _raw(i):
             "src": "t", "status": "active", "firstSeen": "2026-12-01", "cand": True, "is_restricted": False}
 
 
+def test_youtube_query_order_and_blog_ids():
+    url, kind, fid, _ = W.direct_entry(ev(url="https://www.youtube.com/watch?si=abc&v=puGIoK3RWOw&feature=youtu.be"))
+    assert url == "https://www.youtube.com/watch?v=puGIoK3RWOw" and fid == "youtube:puGIoK3RWOw"
+    blog = ev(url="https://blog.naver.com/PostView.naver?blogId=City&logNo=224010")
+    assert W.direct_entry(blog)[2] == "naverblog:city:224010"
+    # 서로 다른 폼이 둘이면 추측하지 않는다
+    two = ev(rawText="https://form.naver.com/response/AAA https://docs.google.com/forms/d/e/BBB/viewform")
+    assert W.direct_entry(two)[0] is None
+    # 단축 주소는 풀어 준 결과가 폼일 때만
+    short = ev(url="https://forms.gle/AbCdEf")
+    assert W.direct_entry(short)[0] is None
+    got = W.direct_entry(short, resolve=lambda u: "https://docs.google.com/forms/d/e/REAL/viewform")
+    assert got[0] == "https://docs.google.com/forms/d/e/REAL/viewform" and got[2] == "google:REAL"
+    # 글 주소가 단축이고, 따라간 곳이 게시물이면 그 게시물을 쓴다. 도착지가 둘이면 비운다.
+    buly = ev(url="https://buly.kr/AlnjaHB")
+    assert W.direct_entry(buly)[0] is None
+    post = W.direct_entry(buly, resolve=lambda u: "https://www.youtube.com/watch?v=abcdefghijk")
+    assert post[0] == "https://www.youtube.com/watch?v=abcdefghijk" and post[1] == "youtube"
+    assert W.direct_entry(buly, resolve=lambda u: "https://example.com/not-a-form")[0] is None
+
+
+def test_login_inferred_by_platform_and_stated_wins():
+    naver = ev(url="https://form.naver.com/response/AbCdEf")
+    assert W.requires_login(naver, "")["required"] is True
+    assert W.requires_login(naver, "")["platforms"] == ["naver"]
+    assert W.requires_login(naver, "")["basis"] == "inferred"
+    g = ev(url="https://docs.google.com/forms/d/e/FORMID/viewform")
+    assert W.requires_login(g, "이름과 이메일")["required"] is False
+    assert W.requires_login(g, "인증샷을 구글폼에 업로드")["required"] is True
+    yt = ev(url="https://www.youtube.com/watch?v=abcdefghijk", kind="댓글")
+    assert W.requires_login(yt, "")["platforms"] == ["youtube"]
+    ig = ev(url="https://www.instagram.com/reel/AbCdEfGhIj/", platHint="insta")
+    assert W.requires_login(ig, "")["platforms"] == ["instagram"]
+    # 글에 '없이'가 있으면 추론보다 우선
+    free = ev(url="https://form.naver.com/response/AbCdEf", needs=["로그인 없이 참여"])
+    assert W.requires_login(free, "로그인 없이 참여")["required"] is False
+    assert W.requires_login(free, "로그인 없이 참여")["basis"] == "stated"
+    assert W.requires_identity("", "youtube")["required"] is False
+    assert W.requires_identity("", "youtube")["basis"] == "inferred"
+    assert W.requires_identity("휴대폰 본인인증 후 응모", "google")["required"] is True
+    assert W.requires_identity("", "naver")["required"] is None
+
+
+def test_visit_is_not_region_restriction():
+    visit = ev(is_restricted=True, restriction_reason="현장 방문 필요: 지역 매장 방문·포장 체험단",
+               title="[경북/경산시] 순대국 체험단", tags=["방문 필요"])
+    region = W.region_restriction(visit, W.blob(visit))
+    assert region["restricted"] is False
+    assert W.requires_visit(visit)["required"] is True
+    home = ev(title="[재택] 텀블러 체험단", is_restricted=False)
+    assert W.requires_visit(home)["required"] is False
+    assert W.requires_visit(home)["basis"] == "stated"
+
+
+def test_prize_misses_and_experience_meals():
+    cat, sub, value, basis = W.prize_tag(ev(prize="올리브영 1만원 권 (10명)"))
+    assert cat == "giftcard" and value == 10000 and basis == "stated"
+    cat, _, value, basis = W.prize_tag(ev(prize="배달의 민족 5,000원 쿠폰"))
+    assert cat == "giftcard" and value == 5000
+    cat, sub, _, _ = W.prize_tag(ev(prize="KOICA 여권케이스 3명", prizeAll=["KOICA 여권케이스 3명", "GS25 1000원권 50명"]))
+    assert cat == "gifticon" and sub == "convenience"
+    cat, _, _, _ = W.prize_tag(ev(prize="3만원 식사권 (체험 제공)"))
+    assert cat == "other"
+    cat, sub, value, basis = W.prize_tag(ev(prize="", title="서버최초 도전 기프티콘이벤트"))
+    assert cat == "gifticon" and sub == "other"
+    assert W.prize_tag(ev(prize="풀무원 김치냉장고 148L"))[0] == "electronics"
+    assert W.prize_tag(ev(prize="사운독 경품·지니뮤직 이용권"))[0] == "giftcard"
+    assert W.prize_tag(ev(prize="헬스장 1개월 이용권"))[0] == "other"
+    assert W.prize_tag(ev(prize="withsome 스타 스트로베리 에어팟/버즈 케이스"))[0] == "other"
+    assert W.prize_tag(ev(prize="4K 드론으로 찍은 영상, 창원사랑상품권 이벤트"))[0] == "giftcard"
+
+
+def test_deadline_clock_and_compact_practical():
+    from collector.common import deadline_passed
+    import datetime as dt
+    kst = dt.timezone(dt.timedelta(hours=9))
+    noon = dt.datetime(2026, 12, 1, 12, 0, tzinfo=kst)
+    assert deadline_passed("2026-12-01", "09:00", dt.date(2026, 12, 1), noon) is True
+    assert deadline_passed("2026-12-01", None, dt.date(2026, 12, 1), noon) is False
+    e = ev(end="2026-12-01", endTime="6:00")
+    assert W.mission(e, "", "2026-12-01")["deadline"] == "2026-12-01T06:00:00+09:00"
+    e = ev(end="2026-12-01", endTime="24:00")
+    assert W.mission(e, "", "2026-12-01")["deadline"] == "2026-12-01T23:59:59+09:00"
+    events = {
+        "soon": {**_raw("soon"), "end": "2026-12-02", "endTime": "09:00", "prize": "스타벅스 아메리카노",
+                 "url": "https://docs.google.com/forms/d/e/AAA/viewform", "addedAt": "2026-12-01T01:00:00+09:00"},
+        "rich": {**_raw("rich"), "end": "2026-12-02", "prize": "네이버페이 5만원",
+                 "url": "https://form.naver.com/response/BBB", "addedAt": "2026-12-01T02:00:00+09:00"},
+        "later": {**_raw("later"), "end": "2026-12-20", "prize": "메가커피 아메리카노",
+                  "url": "https://www.youtube.com/watch?v=abcdefghijk", "addedAt": "2026-12-01T03:00:00+09:00"},
+        "visit": {**_raw("visit"), "prize": "스타벅스 아메리카노", "url": "https://www.instagram.com/p/AbCdEfGhIjK/",
+                  "is_restricted": True, "restriction_reason": "현장 방문 필요: 매장", "tags": ["방문 필요"]},
+        "gone": {**_raw("gone"), "end": "2026-12-01", "endTime": "09:00", "status": "active",
+                 "url": "https://form.naver.com/response/CCC", "prize": "편의점 상품권"},
+    }
+    now = __import__("datetime").datetime(2026, 12, 1, 12, 0, tzinfo=__import__("datetime").timezone(__import__("datetime").timedelta(hours=9)))
+    out, stats = WF.build(events, SITE, "2026-12-01", "2026-12-01T12:00:00+09:00", now=now)
+    ids = [r["id"] for r in out["feed/work/practical.json"]["events"]]
+    assert ids == ["soon", "rich", "later"]  # 마감 빠른 순, 같은 날이면 금액 큰 순. 방문·지난 시각은 제외
+    row = out["feed/work/practical.json"]["events"][0]
+    assert set(row) <= {"id", "title", "entry_url", "entry_kind", "form_id", "notice_url", "deadline",
+                        "deadline_time_known", "prize", "requires_login", "requires_identity_verification",
+                        "region_restriction", "requires_visit", "mission"}
+    assert "sources" not in row and row["requires_login"]["basis"] == "inferred"
+    assert "gone" not in [r["id"] for r in out["feed/work.json"]["events"]]
+    changed = {r["id"]: r["status"] for r in out["feed/work/changed/2026-12-01.json"]["events"]}
+    assert changed.get("gone") == "ended"
+    assert out["feed/work/index.json"]["cursor_date"] == "2026-12-01"
+    assert stats["region"]["true"] == 0
+
+
+def test_same_post_keeps_earlier_id():
+    from collector.cleanup import dedupe_forms, post_key
+    assert post_key("https://www.youtube.com/watch?si=1&v=abcdefghijk") == "youtube:abcdefghijk"
+    old = {"id": "old", "status": "active", "url": "https://youtu.be/abcdefghijk", "srcUrls": [], "formLinks": [],
+           "firstSeen": "2026-11-01", "cand": True}
+    new = {"id": "new", "status": "active", "url": "https://www.youtube.com/watch?v=abcdefghijk", "entry_url": "https://www.youtube.com/watch?v=abcdefghijk",
+           "srcUrls": [], "formLinks": [], "firstSeen": "2026-12-01", "cand": False}
+    assert dedupe_forms({"events": {"old": old, "new": new}}) == 1
+    assert old["status"] == "active" and new["status"] == "merged" and new["excluded"] == "old"
+    assert old["entry_url"].startswith("https://www.youtube.com/watch")
+
+
 def test_zzal_and_ddalkak_and_rss_parse():
     today = "2026-12-01"
     it = {"id": "evt-1", "title": "커피 댓글 이벤트", "organizer": "카페", "summary": "댓글 이벤트",

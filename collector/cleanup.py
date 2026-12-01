@@ -4,8 +4,9 @@ import json
 import os
 import re
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
-from .common import instagram_posted_in, sub_years
+from .common import instagram_posted_in, now_kst, sub_years
 from .verify import title_is_stale
 
 # 게시일보다 이 만큼 뒤면 연도 없는 일정이 한 해(또는 두 해) 밀린 것이다
@@ -75,6 +76,7 @@ def close_shifted(db, today):
         if e.get("status") == "active" and ((realigned and e.get("end") and e["end"] < today) or title_is_stale(e)):
             e["status"] = "ended"
             e["ended_reason"] = "게시일 또는 본문 연도가 지난 행사를 가리킴"
+            e["updatedAt"] = now_kst().isoformat(timespec="seconds")
             res["ended"] += 1
     return res
 
@@ -89,16 +91,6 @@ _FORM_KEY = (
     ("tally", re.compile(r"tally\.so/r/([\w\-]+)", re.I)),
     ("walla", re.compile(r"walla\.my/survey/([\w\-]+)", re.I)),
 )
-# 같은 게시물이면 같은 응모. 채널 홈·검색 주소는 키가 없다.
-_POST_KEY = (
-    ("youtube", re.compile(r"(?:youtube\.com/(?:watch\?v=|shorts/|live/)|youtu\.be/)([\w\-]{6,})", re.I)),
-    ("instagram", re.compile(r"instagram\.com/(?:reel|p)/([\w\-]+)", re.I)),
-    ("x", re.compile(r"(?:x|twitter)\.com/(?:[^/\s?#]+/status|i/status)/(\d+)", re.I)),
-    ("naverblog", re.compile(r"blog\.naver\.com/([^/?#]+)/(\d+)", re.I)),
-    ("navercafe", re.compile(r"cafe\.naver\.com/([^/?#]+)/(\d+)", re.I)),
-)
-
-
 def form_key(url):
     """같은 응모 폼이면 같은 키. 쿼리·/viewform·/edit 차이는 무시한다."""
     for name, rx in _FORM_KEY:
@@ -108,24 +100,80 @@ def form_key(url):
     return None
 
 
+def _host(url):
+    try:
+        host = (urlparse(url).netloc or "").lower()
+    except Exception:
+        return ""
+    return host[4:] if host.startswith("www.") else host
+
+
 def post_key(url):
-    """같은 게시물(영상·인스타·글)이면 같은 키."""
-    for name, rx in _POST_KEY:
-        m = rx.search(url or "")
-        if not m:
-            continue
-        if name in ("naverblog", "navercafe"):
-            return f"{name}:{m.group(1).lower()}:{m.group(2)}"
-        return f"{name}:{m.group(1)}"
+    """같은 게시물(영상·인스타·글)이면 같은 키. v=가 첫 쿼리가 아니어도 같은 영상이다."""
+    if not url:
+        return None
+    try:
+        p = urlparse(url)
+    except Exception:
+        return None
+    host = _host(url)
+    if host == "youtu.be" or host.endswith("youtube.com"):
+        vid = None
+        if host == "youtu.be":
+            vid = p.path.strip("/").split("/")[0] if p.path.strip("/") else None
+        else:
+            vid = (parse_qs(p.query).get("v") or [None])[0]
+            if not vid:
+                m = re.search(r"/(?:shorts|live|embed|v)/([\w-]{6,})", p.path)
+                vid = m.group(1) if m else None
+        if vid and re.fullmatch(r"[\w-]{6,}", vid):
+            return "youtube:" + vid
+    if host.endswith("instagram.com"):
+        m = re.search(r"/(?:reel|reels|p|tv)/([\w-]{5,})", p.path, re.I)
+        if m:
+            return "instagram:" + m.group(1)
+    if host in ("x.com", "twitter.com"):
+        m = re.search(r"/(?:[^/]+/status|i/status)/(\d+)", p.path)
+        if m:
+            return "x:" + m.group(1)
+    if host.endswith("blog.naver.com"):
+        qs = parse_qs(p.query)
+        bid, log = (qs.get("blogId") or [None])[0], (qs.get("logNo") or [None])[0]
+        if bid and log and str(log).isdigit():
+            return f"naverblog:{bid.lower()}:{log}"
+        m = re.match(r"/([^/?#]+)/(\d+)", p.path or "")
+        if m and m.group(1).lower() not in ("postview.naver",):
+            return f"naverblog:{m.group(1).lower()}:{m.group(2)}"
+    if host.endswith("cafe.naver.com"):
+        qs = parse_qs(p.query)
+        club = (qs.get("clubid") or qs.get("clubId") or [None])[0]
+        art = (qs.get("articleid") or qs.get("articleId") or [None])[0]
+        if club and art and str(art).isdigit():
+            return f"navercafe:{str(club).lower()}:{art}"
+        m = re.search(r"/cafes/([^/]+)/articles/(\d+)", p.path or "")
+        if m:
+            return f"navercafe:{m.group(1).lower()}:{m.group(2)}"
+        m = re.match(r"/([^/?#]+)/(\d+)", p.path or "")
+        if m:
+            return f"navercafe:{m.group(1).lower()}:{m.group(2)}"
     return None
 
 
 def event_key(e):
-    """합칠 때 쓰는 키. 폼 아이디가 있으면 게시물 키보다 우선한다."""
-    for u in (e.get("form_url"), e.get("entry_url"), e.get("candidate_url"), e.get("url")):
+    """합칠 때 쓰는 키. 폼 아이디가 있으면 게시물 키보다 우선한다.
+    대표 주소에 폼이 없고 폼 링크가 하나뿐이면 그 아이디를 쓴다. 여러 폼이면 맞추지 않는다."""
+    primary = (e.get("form_url"), e.get("entry_url"), e.get("candidate_url"), e.get("url"))
+    for u in primary:
         k = form_key(u or "")
         if k:
             return k
+    linked = []
+    for u in e.get("formLinks") or []:
+        k = form_key(u or "")
+        if k and k not in linked:
+            linked.append(k)
+    if len(linked) == 1:
+        return linked[0]
     for u in (e.get("entry_url"), e.get("candidate_url"), e.get("url")):
         k = post_key(u or "")
         if k:
@@ -166,16 +214,17 @@ def dedupe_forms(db):
     for rows in groups.values():
         if len(rows) < 2:
             continue
+        # 진행 중을 남기되, 그 안에서는 먼저 본 id를 유지한다. 나중에 주소가 생겨도 id가 바뀌지 않는다.
         rows.sort(key=lambda e: (
             e.get("status") != "active",
-            bool(e.get("cand", True)),
-            not e.get("entry_url"),
             e.get("firstSeen") or "9999",
             e["id"],
         ))
         keep, rest = rows[0], rows[1:]
         urls = keep.setdefault("srcUrls", [])
         links = keep.setdefault("formLinks", [])
+        stamp = now_kst().isoformat(timespec="seconds")
+        changed = False
         for e in rest:
             for u in [e.get("url"), *(e.get("srcUrls") or [])]:
                 if u and u not in urls:
@@ -183,11 +232,23 @@ def dedupe_forms(db):
             for u in e.get("formLinks") or []:
                 if u not in links:
                     links.append(u)
-            if not keep.get("form_url") and e.get("form_url"):
-                keep["form_url"] = e["form_url"]
+            for k in ("form_url", "entry_url", "candidate_url", "endTime"):
+                if not keep.get(k) and e.get(k):
+                    keep[k] = e[k]
+                    changed = True
+            if not keep.get("steps") and e.get("steps"):
+                keep["steps"] = e["steps"]
+                changed = True
+            if e.get("cand") is False and keep.get("cand") is not False:
+                keep["cand"] = False
+                changed = True
             _remember_source(keep, e)
             e["status"], e["excluded"] = "merged", keep["id"]
+            e["updatedAt"] = stamp
             merged += 1
+            changed = True
+        if changed:
+            keep["updatedAt"] = stamp
     return merged
 
 

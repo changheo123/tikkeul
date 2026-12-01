@@ -2,11 +2,12 @@
 # 수집·태깅·중복 제거는 전부 규칙이다. LLM을 호출하지 않는다.
 import datetime as dt
 
-from .enrich import enrich, prize_items
+from .common import deadline_passed
+from .enrich import enrich
 from . import notices as N
 from . import worktags as W
 
-SCHEMA_VERSION = "1.0"
+SCHEMA_VERSION = "1.1"
 TZ = "+09:00"
 DAY_WINDOW = 30
 PRACTICAL = ("gifticon", "giftcard", "electronics")
@@ -25,24 +26,48 @@ def _day_of(stamp):
     return stamp[:10] if stamp else None
 
 
-def item(e, today, notice_text=""):
+def _ready(e):
+    e = dict(e)
+    for k in ("tags", "needs", "steps", "reasons"):
+        if not isinstance(e.get(k), list):
+            e[k] = []
+    return e
+
+
+def listed(e, today, now=None):
+    """진행 중이고 주소가 있으며, 한국 시각 기준 마감 전."""
+    if e.get("status") != "active":
+        return False
+    if not str(e.get("url") or "").startswith("http"):
+        return False
+    if deadline_passed(e.get("end"), e.get("endTime"), today, now):
+        return False
+    return True
+
+
+def item(e, today, notice_text="", resolve=None, now=None):
     text = W.blob(e, notice_text)
-    entry, kind, form_id, notice = W.direct_entry(e)
+    entry, kind, form_id, notice = W.direct_entry(e, resolve=resolve, extra_text=notice_text)
     cat, sub, value, basis = W.prize_tag(e)
-    items = prize_items(e)
     first, updated = _stamp(e)
+    plat = W.entry_platform(e)
     login = W.requires_login(e, text)
-    ident = W.requires_identity(text)
-    region = W.region_restriction(e)
+    ident = W.requires_identity(text, plat)
+    region = W.region_restriction(e, text)
+    visit = W.requires_visit(e)
     bad = W.ineligible(e, text, today)
+    if deadline_passed(e.get("end"), e.get("endTime"), today, now):
+        if "ended" not in bad["reasons"]:
+            bad = {"blocked": True, "reasons": ["ended", *bad["reasons"]]}
     srcs = W.sources_of(e)
+    status = "ended" if e.get("status") == "ended" or deadline_passed(e.get("end"), e.get("endTime"), today, now) else "active"
     return {
         "id": e["id"],
         "first_seen": first,
         "updated_at": updated,
         "title": e.get("title"),
         "organizer": e.get("org"),
-        "status": "ended" if e.get("status") == "ended" or (e.get("end") and e["end"] < today) else "active",
+        "status": status,
         "notice_url": notice,
         "entry_url": entry,
         "entry_kind": kind,
@@ -51,10 +76,11 @@ def item(e, today, notice_text=""):
         "requires_login": login,
         "requires_identity_verification": ident,
         "region_restriction": region,
+        "requires_visit": visit,
         "ineligible": bad,
         "mission": W.mission(e, text, today),
         "prize": {
-            "name": items[0] if items else (e.get("prize") or None),
+            "name": W.prize_name(e, cat),
             "category": cat,
             "subtype": sub,
             "value_krw": value,
@@ -65,8 +91,54 @@ def item(e, today, notice_text=""):
     }
 
 
+def compact(row):
+    """피클이 먼저 읽는 짧은 항목. 본문·출처 목록은 feed/work.json에 있다."""
+    mission = row.get("mission") or {}
+    steps = []
+    for s in mission.get("steps") or []:
+        steps.append({k: s.get(k) for k in ("order", "action", "platform", "keyword", "answer")})
+    login = row.get("requires_login") or {}
+    ident = row.get("requires_identity_verification") or {}
+    region = row.get("region_restriction") or {}
+    visit = row.get("requires_visit") or {}
+    prize = row.get("prize") or {}
+    return {
+        "id": row["id"],
+        "title": row.get("title"),
+        "entry_url": row.get("entry_url"),
+        "entry_kind": row.get("entry_kind"),
+        "form_id": row.get("form_id"),
+        "notice_url": row.get("notice_url"),
+        "deadline": mission.get("deadline"),
+        "deadline_time_known": mission.get("deadline_time_known"),
+        "prize": {k: prize.get(k) for k in ("name", "category", "subtype", "value_krw", "value_basis")},
+        "requires_login": {"required": login.get("required"), "platforms": login.get("platforms") or [], "basis": login.get("basis")},
+        "requires_identity_verification": {"required": ident.get("required"), "methods": ident.get("methods") or [], "basis": ident.get("basis")},
+        "region_restriction": {"restricted": region.get("restricted"), "regions": region.get("regions") or []},
+        "requires_visit": {"required": visit.get("required")},
+        "mission": {"steps": steps},
+    }
+
+
+def _sort_practical(rows):
+    """마감이 가까운 순, 같은 날이면 금액이 큰 순. 마감·금액이 없으면 뒤로."""
+    def key(r):
+        dl = r.get("deadline") or "9999-99-99"
+        val = (r.get("prize") or {}).get("value_krw")
+        return (dl, 0 if isinstance(val, int) else 1, -(val or 0), r["id"])
+    return sorted(rows, key=key)
+
+
 def _sort_new(rows):
     return sorted(rows, key=lambda r: (r.get("first_seen") or "", r.get("updated_at") or "", r["id"]), reverse=True)
+
+
+def _basis(rows, key):
+    b = {"stated": 0, "inferred": 0, "unknown": 0}
+    for r in rows:
+        v = (r.get(key) or {}).get("basis")
+        b[v if v in b else "unknown"] += 1
+    return b
 
 
 def _counts(rows):
@@ -95,18 +167,45 @@ def _counts(rows):
         "login": bucket("requires_login"),
         "identity": bucket("requires_identity_verification"),
         "region": bucket("region_restriction", "restricted"),
+        "visit": bucket("requires_visit"),
+        "login_basis": _basis(rows, "requires_login"),
+        "identity_basis": _basis(rows, "requires_identity_verification"),
         "ineligible": {"blocked": blocked, "by_reason": reasons},
         "category": cats,
         "gifticon_subtype": subs,
     }
 
 
-def build(events, site, today, generated_at, notice_store=None):
-    """events: db['events'] 원본(dict). 진행 중만 작업 피드에 싣고, 바뀐 날은 종료 포함.
-    반환: ({상대경로: 내용}, 집계)."""
+def _eligible(row):
+    """응모 주소가 있고, 유료·종료·현장 방문이 아닌 실용 경품."""
+    if not row.get("entry_url") or row["ineligible"]["blocked"]:
+        return False
+    if (row.get("requires_visit") or {}).get("required") is True:
+        return False
+    return row["prize"]["category"] in PRACTICAL
+
+
+def build(events, site, today, generated_at, notice_store=None, resolve=None, now=None):
+    """events: db['events'] 원본(dict). 진행 중만 작업 피드에 싣고, 바뀐 날은 종료·병합 포함.
+    반환: ({상대경로: 내용}, 집계). today는 YYYY-MM-DD 또는 date."""
+    if isinstance(today, dt.datetime):
+        today = today.date().isoformat()
+    elif isinstance(today, dt.date):
+        today = today.isoformat()
+    else:
+        today = str(today)[:10]
     rows = {}
     changed = {}
     for e in events.values():
+        if e.get("status") == "merged":
+            first, updated = _stamp(e)
+            day = _day_of(updated) or _day_of(first)
+            if day:
+                changed.setdefault(day, []).append({
+                    "id": e["id"], "status": "merged", "merged_into": e.get("excluded"),
+                    "first_seen": first, "updated_at": updated,
+                })
+            continue
         if e.get("status") not in ("active", "ended"):
             continue
         if not str(e.get("url") or "").startswith("http"):
@@ -116,16 +215,16 @@ def build(events, site, today, generated_at, notice_store=None):
             text, _meta = N.text_for(notice_store, e)
             notice = text or ""
         flag = e.get("is_restricted")
-        try:
-            enriched = enrich(e)
-        except Exception:
-            continue
+        enriched = enrich(_ready(e))
         # enrich는 불확실(None)을 false로 바꾸므로, 작업 피드에는 원래 값을 남긴다
         enriched["is_restricted"] = True if flag is True else False if flag is False else None
-        row = item(enriched, today, notice)
+        row = item(enriched, today, notice, resolve=resolve, now=now)
         day = _day_of(row.get("updated_at")) or _day_of(row.get("first_seen"))
         if day:
             changed.setdefault(day, []).append(row)
+        # 시각까지 지나 이번 빌드에서 끝난 글은 오늘 changed에도 실어, 날짜 파일만 보는 쪽이 빼도록 한다
+        if row["status"] == "ended" and e.get("status") != "ended" and day != today:
+            changed.setdefault(today, []).append(row)
         if row["status"] != "active":
             continue
         rows[row["id"]] = row
@@ -136,20 +235,29 @@ def build(events, site, today, generated_at, notice_store=None):
         "ordered_by": "first_seen_desc",
         "docs_url": site + "feed/work/README.md",
         "cursor": generated_at,
+        "cursor_date": (generated_at or "")[:10],
+        "incremental": "cursor의 날짜(cursor_date) changed 파일부터 다시 받는다. updated_at이 저장한 cursor보다 늦은 항목만 반영한다.",
     }
     out = {"feed/work.json": head | {"count": len(ordered), "events": ordered}}
     practical = {}
     for cat, name in (("gifticon", "gifticon"), ("giftcard", "giftcard"), ("electronics", "electronics")):
-        picked = [r for r in ordered if r["prize"]["category"] == cat and r.get("entry_url") and not r["ineligible"]["blocked"]]
+        picked = [r for r in ordered if r["prize"]["category"] == cat and _eligible(r)]
         practical[cat] = picked
         out[f"feed/work/{name}.json"] = head | {"filter": cat, "count": len(picked), "events": picked}
-    union, seen = [], set()
+    union = []
+    seen = set()
     for cat in PRACTICAL:
         for r in practical[cat]:
             if r["id"] not in seen:
                 seen.add(r["id"])
-                union.append(r)
-    out["feed/work/practical.json"] = head | {"filter": list(PRACTICAL), "count": len(union), "events": union}
+                union.append(compact(r))
+    union = _sort_practical(union)
+    out["feed/work/practical.json"] = head | {
+        "ordered_by": "deadline_asc_value_desc",
+        "shape": "compact",
+        "detail": site + "feed/work.json",
+        "filter": list(PRACTICAL), "count": len(union), "events": union,
+    }
 
     start = dt.date.fromisoformat(today) - dt.timedelta(days=DAY_WINDOW - 1)
     days, changes = [], []
@@ -194,8 +302,10 @@ SCHEMA = {
         "schema": {"const": "tikkeul.work"},
         "schema_version": {"const": SCHEMA_VERSION},
         "generated_at": {"type": "string"},
-        "cursor": {"type": "string", "description": "이 파일을 만든 시각. 다음에 바꿀 때는 이 시각 이후의 changed 파일만 받는다"},
-        "ordered_by": {"const": "first_seen_desc"},
+        "cursor": {"type": "string", "description": "이 파일을 만든 시각(+09:00). cursor_date의 changed 파일부터 다시 받고, updated_at이 이 시각보다 늦은 것만 반영한다"},
+        "cursor_date": {"type": "string"},
+        "ordered_by": {"enum": ["first_seen_desc", "deadline_asc_value_desc"]},
+        "shape": {"enum": ["compact"]},
         "count": {"type": "integer"},
         "events": {"type": "array", "items": {"$ref": "#/$defs/event"}},
     },
@@ -207,7 +317,7 @@ SCHEMA = {
             "id": {"type": "string"},
             "first_seen": _S, "updated_at": _S,
             "title": _S, "organizer": _S,
-            "status": {"enum": ["active", "ended"]},
+            "status": {"enum": ["active", "ended", "merged"]},
             "notice_url": _S,
             "entry_url": {**_S, "description": "확정된 폼·게시물 주소. 안내 페이지뿐이면 null"},
             "entry_kind": {"enum": ["google_form", "naver_form", "other_form", "youtube", "instagram", "x", "blog", None]},

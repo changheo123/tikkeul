@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from collector.common import now_kst
-from collector import agentfeed, cleanup, feed, notices, workfeed
+from collector import agentfeed, cleanup, feed, notices, workfeed, worktags
 from collector.enrich import enrich
 
 ROOT = Path(__file__).resolve().parent
@@ -197,8 +197,24 @@ def main():
         (tmp / rel).write_text(body if isinstance(body, str) else json.dumps(body, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     shutil.copy(ROOT / "web" / "feed" / "README.md", tmp / "feed" / "README.md")
     # 피클용 작업 피드: 최신 등록순, 폼·게시물 주소, 태그, 경품 필터. 화면 데이터와 별개로 DB에서 만든다.
-    wf, wf_stats = workfeed.build(db["events"], site_url(), today, now.isoformat(timespec="seconds"), nstore)
-    assert wf["feed/work.json"]["count"] == len([e for e in db["events"].values() if e.get("status") == "active" and str(e.get("url") or "").startswith("http") and (not e.get("end") or e["end"] >= today)]), "작업 피드 건수 불일치"
+    state_links = (state.get("shortlinks") or {})
+
+    def _resolved(url):
+        """단축 주소를 따라간 결과. 폼이거나, 도착지가 게시물일 때만. 그 외는 추측하지 않는다."""
+        hit = state_links.get(url) or state_links.get((url or "").split("?")[0])
+        if not isinstance(hit, dict) or hit.get("status") == "error":
+            return None
+        if hit.get("status") == "form" and hit.get("final"):
+            return hit["final"]
+        dest = hit.get("to") or ""
+        if worktags.canonical_form(dest) or worktags.canonical_post(dest)[0]:
+            return dest
+        return None
+
+    wf, wf_stats = workfeed.build(db["events"], site_url(), today, now.isoformat(timespec="seconds"), nstore, resolve=_resolved, now=now)
+    assert wf["feed/work.json"]["count"] == len([e for e in db["events"].values() if workfeed.listed(e, today, now)]), "작업 피드 건수 불일치"
+    assert wf["feed/work/practical.json"].get("shape") == "compact", "practical.json은 짧은 항목이어야 한다"
+    assert wf["feed/work/index.json"]["cursor"].endswith("+09:00"), "작업 피드 cursor는 한국 시각이어야 한다"
     for rel, body in wf.items():
         path = tmp / rel
         path.parent.mkdir(parents=True, exist_ok=True)

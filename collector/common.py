@@ -160,6 +160,64 @@ def iso(d):
     return d.isoformat() if d else None
 
 
+def clock_parts(time):
+    """'H:MM'·'HH:MM'·'HH:MM:SS' → (시, 분, 초). 24:00은 (24, 0, 0). 해석 불가면 None."""
+    if time is None or time == "":
+        return None
+    m = re.fullmatch(r"(\d{1,2}):(\d{2})(?::(\d{2}))?", str(time).strip())
+    if not m:
+        return None
+    h, mi, s = int(m.group(1)), int(m.group(2)), int(m.group(3) or 0)
+    if (h, mi, s) == (24, 0, 0):
+        return (24, 0, 0)
+    if h > 23 or mi > 59 or s > 59:
+        return None
+    return (h, mi, s)
+
+
+def deadline_at(end, end_time, end_of_day=True):
+    """마감 시각(KST, timezone 있음). 시각이 없으면 그날 23:59:59(end_of_day) 또는 00:00."""
+    if not end:
+        return None
+    try:
+        y, mo, d = (int(x) for x in str(end)[:10].split("-"))
+        dt.date(y, mo, d)
+    except (ValueError, TypeError):
+        return None
+    parts = clock_parts(end_time)
+    if parts == (24, 0, 0):
+        h, mi, s = (23, 59, 59) if end_of_day else (0, 0, 0)
+    elif parts is None:
+        h, mi, s = (23, 59, 59) if end_of_day else (0, 0, 0)
+    else:
+        h, mi, s = parts
+    return dt.datetime(y, mo, d, h, mi, s, tzinfo=KST)
+
+
+def deadline_passed(end, end_time, today, now=None):
+    """한국 날짜(와 시각) 기준으로 마감이 지났으면 True. 시각이 없고 마감일이 오늘이면 아직 진행.
+    today는 YYYY-MM-DD 문자열 또는 date."""
+    if not end:
+        return False
+    end = str(end)[:10]
+    if isinstance(today, dt.datetime):
+        today = today.date().isoformat()
+    elif isinstance(today, dt.date):
+        today = today.isoformat()
+    else:
+        today = str(today)[:10]
+    if end < today:
+        return True
+    if end > today or not end_time or now is None:
+        return False
+    dl = deadline_at(end, end_time, end_of_day=False)
+    if dl is None:
+        return False
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=KST)
+    return now >= dl
+
+
 def norm_date(v):
     """여러 날짜 표기를 YYYY-MM-DD로. 해석할 수 없으면 None(임의로 추측하지 않음)."""
     if v is None or v == "":

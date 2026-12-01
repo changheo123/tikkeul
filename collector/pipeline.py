@@ -14,7 +14,7 @@ from pathlib import Path
 from lxml import html as LH
 
 from . import backfill, cleanup, electronics, forms, notices, proof, restrict, verify
-from .common import Fetcher, norm_date, now_kst, today_kst
+from .common import Fetcher, deadline_passed, norm_date, now_kst, today_kst
 from .extract import norm_url, norm_title, is_show_invite, pay_required
 from .sources import events_kr, public_boards, api_sources, aggregators, experience, contest_boards, open_sources, extra
 
@@ -263,7 +263,7 @@ def update_status(db, today, cfg):
         if e.get("status") in ("rejected", "removed", "excluded", "merged"):
             continue
         if e.get("status") != "ended":
-            if e.get("end") and e["end"] < today:
+            if deadline_passed(e.get("end"), e.get("endTime"), today, now_kst()):
                 e["status"] = "ended"
                 e["updatedAt"] = now_kst().isoformat(timespec="seconds")
             else:
@@ -392,11 +392,25 @@ def process_forms(db, state, today, cfg):
         text = " ".join(x or "" for x in [e.get("title"), e.get("prize"), e.get("url"), *(e.get("steps") or []), *(e.get("needs") or []),
                                           *(e.get("srcUrls") or []), e.get("rawText")])
         final, pending = forms.pick(text, e.get("formLinks") or [], resolver if active else None)
+        # 글 주소 자체가 buly·t.co 같은 단축이면, 본문 스캔에 없어도 그 주소만 따라간다.
+        own = (e.get("url") or "").split("?")[0]
+        if not final and active and forms.SHORT_HOST.match(own):
+            got, st = resolver(own)
+            if got:
+                final, pending = got, []
+            elif st == "unverified" and own not in pending:
+                pending.append(own)
         if final:
             res["direct" if not (e.get("formLinks") and final not in e["formLinks"] and final not in text) else "short_ok"] += 1
         return final, pending
 
     events = list(db["events"].values())
+    # 주소 자체가 단축 폼인 글(forms.gle·naver.me)을 먼저 푼다. 뒤쪽 페이지 조회에 예산을 다 쓰지 않게 한다.
+    events.sort(key=lambda e: (
+        0 if forms.SHORT_HOST.match(e.get("url") or "") or e.get("formPending") else 1,
+        e.get("end") or "9999",
+        e.get("id") or "",
+    ))
     for e in events:
         e.setdefault("form_url", None)
         if e["form_url"]:
