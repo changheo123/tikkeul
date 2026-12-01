@@ -408,6 +408,10 @@ def test_no_old_brand_in_site_source():
         assert "틈틈" not in text and "줍줍" not in text, rel
     tpl = (ROOT / "web/template.html").read_text(encoding="utf-8")
     assert "티끌모아 티끌" in tpl and "__SITE_URL__assets/og.png" in tpl and tpl.count("/*__DATA__*/") == 1
+    assert 'class="ai-feed"' in tpl and "AI용 최적 피드: " in tpl and "practical_nationwide.json" in tpl
+    llms = (ROOT / "web/llms.txt").read_text(encoding="utf-8")
+    assert llms.startswith("AI용 최적 피드: __SITE_URL__feed/work/practical.json\n")
+    assert "practical_nationwide.json" in llms.split("\n", 2)[1] and "README.md" in llms.split("\n", 2)[1]
     assert 'class="mk"' in tpl and not re.search(r'class="mk"[^>]*>\s*티\s*<', tpl)  # 로고 배지가 첫 글자를 한 번 더 보여 '티티끌'이 되지 않는다
     assert 'localStorage' in tpl and '"tt-fav"' in tpl and '"tt-done"' in tpl  # 저장 기록 호환
 

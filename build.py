@@ -164,10 +164,13 @@ def main():
             '<link rel="icon" type="image/png" href="assets/icon-192.png">\n'
             '<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">\n'
             '<link rel="manifest" href="assets/site.webmanifest">\n'
+            '<link rel="alternate" type="application/json" title="AI용 최적 피드" href="feed/work/practical.json">\n'
             '<link rel="alternate" type="application/json" title="이벤트 피드(JSON)" href="feed/events.json">\n'
             '<link rel="alternate" type="application/json" title="작업 피드(JSON)" href="feed/work.json">\n'
             '<link rel="alternate" type="application/atom+xml" title="새 이벤트(Atom)" href="feed/atom.xml">\n'
             f'{page.split("<header", 1)[0]}</head>\n<body>\n<header{page.split("<header", 1)[1]}\n</body></html>\n')
+    assert "AI용 최적 피드: " in html and "feed/work/practical.json" in html, "첫 화면에 AI 피드 안내가 없다"
+    assert '<link rel="alternate" type="application/json" title="AI용 최적 피드" href="feed/work/practical.json">' in html
     (tmp / "index.html").write_text(html, encoding="utf-8")
     current = [x for x in events if x["id"] in live_ids]
     # 기계용 피드: 진행 중 전체(기본 목록 밖의 제한 이벤트도 표시값과 함께). 스키마를 같이 공개한다
@@ -224,7 +227,9 @@ def main():
     (tmp / "feed" / "work").mkdir(parents=True, exist_ok=True)
     shutil.copy(ROOT / "web" / "feed" / "work" / "README.md", tmp / "feed" / "work" / "README.md")
     meta["work"] = {k: wf_stats[k] for k in ("active", "with_entry_url", "practical", "category", "ineligible") if k in wf_stats}
-    (tmp / "llms.txt").write_text((ROOT / "web" / "llms.txt").read_text(encoding="utf-8").replace("__SITE_URL__", site_url()), encoding="utf-8")
+    llms = (ROOT / "web" / "llms.txt").read_text(encoding="utf-8").replace("__SITE_URL__", site_url())
+    assert llms.startswith("AI용 최적 피드: "), "llms.txt는 AI 피드 주소로 시작해야 한다"
+    (tmp / "llms.txt").write_text(llms, encoding="utf-8")
     (tmp / "data" / "extra.json").write_text(json.dumps({"events": extra}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     archive = json.dumps({"events": ended}, ensure_ascii=False, separators=(",", ":"))
     # 같은 사이트(_site/data)에 둔다. 새 화면은 archive.json, 기존 주소 data/ended.json 도 그대로 연다

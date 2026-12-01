@@ -1,14 +1,31 @@
+AI용 최적 피드: __SITE_URL__feed/work/practical.json
+전국만 보려면 __SITE_URL__feed/work/practical_nationwide.json, 필드 설명은 __SITE_URL__feed/work/README.md.
+
 # 티끌모아 티끌
 
-> 무료 경품·댓글·퀴즈·설문 이벤트를 매시간 모아 보여 주는 한국어 사이트. 화면은 JS로 그려지므로 프로그램은 아래 JSON 피드를 쓰세요.
+> 무료 경품·댓글·퀴즈·설문 이벤트를 매시간 모아 보여 주는 한국어 사이트. 화면은 JS로 그려지므로 프로그램은 아래 JSON 피드를 쓰세요. 시각은 한국 시간(+09:00).
 
-## 기계용 피드
-- [진행 중 이벤트 전체](__SITE_URL__feed/events.json): 고정 스키마 JSON, 한국 시간(+09:00)
+## 피클용 작업 피드
+
+먼저 `practical.json`을 받는다. 기프티콘·상품권·전자기기이고 응모 주소가 있으며, 유료·종료·현장 방문이 아닌 짧은 항목이다. 거주지 제한은 `region: true`로 표시만 하고 빼지 않는다. 전국만 쓰려면 `practical_nationwide.json`을 받는다.
+
+- `entry_url`: 실제로 여는 폼·영상·게시물. 안내 페이지만 있으면 null. `notice_url`은 공지다.
+- `requires_login`: 세션 플랫폼(naver, google, youtube, instagram, x, kakao). `{required, platforms, basis}`.
+- `requires_site_account`: 이벤트 사이트·앱의 자체 회원. `{required, site, basis}`. 세션만 필요하면 required는 false. 짧은 항목의 `site_account`는 그 required만 둔다.
+- `region`: 짧은 항목의 거주지 제한. 전체 항목은 `region_restriction` `{restricted, regions, reason, basis}`.
+- `mission.steps[]`: `action`(comment, subscribe, follow, like, fill_form, quiz 등), `keyword`, `answer`.
+
+이어 받기: `feed/work/index.json`의 `cursor`(생성 시각)와 `cursor_date`를 저장한다. 다음부터는 그 날짜의 `feed/work/changed/YYYY-MM-DD.json`과 그다음 날을 다시 받고, `updated_at`이 저장한 `cursor`보다 늦은 항목만 반영한다. `id`는 바뀌지 않는다.
+
+- [작업 피드 문서](__SITE_URL__feed/work/README.md)
+- [작업 피드 목록](__SITE_URL__feed/work/index.json)
+- [진행 중 전체](__SITE_URL__feed/work.json)
+
+## 다른 기계용 피드
+- [진행 중 이벤트 전체](__SITE_URL__feed/events.json): 고정 스키마 JSON
 - [일자별 신규 이벤트 목록](__SITE_URL__feed/new/index.json): feed/new/YYYY-MM-DD.json
 - [새 이벤트 Atom](__SITE_URL__feed/atom.xml)
-- [자동 응모 가능(auto_ok=true)만](__SITE_URL__feed/auto.json): 작은 파일, 먼저 이것을 쓰세요
+- [자동 응모 가능(auto_ok=true)만](__SITE_URL__feed/auto.json)
 - [진행 중 전체 최소 필드](__SITE_URL__feed/active-lite.json): id·응모 주소·마감·auto_ok·요구 조건
 - [JSON Schema](__SITE_URL__feed/schema.json), [경량 피드 Schema](__SITE_URL__feed/lite.schema.json)
-- [피드 문서](__SITE_URL__feed/README.md): 필드 뜻, null 규칙, 응모 방식·발표 방법 열거값, auto_ok 판단 기준
-- [작업 피드(피클)](__SITE_URL__feed/work/practical.json): 기프티콘·상품권·전자기기, 응모 주소가 있는 것만
-- [작업 피드 목록](__SITE_URL__feed/work/index.json), [작업 피드 문서](__SITE_URL__feed/work/README.md)
+- [피드 문서](__SITE_URL__feed/README.md)
