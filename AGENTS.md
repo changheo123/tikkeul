@@ -8,7 +8,8 @@
 
 | 파일 | 용도 |
 |---|---|
-| `feed/work/practical.json` | 기프티콘·상품권·전자기기이면서 응모 주소가 있고, 유료·종료 등 불가 사유가 없는 것. 먼저 이것을 읽는다 |
+| `feed/work/practical.json` | 기프티콘·상품권·전자기기이면서 응모 주소가 있고, 유료·종료 등 불가 사유가 없는 것. 먼저 이것을 읽는다. 거주지 제한은 `region: true`로 표시만 하고 빼지 않는다 |
+| `feed/work/practical_nationwide.json` | `practical.json`과 같고, `region`이 true인 항목만 뺀 것 |
 | `feed/work/gifticon.json` | 기프티콘(커피·편의점·치킨·그 외) |
 | `feed/work/giftcard.json` | 상품권·페이·포인트 |
 | `feed/work/electronics.json` | 전자기기 |
@@ -25,16 +26,17 @@
 
 - `entry_url`: 구글폼·네이버폼·유튜브 영상·인스타 게시물처럼 실제로 여는 주소. 안내 페이지뿐이면 `null`. `notice_url`은 공지 주소로 따로 둔다.
 - `form_id`: `google:…`, `naver:…`, `youtube:…`처럼 맞춘 키. 같은 키는 한 건으로 합쳐져 있고 `sources`에 출처가 있다.
-- `requires_login`: `{required, platforms, basis}`. `platforms`는 `naver` `google` `instagram` `youtube` `kakao` `x`. `basis`는 `stated`(글에 적힘) 또는 `inferred`(주소·플랫폼으로 정함).
+- `requires_login`: `{required, platforms, basis}`. `platforms`는 `naver` `google` `instagram` `youtube` `kakao` `x`. `basis`는 `stated`(글에 적힘) 또는 `inferred`(주소·플랫폼으로 정함). 세션이 있는 곳(네이버·구글·유튜브·인스타·X)의 로그인이다.
+- `requires_site_account`: `{required, site, basis}`. 이벤트 사이트·앱의 자체 회원. 세션 플랫폼만 필요하면 `required`는 false다. `site`는 국민생각함·EBS·리뷰노트·미블처럼 알려진 곳이고, 없으면 null이다. 짧은 항목의 `site_account`는 이 `required`만 둔다.
 - `requires_identity_verification`: `{required, methods, basis}`. `methods`는 `pass` `sms` `phone` `cert`.
-- `region_restriction`: `{restricted, regions, reason, basis}`. 거주지 제한만이다. 매장 방문은 `requires_visit`.
+- `region_restriction`: `{restricted, regions, reason, basis}`. 거주지 제한만이다. `regions`는 시·군·구·도 이름이다. 매장 방문·지점·장소만 있는 지명은 `requires_visit`이고 지역 제한이 아니다. 시청이 열어도 전국 행사면 false다. 짧은 항목의 `region`은 `restricted`와 같다.
 - `requires_visit`: `{required, basis, reason}`. 현장에 가야 하면 true. `practical.json`에는 넣지 않는다.
 - `ineligible`: `{blocked, reasons}`. `reasons`는 `ended` `paid` `purchase` `fee` `show_invite` `account_open` `donation`.
 - `mission.steps[]`: `action`(`comment` `subscribe` `follow` `like` `fill_form` `quiz` …), `keyword`, `answer`, `fields`, `platform`. `mission.deadline`, `mission.announce_at`, `mission.announce_methods`.
 - `prize.category`: `gifticon` `giftcard` `electronics` `household` `other`. 기프티콘 `subtype`은 `coffee` `convenience` `chicken` `other`. `value_krw`는 글에 적힌 금액(`stated`)이거나, 아메리카노·치킨처럼 흔한 상품의 대략값(`catalog`). 경품이 여러 개면 실용 경품(기프티콘·상품권·전자기기)을 대표로 둔다.
 - `first_seen`, `updated_at`: 이 사이트에 처음 들어온 시각과 마지막으로 내용이 바뀐 시각. 없는 옛 항목은 등록일 0시(한국 시간). `id`는 같은 폼·게시물이 나중에 더 보여도 먼저 등록된 것을 유지한다.
 
-`practical.json`은 짧은 항목만 있다. 마감이 가까운 순이고, 마감이 같으면 금액이 큰 순이다. 전체 필드는 `feed/work.json`에서 같은 `id`로 본다.
+`practical.json`은 짧은 항목만 있다. 마감이 가까운 순이고, 마감이 같으면 금액이 큰 순이다. `site_account`와 `region`은 참/거짓/미확인이다. 거주지 제한 항목도 여기 있고, 빼려면 `practical_nationwide.json`을 쓴다. 전체 필드는 `feed/work.json`에서 같은 `id`로 본다. `index.json`의 `counts.practical`에 로그인·사이트 가입·지역·전국 건수가 있다.
 
 짤짤보드(`zzalzzalboard.xyz/api/events`)의 `entry_url`은 `applyUrl`이다. 인스타 게시물·구글폼·네이버폼은 그대로 받는다. X는 `x.com` 또는 `twitter.com`의 `status` 글이고 참여 방법이 리트윗·팔로우·인용일 때만 응모 주소로 쓴다. `@asyoopupa` 같은 모음 계정의 글과 `X 그록봇`이 퍼온 글은 그 조건을 못 채우면 넣지 않는다.
 

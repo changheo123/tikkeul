@@ -7,7 +7,7 @@ from .enrich import enrich
 from . import notices as N
 from . import worktags as W
 
-SCHEMA_VERSION = "1.1"
+SCHEMA_VERSION = "1.2"
 TZ = "+09:00"
 DAY_WINDOW = 30
 PRACTICAL = ("gifticon", "giftcard", "electronics")
@@ -53,6 +53,7 @@ def item(e, today, notice_text="", resolve=None, now=None):
     plat = W.entry_platform(e)
     login = W.requires_login(e, text)
     ident = W.requires_identity(text, plat)
+    site = W.requires_site_account(e, text, login)
     region = W.region_restriction(e, text)
     visit = W.requires_visit(e)
     bad = W.ineligible(e, text, today)
@@ -74,6 +75,7 @@ def item(e, today, notice_text="", resolve=None, now=None):
         "form_id": form_id,
         "sources": srcs,
         "requires_login": login,
+        "requires_site_account": site,
         "requires_identity_verification": ident,
         "region_restriction": region,
         "requires_visit": visit,
@@ -98,6 +100,7 @@ def compact(row):
     for s in mission.get("steps") or []:
         steps.append({k: s.get(k) for k in ("order", "action", "platform", "keyword", "answer")})
     login = row.get("requires_login") or {}
+    site = row.get("requires_site_account") or {}
     ident = row.get("requires_identity_verification") or {}
     region = row.get("region_restriction") or {}
     visit = row.get("requires_visit") or {}
@@ -113,7 +116,9 @@ def compact(row):
         "deadline_time_known": mission.get("deadline_time_known"),
         "prize": {k: prize.get(k) for k in ("name", "category", "subtype", "value_krw", "value_basis")},
         "requires_login": {"required": login.get("required"), "platforms": login.get("platforms") or [], "basis": login.get("basis")},
+        "site_account": site.get("required"),
         "requires_identity_verification": {"required": ident.get("required"), "methods": ident.get("methods") or [], "basis": ident.get("basis")},
+        "region": region.get("restricted"),
         "region_restriction": {"restricted": region.get("restricted"), "regions": region.get("regions") or []},
         "requires_visit": {"required": visit.get("required")},
         "mission": {"steps": steps},
@@ -165,10 +170,12 @@ def _counts(rows):
         "active": len(rows),
         "with_entry_url": sum(1 for r in rows if r.get("entry_url")),
         "login": bucket("requires_login"),
+        "site_account": bucket("requires_site_account"),
         "identity": bucket("requires_identity_verification"),
         "region": bucket("region_restriction", "restricted"),
         "visit": bucket("requires_visit"),
         "login_basis": _basis(rows, "requires_login"),
+        "site_account_basis": _basis(rows, "requires_site_account"),
         "identity_basis": _basis(rows, "requires_identity_verification"),
         "ineligible": {"blocked": blocked, "by_reason": reasons},
         "category": cats,
@@ -177,12 +184,24 @@ def _counts(rows):
 
 
 def _eligible(row):
-    """응모 주소가 있고, 유료·종료·현장 방문이 아닌 실용 경품."""
+    """응모 주소가 있고, 유료·종료·현장 방문이 아닌 실용 경품.
+    거주지 제한은 빼지 않고 표시만 한다. 전국만 보려면 practical_nationwide."""
     if not row.get("entry_url") or row["ineligible"]["blocked"]:
         return False
     if (row.get("requires_visit") or {}).get("required") is True:
         return False
     return row["prize"]["category"] in PRACTICAL
+
+
+def _flat_count(rows, key):
+    """짧은 항목의 true/false/null. key는 불리언이거나 {required|restricted}."""
+    b = {"true": 0, "false": 0, "null": 0}
+    for r in rows:
+        v = r.get(key)
+        if isinstance(v, dict):
+            v = v.get("required", v.get("restricted"))
+        b["true" if v is True else "false" if v is False else "null"] += 1
+    return b
 
 
 def build(events, site, today, generated_at, notice_store=None, resolve=None, now=None):
@@ -258,6 +277,22 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
         "detail": site + "feed/work.json",
         "filter": list(PRACTICAL), "count": len(union), "events": union,
     }
+    # 거주지 제한은 practical.json에 남기고 region으로 표시한다. 전국만 쓰는 쪽은 이 파일을 본다.
+    nationwide = [r for r in union if r.get("region") is not True]
+    out["feed/work/practical_nationwide.json"] = head | {
+        "ordered_by": "deadline_asc_value_desc",
+        "shape": "compact",
+        "detail": site + "feed/work.json",
+        "filter": list(PRACTICAL) + ["nationwide"],
+        "count": len(nationwide), "events": nationwide,
+    }
+    practical_counts = {
+        "events": len(union),
+        "login": _flat_count(union, "requires_login"),
+        "site_account": _flat_count(union, "site_account"),
+        "region": _flat_count(union, "region"),
+        "nationwide": len(nationwide),
+    }
 
     start = dt.date.fromisoformat(today) - dt.timedelta(days=DAY_WINDOW - 1)
     days, changes = [], []
@@ -272,10 +307,11 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
     latest = max((r.get("updated_at") or "" for r in ordered), default=None) or None
     out["feed/work/index.json"] = head | {
         "latest_updated_at": latest,
-        "counts": _counts(ordered),
+        "counts": _counts(ordered) | {"practical": practical_counts},
         "files": {
             "all": site + "feed/work.json",
             "practical": site + "feed/work/practical.json",
+            "practical_nationwide": site + "feed/work/practical_nationwide.json",
             "gifticon": site + "feed/work/gifticon.json",
             "giftcard": site + "feed/work/giftcard.json",
             "electronics": site + "feed/work/electronics.json",
@@ -284,7 +320,7 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
         },
     }
     out["feed/work/schema.json"] = SCHEMA
-    stats = _counts(ordered) | {"practical": len(union), "files": len(out)}
+    stats = _counts(ordered) | {"practical": len(union), "practical_nationwide": len(nationwide), "practical_counts": practical_counts, "files": len(out)}
     return out, stats
 
 
@@ -323,9 +359,12 @@ SCHEMA = {
             "entry_kind": {"enum": ["google_form", "naver_form", "other_form", "youtube", "instagram", "x", "blog", None]},
             "form_id": {**_S, "description": "google:ID, naver:ID, youtube:ID 처럼 정규화된 응모 키"},
             "sources": {"type": "array"},
-            "requires_login": {"type": "object"},
+            "requires_login": {"type": "object", "description": "세션 플랫폼(naver google youtube instagram x kakao). 1.2에서도 유지"},
+            "requires_site_account": {"type": "object", "description": "이벤트 사이트 자체 회원. 세션만 필요하면 required false"},
             "requires_identity_verification": {"type": "object"},
             "region_restriction": {"type": "object"},
+            "site_account": _B,
+            "region": _B,
             "ineligible": {"type": "object"},
             "mission": {"type": "object"},
             "prize": {"type": "object", "properties": {

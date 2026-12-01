@@ -8,6 +8,7 @@ from .conditions import PERSONAL, actions_of, steps
 from .enrich import prize_items, prize_value
 from .extract import is_show_invite, pay_required
 from .restrict import NEGATE, NATIONWIDE, OFFLINE_STRONG, REGION_STRONG, clauses as region_clauses
+from . import regions as R
 
 _LOGIN_YES = re.compile(r"로그인\s*(?:후|해야|필요|필수)|회원\s*가입\s*(?:후|필요|필수)|회원가입")
 _LOGIN_NO = re.compile(r"(?:로그인|회원\s*가입|회원가입)\s*(?:없이|불필요|필요\s*없|하지\s*않)")
@@ -72,6 +73,18 @@ _EXPERIENCE = re.compile(r"체험\s*제공|체험단\s*모집|원고료")
 _ACCESSORY = re.compile(r"케이스|파우치|커버|거치대|필름|스트랩|키링|스티커")
 _KIND_ACTION = {"댓글": "comment", "퀴즈": "quiz", "설문": "fill_form", "투표": "vote"}
 _HINT = {"insta": "instagram", "yt": "youtube", "x": "x", "naver": "naver", "kakao": "kakao"}
+# 피클이 이미 세션을 가진 곳. 이 로그인만 있으면 그 사이트 회원 가입은 아니다.
+_SESSION = {"naver", "google", "youtube", "instagram", "x"}
+_SITE_YES = re.compile(r"회원\s*가입|회원가입|사이트\s*가입|홈페이지\s*가입|앱\s*가입|신규\s*가입|회원만|가입\s*후")
+_SITE_NO = re.compile(r"(?:회원\s*가입|회원가입|가입)\s*(?:없이|불필요|필요\s*없)|비회원(?:으로)?\s*(?:참여|응모|가능)")
+_SESSION_WORD = re.compile(r"네이버|구글|google|유튜브|인스타|트위터|(?<![A-Za-z])X(?![A-Za-z])\s*(?:계정|로그인)", re.I)
+# 자체 회원 체계가 있는 곳. 주소나 이름에 보이면 그 사이트 가입으로 본다.
+_SITE_HOSTS = [
+    ("국민생각함", re.compile(r"epeople\.go\.kr|국민\s*생각함")),
+    ("EBS", re.compile(r"ebs\.co\.kr|(?<![A-Za-z])EBS(?![A-Za-z])")),
+    ("리뷰노트", re.compile(r"reviewnote\.co\.kr|리뷰\s*노트")),
+    ("미블", re.compile(r"mrblog\.net|미블")),
+]
 
 
 def _clauses(text):
@@ -191,26 +204,91 @@ def _regions_in(text):
     return out
 
 
+def _site_from_known(e, text):
+    blob = " ".join([
+        e.get("title") or "", e.get("org") or "", e.get("url") or "", e.get("entry_url") or "",
+        e.get("form_url") or "", text or "",
+    ])
+    for name, rx in _SITE_HOSTS:
+        if rx.search(blob):
+            return name
+    return None
+
+
+def _site_phrase(text):
+    """자체 회원 가입 문장. 네이버·구글·유튜브·인스타·X 가입만 적힌 문장은 세션이다."""
+    saw_yes = saw_no = False
+    for c in _clauses(text):
+        if _SITE_NO.search(c):
+            saw_no = True
+            continue
+        if not _SITE_YES.search(c):
+            continue
+        # '회원가입 문의 1666'처럼 상담 전화번호만 있는 문장은 가입 조건이 아니다.
+        if re.search(r"가입\s*문의", c) and not re.search(r"가입\s*(?:후|하|필요|필수)", c):
+            continue
+        if _SESSION_WORD.search(c) and not any(rx.search(c) for _name, rx in _SITE_HOSTS):
+            continue
+        saw_yes = True
+    if saw_yes:
+        return True
+    if saw_no:
+        return False
+    return None
+
+
+def requires_site_account(e, text, login=None):
+    """이벤트 사이트 자체 회원. 네이버·구글·유튜브·인스타·X 세션만 필요하면 false."""
+    login = login if login is not None else requires_login(e, text)
+    phrase = _site_phrase(text)
+    site = _site_from_known(e, text)
+    # 글에 '가입 없이'가 있으면 알려진 사이트보다 그 문장이 우선한다.
+    if phrase is False:
+        return {"required": False, "site": None, "basis": "stated"}
+    if phrase is True or site:
+        return {"required": True, "site": site, "basis": "stated" if phrase is True else "inferred"}
+    plats = [p for p in (login.get("platforms") or []) if p]
+    session = (login.get("required") is False) or (plats and all(p in _SESSION for p in plats)) or (
+        entry_platform(e) in _SESSION and not plats)
+    if session:
+        return {"required": False, "site": None, "basis": "inferred"}
+    return {"required": None, "site": None, "basis": None}
+
+
 def region_restriction(e, text=""):
-    """거주지 제한만. 매장 방문(is_restricted의 대부분)은 지역 제한이 아니다."""
-    hits = []
+    """거주지 제한만. 매장 방문·지점 이름·장소만 있는 지명은 지역 제한이 아니다.
+    시청이 주최여도 전국 행사면 제한으로 보지 않는다."""
+    title, org = e.get("title") or "", e.get("org") or ""
     reason = e.get("restriction_reason") or ""
-    if reason.startswith("지역"):
-        hits.append(reason)
-    blob = "\n".join(x for x in (text, reason) if x)
+    blob = "\n".join(x for x in (title, org, text, reason) if x)
+    names, why, basis = R.detect(title, org, [title, text or "", reason])
+    strong = None
     for c in region_clauses(blob):
         if len(c) > 200 or NEGATE.search(c):
             continue
-        if any(r.search(c) for r in REGION_STRONG):
-            hits.append(c)
+        if R._VENUE.search(c) and not R._HARD.search(c):
+            continue
+        if R._STORE_BRACKET.search(c) and not R._HARD.search(c):
+            continue
+        if any(rx.search(c) for rx in REGION_STRONG):
+            strong = c
             break
-    if hits:
-        regions = []
-        for h in hits:
-            for name in _regions_in(h):
+    # 예전 분류가 '지역 거주'로 남긴 문장. 전국 행사 문장이 있으면 그 문장이 우선한다.
+    legacy = reason.startswith("지역") and not (R._VENUE.search(reason) and not R._HARD.search(reason))
+    if R._nation_without_lock(blob) and not names and not strong:
+        legacy = False
+    if names or strong or legacy:
+        regions = list(names)
+        for h in (strong, reason if legacy else ""):
+            for name in R.names_in(h) or _regions_in(h):
                 if name not in regions:
                     regions.append(name)
-        return {"restricted": True, "regions": regions, "reason": hits[0][:80], "basis": "stated"}
+        return {
+            "restricted": True,
+            "regions": regions,
+            "reason": (why or strong or (reason if legacy else "") or "")[:80] or None,
+            "basis": basis or ("stated" if (strong or legacy) else "inferred"),
+        }
     if NATIONWIDE.search(blob) or re.search(r"지역\s*제한\s*(?:없|없이)|거주지\s*무관", blob):
         return {"restricted": False, "regions": [], "reason": None, "basis": "stated"}
     return {"restricted": False, "regions": [], "reason": None, "basis": "inferred"}

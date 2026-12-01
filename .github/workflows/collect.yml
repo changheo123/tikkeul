@@ -68,12 +68,17 @@ jobs:
           root = Path("_site/feed/work")
           idx = json.loads((root / "index.json").read_text(encoding="utf-8"))
           practical = json.loads((root / "practical.json").read_text(encoding="utf-8"))
+          nationwide = json.loads((root / "practical_nationwide.json").read_text(encoding="utf-8"))
           assert idx.get("schema") == "tikkeul.work", idx.get("schema")
           assert str(idx.get("cursor", "")).endswith("+09:00"), idx.get("cursor")
           assert (root / "changed" / f"{idx['cursor_date']}.json").is_file()
           assert practical.get("shape") == "compact" and "events" in practical
+          assert nationwide.get("shape") == "compact" and nationwide["count"] <= practical["count"]
+          if practical["events"]:
+              assert "site_account" in practical["events"][0] and "region" in practical["events"][0]
+          assert "site_account" in idx["counts"] and "practical" in idx["counts"]
           assert (Path("_site/feed/work.json")).is_file()
-          print("work feed", idx["counts"]["active"], "entry", idx["counts"]["with_entry_url"], "practical", practical["count"])
+          print("work feed", idx["counts"]["active"], "entry", idx["counts"]["with_entry_url"], "practical", practical["count"], "nationwide", nationwide["count"])
           PY
 
       - name: 실제 브라우저 점검

@@ -42,7 +42,7 @@ GitHub Actions(수집·빌드)와 GitHub Pages(호스팅)만 써서 월 운영�
 - `feed/work.json` — 진행 중 전체(최신 등록순), `feed/work/index.json` — cursor
 - `feed/work/changed/YYYY-MM-DD.json` — 그 날 새로 들어오거나 바뀐 항목만
 
-`entry_url`은 폼·영상·게시물이고 `notice_url`은 공지다. 같은 폼 아이디는 한 건이며 `sources`에 출처가 모인다. `requires_login`, `requires_identity_verification`, `region_restriction`, `ineligible`은 참/거짓/미확인이다. 출처를 더 넣을 때는 `config/sources.json`의 `rss_feeds.feeds`에 id와 url만 추가하면 된다.
+`entry_url`은 폼·영상·게시물이고 `notice_url`은 공지다. 같은 폼 아이디는 한 건이며 `sources`에 출처가 모인다. `requires_login`, `requires_site_account`, `requires_identity_verification`, `region_restriction`, `ineligible`은 참/거짓/미확인이다. 세션 로그인과 사이트 자체 회원은 따로 두고, 거주지 제한은 `practical.json`에 표시한 뒤 `practical_nationwide.json`에서만 뺀다. 출처를 더 넣을 때는 `config/sources.json`의 `rss_feeds.feeds`에 id와 url만 추가하면 된다.
 
 ## 관리자 작업(GitHub 웹에서 파일 편집)
 

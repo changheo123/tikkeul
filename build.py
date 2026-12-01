@@ -214,7 +214,9 @@ def main():
     wf, wf_stats = workfeed.build(db["events"], site_url(), today, now.isoformat(timespec="seconds"), nstore, resolve=_resolved, now=now)
     assert wf["feed/work.json"]["count"] == len([e for e in db["events"].values() if workfeed.listed(e, today, now)]), "작업 피드 건수 불일치"
     assert wf["feed/work/practical.json"].get("shape") == "compact", "practical.json은 짧은 항목이어야 한다"
+    assert wf["feed/work/practical_nationwide.json"].get("shape") == "compact", "practical_nationwide.json은 짧은 항목이어야 한다"
     assert wf["feed/work/index.json"]["cursor"].endswith("+09:00"), "작업 피드 cursor는 한국 시각이어야 한다"
+    assert "site_account" in wf["feed/work/index.json"]["counts"], "작업 피드 집계에 사이트 가입이 없다"
     for rel, body in wf.items():
         path = tmp / rel
         path.parent.mkdir(parents=True, exist_ok=True)
