@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from collector.common import now_kst
-from collector import agentfeed, cleanup, feed, notices
+from collector import agentfeed, cleanup, feed, notices, workfeed, worktags
 from collector.enrich import enrich
 
 ROOT = Path(__file__).resolve().parent
@@ -23,6 +23,9 @@ SOURCE_ROWS = [
     ("eventhouse_search", "이벤트하우스 상세 검색(전자기기·X·카페)", ["eh"], "경품 분류·키워드 검색으로 진행 중 이벤트 탐색. 위 이벤트하우스와 같은 글은 하나로 합침"),
     ("yuvent", "크리에이터 이벤트(유벤트)", ["yv"], "유튜브 영상 주소가 바로 열리는 진행 중 이벤트. 설명의 폼 링크도 저장"),
     ("gonggongevent", "공공이벤트 블로그", ["gg"], "공공기관 이벤트 글. 네이버폼·유튜브·공식 글 주소가 바로 열림"),
+    ("zzalzzal", "경품 게시물 모음(짤짤보드)", ["zz"], "공개 API /api/events. 인스타·구글폼·네이버폼은 그대로 받고, X는 status 글이면서 리트윗·팔로우·인용일 때만"),
+    ("ddalkak", "설문·폼 이벤트(딸깍)", ["dk"], "공개 목록과 이벤트 페이지에서 네이버폼·구글폼 주소를 읽음"),
+    ("rss_feeds", "공개 RSS", ["rs"], "config/sources.json에 적힌 RSS·Atom. 글에 폼·게시물 주소가 있을 때만"),
     ("events_kr", "경품 이벤트 모음(events.kr)", ["ek"], "목록·상세 공개 페이지(robots.txt 허용)"),
     ("contestkorea", "콘테스트코리아 기업주최 이벤트", ["ck"], "진행 중 이벤트 게시판. 주최사 공고와 참여 링크를 구분해 읽음"),
     ("wevity", "위비티 이벤트", ["wv"], "이벤트 게시판(글 수가 적음)"),
@@ -126,6 +129,8 @@ def main():
     ENDED_KEYS = ("id", "title", "org", "end", "url", "status", "grade", "kind", "plats", "pub", "elec", "card", "pcats", "pmain", "prize", "original_url")
     ended = [{k: x.get(k) for k in ENDED_KEYS} for x in events if x["id"] not in live_ids]
     assert len(main) + len(extra) + len(ended) == len(events), "분리 파일 건수 불일치"
+    eligible = [e for e in db["events"].values() if e.get("status") == "active" and e.get("is_restricted") is not True and e.get("grade") != "X" and (not e.get("end") or e["end"] >= today)]
+    assert main or not eligible, "진행 중 데이터가 있는데 첫 화면 목록이 비어 있습니다"
     # 보관 파일로 옮긴 최근 60일 종료 이벤트도 종료·저장 목록에 싣는다(예전에 저장한 기록이 그대로 보이도록)
     since = (now_kst().date() - dt.timedelta(days=60)).isoformat()
     seen_ids = {x["id"] for x in ended} | live_ids
@@ -160,6 +165,7 @@ def main():
             '<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">\n'
             '<link rel="manifest" href="assets/site.webmanifest">\n'
             '<link rel="alternate" type="application/json" title="이벤트 피드(JSON)" href="feed/events.json">\n'
+            '<link rel="alternate" type="application/json" title="작업 피드(JSON)" href="feed/work.json">\n'
             '<link rel="alternate" type="application/atom+xml" title="새 이벤트(Atom)" href="feed/atom.xml">\n'
             f'{page.split("<header", 1)[0]}</head>\n<body>\n<header{page.split("<header", 1)[1]}\n</body></html>\n')
     (tmp / "index.html").write_text(html, encoding="utf-8")
@@ -190,6 +196,32 @@ def main():
     for rel, body in af.items():
         (tmp / rel).write_text(body if isinstance(body, str) else json.dumps(body, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     shutil.copy(ROOT / "web" / "feed" / "README.md", tmp / "feed" / "README.md")
+    # 피클용 작업 피드: 최신 등록순, 폼·게시물 주소, 태그, 경품 필터. 화면 데이터와 별개로 DB에서 만든다.
+    state_links = (state.get("shortlinks") or {})
+
+    def _resolved(url):
+        """단축 주소를 따라간 결과. 폼이거나, 도착지가 게시물일 때만. 그 외는 추측하지 않는다."""
+        hit = state_links.get(url) or state_links.get((url or "").split("?")[0])
+        if not isinstance(hit, dict) or hit.get("status") == "error":
+            return None
+        if hit.get("status") == "form" and hit.get("final"):
+            return hit["final"]
+        dest = hit.get("to") or ""
+        if worktags.canonical_form(dest) or worktags.canonical_post(dest)[0]:
+            return dest
+        return None
+
+    wf, wf_stats = workfeed.build(db["events"], site_url(), today, now.isoformat(timespec="seconds"), nstore, resolve=_resolved, now=now)
+    assert wf["feed/work.json"]["count"] == len([e for e in db["events"].values() if workfeed.listed(e, today, now)]), "작업 피드 건수 불일치"
+    assert wf["feed/work/practical.json"].get("shape") == "compact", "practical.json은 짧은 항목이어야 한다"
+    assert wf["feed/work/index.json"]["cursor"].endswith("+09:00"), "작업 피드 cursor는 한국 시각이어야 한다"
+    for rel, body in wf.items():
+        path = tmp / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(body if isinstance(body, str) else json.dumps(body, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (tmp / "feed" / "work").mkdir(parents=True, exist_ok=True)
+    shutil.copy(ROOT / "web" / "feed" / "work" / "README.md", tmp / "feed" / "work" / "README.md")
+    meta["work"] = {k: wf_stats[k] for k in ("active", "with_entry_url", "practical", "category", "ineligible") if k in wf_stats}
     (tmp / "llms.txt").write_text((ROOT / "web" / "llms.txt").read_text(encoding="utf-8").replace("__SITE_URL__", site_url()), encoding="utf-8")
     (tmp / "data" / "extra.json").write_text(json.dumps({"events": extra}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     archive = json.dumps({"events": ended}, ensure_ascii=False, separators=(",", ":"))

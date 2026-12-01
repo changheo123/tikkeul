@@ -14,9 +14,9 @@ from pathlib import Path
 from lxml import html as LH
 
 from . import backfill, cleanup, electronics, forms, notices, proof, restrict, verify
-from .common import Fetcher, norm_date, now_kst, today_kst
+from .common import Fetcher, deadline_passed, norm_date, now_kst, today_kst
 from .extract import norm_url, norm_title, is_show_invite, pay_required
-from .sources import events_kr, public_boards, api_sources, aggregators, experience, contest_boards, open_sources
+from .sources import events_kr, public_boards, api_sources, aggregators, experience, contest_boards, open_sources, extra
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -41,6 +41,9 @@ SOURCES = {
     "touredu": public_boards.touredu,
     "yuvent": open_sources.yuvent,
     "gonggongevent": open_sources.gonggongevent,
+    "zzalzzal": extra.zzalzzal,
+    "ddalkak": extra.ddalkak,
+    "rss_feeds": extra.rss_feeds,
     "youtube": api_sources.youtube,
     "naver": api_sources.naver,
     "telegram": api_sources.telegram,
@@ -156,6 +159,10 @@ def merge(db, ev, today, stats):
         now = now_kst()
         if now.date().isoformat() == today:  # 첫 등록 시각(에이전트 피드 added_at). 날짜가 다른 재처리에서는 기록하지 않는다
             ev["addedAt"] = now.isoformat(timespec="seconds")
+            ev["updatedAt"] = ev["addedAt"]
+        else:
+            ev["updatedAt"] = f"{today}T00:00:00+09:00"
+        ev["sources"] = [{"id": ev["id"], "src": ev.get("src"), "url": ev.get("url")}]
         if force:
             ev["ended_reason"] = "출처에서 이미 마감된 행사"
         db["events"][ev["id"]] = ev
@@ -174,6 +181,7 @@ def merge(db, ev, today, stats):
                 if ev.get(k):
                     o[k] = ev[k]
     o["lastSeen"] = today
+    changed = False
     o.setdefault("srcUrls", [])
     if len(ev.get("prizeAll") or []) > len(o.get("prizeAll") or []):
         o["prizeAll"] = ev["prizeAll"]  # 전체 경품 목록은 더 자세한 쪽으로
@@ -194,12 +202,20 @@ def merge(db, ev, today, stats):
         for k in ("org", "prize", "count", "start", "end", "announce"):
             if not o.get(k) and ev.get(k):
                 o[k] = ev[k]
+                changed = True
         if not o.get("steps") and ev.get("steps"):
             o["steps"] = ev["steps"]
+            changed = True
         # 모음 사이트 링크보다 주최 원문 링크를 대표 링크로
         if AGG_URL.search(o["url"]) and not AGG_URL.search(ev["url"]):
             o["url"] = ev["url"]
             o["tags"] = [t for t in o["tags"] if t != "원문 미확인"]
+            changed = True
+    cleanup._remember_source(o, ev)
+    if changed or (force and o.get("status") == "ended"):
+        o["updatedAt"] = now_kst().isoformat(timespec="seconds")
+    elif not o.get("updatedAt"):
+        o["updatedAt"] = o.get("addedAt") or f"{o.get('firstSeen') or today}T00:00:00+09:00"
     return oid
 
 
@@ -247,7 +263,11 @@ def update_status(db, today, cfg):
         if e.get("status") in ("rejected", "removed", "excluded", "merged"):
             continue
         if e.get("status") != "ended":
-            e["status"] = "ended" if e.get("end") and e["end"] < today else "active"
+            if deadline_passed(e.get("end"), e.get("endTime"), today, now_kst()):
+                e["status"] = "ended"
+                e["updatedAt"] = now_kst().isoformat(timespec="seconds")
+            else:
+                e["status"] = "active"
         # 오래 지난 종료 이벤트는 DB에서 정리(이력은 git에 남음)
         endd = e.get("end") or e.get("lastSeen")
         if e["status"] == "ended" and endd and (t - dt.date.fromisoformat(endd)).days > keep:
@@ -372,11 +392,25 @@ def process_forms(db, state, today, cfg):
         text = " ".join(x or "" for x in [e.get("title"), e.get("prize"), e.get("url"), *(e.get("steps") or []), *(e.get("needs") or []),
                                           *(e.get("srcUrls") or []), e.get("rawText")])
         final, pending = forms.pick(text, e.get("formLinks") or [], resolver if active else None)
+        # 글 주소 자체가 buly·t.co 같은 단축이면, 본문 스캔에 없어도 그 주소만 따라간다.
+        own = (e.get("url") or "").split("?")[0]
+        if not final and active and forms.SHORT_HOST.match(own):
+            got, st = resolver(own)
+            if got:
+                final, pending = got, []
+            elif st == "unverified" and own not in pending:
+                pending.append(own)
         if final:
             res["direct" if not (e.get("formLinks") and final not in e["formLinks"] and final not in text) else "short_ok"] += 1
         return final, pending
 
     events = list(db["events"].values())
+    # 주소 자체가 단축 폼인 글(forms.gle·naver.me)을 먼저 푼다. 뒤쪽 페이지 조회에 예산을 다 쓰지 않게 한다.
+    events.sort(key=lambda e: (
+        0 if forms.SHORT_HOST.match(e.get("url") or "") or e.get("formPending") else 1,
+        e.get("end") or "9999",
+        e.get("id") or "",
+    ))
     for e in events:
         e.setdefault("form_url", None)
         if e["form_url"]:
@@ -537,6 +571,13 @@ def main(argv=None):
                 sid = state.get("alias", {}).get(sid, sid)
                 if sid in db["events"]:
                     db["events"][sid]["lastSeen"] = today
+            # 이번 규칙에서 빠진 글(믿을 수 없는 X 게시물 등)은 진행 중에서 내린다
+            for rid in r.get("rejected") or []:
+                rid = state.get("alias", {}).get(rid, rid)
+                old = db["events"].get(rid)
+                if old and old.get("status") == "active":
+                    old["status"] = "ended"
+                    old["updatedAt"] = now.isoformat(timespec="seconds")
             run["sources"][name] = {"status": "ok", "listed": r.get("listed", 0), "new": stats["added"] - added0,
                                     "merged": stats["merged"] - merged0, "skipped": len(r.get("skipped", {})),
                                     "requests": f.count - req0, "sec": round(time.time() - s0, 1)}

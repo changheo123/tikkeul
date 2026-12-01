@@ -192,10 +192,14 @@ def auto_ok(e, cond, entry, methods, text, req=None, notice_read=None):
 
 # ---- 날짜 ----
 def _at(d, time=None, end=False):
+    """한국 시각 ISO. 마감 시각이 없으면 그날 23:59:59, 시작은 00:00:00. 24:00은 23:59:59."""
     if not d:
         return None
-    t = time if time and re.fullmatch(r"\d{2}:\d{2}", time) else ("23:59" if end else "00:00")
-    return f"{d}T{t}:{'59' if end and not time else '00'}{TZ}"
+    from .common import deadline_at
+    when = deadline_at(d, time, end_of_day=end)
+    if when is None:
+        return None
+    return when.isoformat(timespec="seconds")
 
 
 def added(e):

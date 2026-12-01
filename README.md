@@ -9,7 +9,7 @@ GitHub Actions(수집·빌드)와 GitHub Pages(호스팅)만 써서 월 운영�
 
 | 경로 | 역할 |
 |---|---|
-| `collector/sources/` | 출처별 수집 모듈. 키 없이 동작: korissue(원문 링크), 이벤트하우스, events.kr, 다나와, SBS, 부산, 복지부, 관광e배움터, 유벤트, 공공이벤트 블로그. 키·설정 필요: 유튜브, 네이버(블로그·카페·웹문서), 텔레그램 |
+| `collector/sources/` | 출처별 수집 모듈. 키 없이 동작: korissue(원문 링크), 이벤트하우스, events.kr, 다나와, SBS, 부산, 복지부, 관광e배움터, 유벤트, 공공이벤트 블로그, 짤짤보드(인스타·폼은 그대로, X는 status+리트윗·팔로우·인용만), 딸깍, `config/sources.json`의 공개 RSS. 키·설정 필요: 유튜브, 네이버(블로그·카페·웹문서), 텔레그램 |
 | `collector/extract.py` | 규칙 기반 추출: 기간·발표일·경품·참여 방법, 유료 조건·공연초대 제외(AI 미사용) |
 | `collector/pipeline.py` | 수집 → 중복 병합 → 종료·링크 처리 → 급감 안전장치 → `data/` 저장 |
 | `build.py` | `data/db.json` → `_site/`(건수·링크·스크립트 검증) |
@@ -19,6 +19,7 @@ GitHub Actions(수집·빌드)와 GitHub Pages(호스팅)만 써서 월 운영�
 | `data/overrides.json` | 관리자 승인·반려·수정 |
 | `config/sources.json` | 출처 켜기/끄기, 수집 주기, 검색어, 텔레그램 채널 |
 | `collector/agentfeed.py` | AI 에이전트용 피드(`feed/`): 진행 중 전체·일자별 신규·Atom·JSON Schema·경량 피드. 문서는 `web/feed/README.md` |
+| `collector/workfeed.py` | 피클용 작업 피드(`feed/work/`): 최신 등록순, 응모 주소, 로그인·본인인증·지역·불가 태그, 미션, 경품 필터. 문서는 `AGENTS.md` |
 | `collector/notices.py` | 원문 공지 읽기: 새 이벤트·공지 주소가 바뀐 이벤트의 공지를 한 번 읽어 응모 조건 문장만 `data/notices.json`에 저장(실행당 80건·120초·동시 4호스트·호스트당 2초 간격 상한) |
 
 ## 에이전트·프로그램용 피드
@@ -31,6 +32,17 @@ GitHub Actions(수집·빌드)와 GitHub Pages(호스팅)만 써서 월 운영�
 - `…/feed/auto.json` — 진행 중이고 `auto_ok=true`인 것만, `…/feed/active-lite.json` — 진행 중 전체의 최소 필드(점수·순위 없음)
 - 사이트 루트 `llms.txt`와 `index.html`의 `<link rel="alternate">`로도 찾을 수 있다
 - 기존 `data/feed.json`(schema 1.0)은 그대로 유지한다
+
+## 피클(자동 응모) 작업 피드
+
+사람은 지금 화면을 그대로 쓴다. 피클은 `feed/work/`만 읽는다. 규칙으로 만들고 LLM은 쓰지 않는다. 필드와 받는 순서는 `AGENTS.md`와 `feed/work/README.md`에 있다.
+
+- `https://changheo123.github.io/tikkeul/feed/work/practical.json` — 기프티콘·상품권·전자기기이고 응모 주소가 있는 것
+- `feed/work/gifticon.json`, `giftcard.json`, `electronics.json` — 경품별
+- `feed/work.json` — 진행 중 전체(최신 등록순), `feed/work/index.json` — cursor
+- `feed/work/changed/YYYY-MM-DD.json` — 그 날 새로 들어오거나 바뀐 항목만
+
+`entry_url`은 폼·영상·게시물이고 `notice_url`은 공지다. 같은 폼 아이디는 한 건이며 `sources`에 출처가 모인다. `requires_login`, `requires_identity_verification`, `region_restriction`, `ineligible`은 참/거짓/미확인이다. 출처를 더 넣을 때는 `config/sources.json`의 `rss_feeds.feeds`에 id와 url만 추가하면 된다.
 
 ## 관리자 작업(GitHub 웹에서 파일 편집)
 
