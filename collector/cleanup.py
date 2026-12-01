@@ -6,7 +6,6 @@ import re
 from pathlib import Path
 
 from .common import instagram_posted_in, sub_years
-from . import forms
 from .verify import title_is_stale
 
 # 게시일보다 이 만큼 뒤면 연도 없는 일정이 한 해(또는 두 해) 밀린 것이다
@@ -80,31 +79,87 @@ def close_shifted(db, today):
     return res
 
 
+# 폼 아이디. 단축 주소(forms.gle, naver.me)는 풀리기 전에는 키가 없다.
+_FORM_KEY = (
+    ("naver", re.compile(r"form\.naver\.com/response/([\w\-]+)", re.I)),
+    ("google", re.compile(r"docs\.google\.com/forms(?:/u/\d+)?/d/(?:e/)?([\w\-]+)", re.I)),
+    ("moa", re.compile(r"moaform\.com/(?:q|answers)/([\w\-]+)", re.I)),
+    ("smore", re.compile(r"smore\.im/(?:form|quiz)/([\w\-]+)", re.I)),
+    ("typeform", re.compile(r"typeform\.com/to/([\w\-]+)", re.I)),
+    ("tally", re.compile(r"tally\.so/r/([\w\-]+)", re.I)),
+    ("walla", re.compile(r"walla\.my/survey/([\w\-]+)", re.I)),
+)
+# 같은 게시물이면 같은 응모. 채널 홈·검색 주소는 키가 없다.
+_POST_KEY = (
+    ("youtube", re.compile(r"(?:youtube\.com/(?:watch\?v=|shorts/|live/)|youtu\.be/)([\w\-]{6,})", re.I)),
+    ("instagram", re.compile(r"instagram\.com/(?:reel|p)/([\w\-]+)", re.I)),
+    ("x", re.compile(r"(?:x|twitter)\.com/(?:[^/\s?#]+/status|i/status)/(\d+)", re.I)),
+    ("naverblog", re.compile(r"blog\.naver\.com/([^/?#]+)/(\d+)", re.I)),
+    ("navercafe", re.compile(r"cafe\.naver\.com/([^/?#]+)/(\d+)", re.I)),
+)
+
+
 def form_key(url):
-    """같은 응모 폼이면 같은 키. 단축 주소·편집 화면은 키가 없다."""
-    u = forms.is_form(url or "")
-    if not u:
-        return None
-    patterns = (
-        ("naver", r"form\.naver\.com/response/([\w\-]+)"),
-        ("google", r"docs\.google\.com/forms(?:/u/\d+)?/d/(?:e/)?([\w\-]+)"),
-        ("moa", r"moaform\.com/q/([\w\-]+)"),
-        ("smore", r"smore\.im/form/([\w\-]+)"),
-    )
-    for name, pat in patterns:
-        m = re.search(pat, u, re.I)
+    """같은 응모 폼이면 같은 키. 쿼리·/viewform·/edit 차이는 무시한다."""
+    for name, rx in _FORM_KEY:
+        m = rx.search(url or "")
         if m:
             return name + ":" + m.group(1)
     return None
 
 
+def post_key(url):
+    """같은 게시물(영상·인스타·글)이면 같은 키."""
+    for name, rx in _POST_KEY:
+        m = rx.search(url or "")
+        if not m:
+            continue
+        if name in ("naverblog", "navercafe"):
+            return f"{name}:{m.group(1).lower()}:{m.group(2)}"
+        return f"{name}:{m.group(1)}"
+    return None
+
+
+def event_key(e):
+    """합칠 때 쓰는 키. 폼 아이디가 있으면 게시물 키보다 우선한다."""
+    for u in (e.get("form_url"), e.get("entry_url"), e.get("candidate_url"), e.get("url")):
+        k = form_key(u or "")
+        if k:
+            return k
+    for u in (e.get("entry_url"), e.get("candidate_url"), e.get("url")):
+        k = post_key(u or "")
+        if k:
+            return k
+    return None
+
+
+def _remember_source(keep, other):
+    """합쳐진 이벤트의 출처 주소를 keep.sources에 쌓는다."""
+    rows = keep.setdefault("sources", [])
+
+    def add(row):
+        if not row.get("url"):
+            return
+        if any(x.get("url") == row["url"] and x.get("id") == row.get("id") for x in rows):
+            return
+        if len(rows) < 24:
+            rows.append(row)
+
+    add({"id": keep.get("id"), "src": keep.get("src"), "url": keep.get("url")})
+    add({"id": other.get("id"), "src": other.get("src"), "url": other.get("url")})
+    if other.get("listUrl"):
+        add({"id": other.get("id"), "src": other.get("src"), "url": other.get("listUrl")})
+    for s in other.get("sources") or []:
+        add({"id": s.get("id"), "src": s.get("src"), "url": s.get("url")})
+
+
 def dedupe_forms(db):
-    """최종 폼 아이디가 같은 진행·종료 이벤트는 하나만 남긴다."""
+    """같은 폼·같은 게시물을 가리키는 진행·종료 이벤트는 하나만 남긴다."""
     groups = {}
     for e in db["events"].values():
         if e.get("status") not in ("active", "ended"):
             continue
-        key = form_key(e.get("form_url"))
+        key = event_key(e)
         if key:
             groups.setdefault(key, []).append(e)
     merged = 0
@@ -130,6 +185,7 @@ def dedupe_forms(db):
                     links.append(u)
             if not keep.get("form_url") and e.get("form_url"):
                 keep["form_url"] = e["form_url"]
+            _remember_source(keep, e)
             e["status"], e["excluded"] = "merged", keep["id"]
             merged += 1
     return merged

@@ -16,7 +16,7 @@ from lxml import html as LH
 from . import backfill, cleanup, electronics, forms, notices, proof, restrict, verify
 from .common import Fetcher, norm_date, now_kst, today_kst
 from .extract import norm_url, norm_title, is_show_invite, pay_required
-from .sources import events_kr, public_boards, api_sources, aggregators, experience, contest_boards, open_sources
+from .sources import events_kr, public_boards, api_sources, aggregators, experience, contest_boards, open_sources, extra
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -41,6 +41,9 @@ SOURCES = {
     "touredu": public_boards.touredu,
     "yuvent": open_sources.yuvent,
     "gonggongevent": open_sources.gonggongevent,
+    "zzalzzal": extra.zzalzzal,
+    "ddalkak": extra.ddalkak,
+    "rss_feeds": extra.rss_feeds,
     "youtube": api_sources.youtube,
     "naver": api_sources.naver,
     "telegram": api_sources.telegram,
@@ -156,6 +159,10 @@ def merge(db, ev, today, stats):
         now = now_kst()
         if now.date().isoformat() == today:  # 첫 등록 시각(에이전트 피드 added_at). 날짜가 다른 재처리에서는 기록하지 않는다
             ev["addedAt"] = now.isoformat(timespec="seconds")
+            ev["updatedAt"] = ev["addedAt"]
+        else:
+            ev["updatedAt"] = f"{today}T00:00:00+09:00"
+        ev["sources"] = [{"id": ev["id"], "src": ev.get("src"), "url": ev.get("url")}]
         if force:
             ev["ended_reason"] = "출처에서 이미 마감된 행사"
         db["events"][ev["id"]] = ev
@@ -174,6 +181,7 @@ def merge(db, ev, today, stats):
                 if ev.get(k):
                     o[k] = ev[k]
     o["lastSeen"] = today
+    changed = False
     o.setdefault("srcUrls", [])
     if len(ev.get("prizeAll") or []) > len(o.get("prizeAll") or []):
         o["prizeAll"] = ev["prizeAll"]  # 전체 경품 목록은 더 자세한 쪽으로
@@ -194,12 +202,20 @@ def merge(db, ev, today, stats):
         for k in ("org", "prize", "count", "start", "end", "announce"):
             if not o.get(k) and ev.get(k):
                 o[k] = ev[k]
+                changed = True
         if not o.get("steps") and ev.get("steps"):
             o["steps"] = ev["steps"]
+            changed = True
         # 모음 사이트 링크보다 주최 원문 링크를 대표 링크로
         if AGG_URL.search(o["url"]) and not AGG_URL.search(ev["url"]):
             o["url"] = ev["url"]
             o["tags"] = [t for t in o["tags"] if t != "원문 미확인"]
+            changed = True
+    cleanup._remember_source(o, ev)
+    if changed or (force and o.get("status") == "ended"):
+        o["updatedAt"] = now_kst().isoformat(timespec="seconds")
+    elif not o.get("updatedAt"):
+        o["updatedAt"] = o.get("addedAt") or f"{o.get('firstSeen') or today}T00:00:00+09:00"
     return oid
 
 
@@ -247,7 +263,11 @@ def update_status(db, today, cfg):
         if e.get("status") in ("rejected", "removed", "excluded", "merged"):
             continue
         if e.get("status") != "ended":
-            e["status"] = "ended" if e.get("end") and e["end"] < today else "active"
+            if e.get("end") and e["end"] < today:
+                e["status"] = "ended"
+                e["updatedAt"] = now_kst().isoformat(timespec="seconds")
+            else:
+                e["status"] = "active"
         # 오래 지난 종료 이벤트는 DB에서 정리(이력은 git에 남음)
         endd = e.get("end") or e.get("lastSeen")
         if e["status"] == "ended" and endd and (t - dt.date.fromisoformat(endd)).days > keep:

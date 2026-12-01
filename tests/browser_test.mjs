@@ -96,7 +96,7 @@ try {
 
   // 브랜드와 운영 정보
   const brand = await ev(`({ title: document.title, desc: document.querySelector('meta[name=description]').content, og: document.querySelector('meta[property="og:site_name"]').content,
-    ld: JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent).name, logo: document.querySelector('h1').textContent.trim().replace(/^티/, ''),
+    ld: JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent).name, logo: document.querySelector('h1').textContent.replace(/\\s+/g, ' ').trim(),
     img: document.querySelector('meta[property="og:image"]').content, chrome: document.querySelector('header').textContent + document.getElementById('tools').textContent + document.querySelector('.searchbar').textContent + document.getElementById('infoView').textContent })`);
   check("사이트명 변경(제목·설명·OG·구조화 데이터·로고)", brand.title.includes("티끌모아 티끌") && brand.desc.includes("티끌모아 티끌") && brand.og === "티끌모아 티끌" && brand.ld === "티끌모아 티끌" && brand.logo === "티끌모아 티끌" && /^https:.*assets\/og\.png$/.test(brand.img), JSON.stringify({ t: brand.title, l: brand.logo, i: brand.img }));
   const stat = await ev(`({ text: document.getElementById('todayStat').textContent, all: DATA.events.filter(e => e.status !== 'ended' && (!e.end || e.end >= kstToday())).length, due: DATA.events.filter(e => e.end === kstToday() && e.status !== 'ended').length, date: kstToday().slice(5).replace('-', '.') })`);

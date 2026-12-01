@@ -10,11 +10,11 @@ from .enrich import GENERIC, prize_items
 from .extract import find_count, find_prize, pay_required, tidy
 from . import forms
 
-AGG_URL = re.compile(r"events\.kr/|t\.me/|eventhouse\.kr/|contestkorea\.com/|wevity\.com/")
+AGG_URL = re.compile(r"events\.kr/|t\.me/|eventhouse\.kr/|contestkorea\.com/|wevity\.com/|zzalzzalboard\.xyz/|ddalkak\.work/")
 URL = re.compile(r"https?://[^\s\"'<>)\]]+")
 NOT_ORIGINAL = re.compile(r"korissue|\.(?:png|jpe?g|gif|webp)(?:\?|$)", re.I)
 # 로그인·스크립트 전용이거나 약관상 읽지 않는 곳은 페이지를 열지 않는다
-PRIZE_NO_FETCH = re.compile(r"instagram\.com|youtube\.com|youtu\.be|blog\.naver\.com|cafe\.naver\.com|facebook\.com|//x\.com/|twitter\.com|t\.me/|eventhouse\.kr|reviewnote\.co\.kr|mrblog\.net|forms\.gle|docs\.google\.com|form\.naver\.com|naver\.me")
+PRIZE_NO_FETCH = re.compile(r"instagram\.com|youtube\.com|youtu\.be|blog\.naver\.com|cafe\.naver\.com|facebook\.com|//x\.com/|twitter\.com|t\.me/|eventhouse\.kr|reviewnote\.co\.kr|mrblog\.net|forms\.gle|docs\.google\.com|form\.naver\.com|naver\.me|zzalzzalboard\.xyz|ddalkak\.work")
 # 유의사항 문장은 경품 안내가 아니다
 NOTICE = re.compile(r"배송|반송|취소|제외|불가|전송|지급|변경|참여\s*시|개인정보|유의|원고료|재판매|발표")
 STRICT = re.compile(r"상품권|기프티콘|쿠폰|커피|아메리카노|스타벅스|투썸|메가커피|컴포즈|네이버페이|금액권|배달의민족|배민|치킨|피자|케이크|에어팟|갤럭시|아이패드")

@@ -45,7 +45,8 @@ button, input, select { font: inherit; color: inherit; }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: max(14px, env(safe-area-inset-top, 0px)); padding-bottom: 6px; }
 h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -.02em; line-height: 1.3; }
 .logo { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; }
-.mk { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 9px; background: var(--mint); color: var(--on-mint); font-size: 16px; font-weight: 800; letter-spacing: 0; }
+.mk { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 9px; background: var(--mint); color: var(--on-mint); }
+.mk svg { display: block; }
 .slogan { display: none; margin: 0; font-size: 13px; color: var(--muted); }
 .brand { display: flex; align-items: center; gap: 10px; flex: 1 1 auto; min-width: 0; }
 .today { margin: 0 0 0 auto; text-align: right; font-size: 12px; line-height: 1.4; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -185,7 +186,7 @@ dialog::backdrop { background: var(--shade); }
 <header class="top">
   <div class="wrap">
     <div class="brand">
-      <h1><a class="logo" href="#"><span class="mk" aria-hidden="true">티</span>티끌모아 티끌</a></h1>
+      <h1><a class="logo" href="#"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v9H4z"/><path d="M4 10l2.2-4h11.6L20 10"/><path d="M12 6v13"/></svg></span>티끌모아 티끌</a></h1>
       <p class="slogan">작은 경품도 모으면 즐거움이 된다</p>
       <p class="today" id="todayStat"></p>
     </div>
@@ -346,11 +347,6 @@ const live = all.filter(isLive);
 const gone = all.filter(e => !isLive(e));
 const byId = new Map(all.map(e => [e.id, e]));
 const m = DATA.meta;
-$("sHot").textContent = live.filter(e => e.days !== null && e.days <= 1).length;
-$("sWeek").textContent = live.filter(e => e.days !== null && e.days >= 2 && e.days <= 6).length;
-$("sAll").textContent = live.length;
-$("stamp").textContent = `${m.built.slice(5, 10).replace("-", "/")} ${m.built.slice(11, 16)} 자동 수집 반영 · 사람 확인 ${m.approved}건 · 자동 수집 후보 ${m.candidates}건`;
-
 // 첫 화면에는 기본 노출 이벤트만 있다. 제한·조건 많음(extra)과 종료(ended)는 필요할 때 불러온다
 const loaded = { extra: false, ended: false }, loading = {}, failed = {};
 function addEvents(list) {
@@ -386,7 +382,7 @@ function neededParts() {
   return need.filter(n => !loaded[n]);
 }
 
-const catTest = key => key === "all" ? () => true : e => e.pcats.includes(key);
+const catTest = key => key === "all" ? () => true : e => Array.isArray(e.pcats) && e.pcats.includes(key);
 const typeTest = key => (TYPES.find(t => t[0] === key) || TYPES[0])[2];
 
 // 카테고리를 뺀 나머지 조건(검색·필터)
@@ -474,9 +470,10 @@ function links(e) {
 }
 // 카드에는 날짜·경품명·응모 폼·이벤트 공지만 표시한다
 function card(e) {
+  const name = e.card || e.title || "이벤트";
   return `<li class="tk${done.has(e.id) ? " done" : ""}" data-id="${esc(e.id)}">
     <p class="due${isHot(e) ? " hot" : ""}">${dueText(e)}</p>
-    <h3${(e.card || e.title).length > 26 ? ' class="long"' : ""}><button type="button" class="pz" data-act="open" data-id="${esc(e.id)}"><span aria-hidden="true">${icon(e)} </span>${esc(e.card || e.title)}</button></h3>
+    <h3${name.length > 26 ? ' class="long"' : ""}><button type="button" class="pz" data-act="open" data-id="${esc(e.id)}"><span aria-hidden="true">${icon(e)} </span>${esc(name)}</button></h3>
     <div class="cta">${links(e)}</div></li>`;
 }
 
@@ -527,7 +524,11 @@ function renderList(keep) {
   cur = currentList();
   const want = keep ? Math.max(drawn, PAGE) : PAGE;
   drawn = Math.min(want, cur.length);
-  $("list").innerHTML = cur.slice(0, drawn).map(card).join("");
+  const html = [];
+  for (const e of cur.slice(0, drawn)) {
+    try { html.push(card(e)); } catch (err) { /* 카드 하나가 깨져도 목록 전체를 비우지 않는다 */ }
+  }
+  $("list").innerHTML = html.join("");
   updateMore();
   const box = $("emptyBox");
   box.hidden = cur.length > 0;
@@ -697,10 +698,16 @@ if ("IntersectionObserver" in window) new IntersectionObserver(es => { if (es.so
 window.addEventListener("hashchange", () => { view = VIEWS[location.hash] || "home"; window.scrollTo(0, 0); render(); });
 
 // 제목 옆 현황: 오늘 날짜, 기본 목록의 전체 응모 가능 수와 오늘 마감 수(추가 데이터를 불러와도 바뀌지 않는다)
-$("todayStat").innerHTML = `<span>${dot(today)} (${WD[new Date(utc(today)).getUTCDay()]})</span>` +
-  `<span>전체 <b>${live.length.toLocaleString()}</b></span><span>오늘 마감 <b class="hot">${live.filter(e => e.days === 0).length.toLocaleString()}</b></span>`;
-fillSelects();
-syncInputs();
-sources();
+function paintStats() {
+  const n = live.length, due = live.filter(e => e.days === 0).length;
+  $("todayStat").innerHTML = `<span>${dot(today)} (${WD[new Date(utc(today)).getUTCDay()]})</span>` +
+    `<span>전체 <b>${n.toLocaleString()}</b></span><span>오늘 마감 <b class="hot">${due.toLocaleString()}</b></span>`;
+  $("sHot").textContent = live.filter(e => e.days !== null && e.days <= 1).length;
+  $("sWeek").textContent = live.filter(e => e.days !== null && e.days >= 2 && e.days <= 6).length;
+  $("sAll").textContent = n;
+  if (m && m.built) $("stamp").textContent = `${m.built.slice(5, 10).replace("-", "/")} ${m.built.slice(11, 16)} 자동 수집 반영 · 사람 확인 ${m.approved}건 · 자동 수집 후보 ${m.candidates}건`;
+}
+try { paintStats(); } catch (err) { if (!$("todayStat").textContent) $("todayStat").textContent = "집계를 표시하지 못했어요"; }
+try { fillSelects(); syncInputs(); sources(); } catch (err) {}
 render();
 </script>

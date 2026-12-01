@@ -10,3 +10,5 @@
 - [진행 중 전체 최소 필드](__SITE_URL__feed/active-lite.json): id·응모 주소·마감·auto_ok·요구 조건
 - [JSON Schema](__SITE_URL__feed/schema.json), [경량 피드 Schema](__SITE_URL__feed/lite.schema.json)
 - [피드 문서](__SITE_URL__feed/README.md): 필드 뜻, null 규칙, 응모 방식·발표 방법 열거값, auto_ok 판단 기준
+- [작업 피드(피클)](__SITE_URL__feed/work/practical.json): 기프티콘·상품권·전자기기, 응모 주소가 있는 것만
+- [작업 피드 목록](__SITE_URL__feed/work/index.json), [작업 피드 문서](__SITE_URL__feed/work/README.md)

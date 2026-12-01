@@ -1,5 +1,6 @@
 # 핵심 규칙 단위 테스트: python -m pytest tests (pytest가 없으면 python tests/test_core.py)
 import datetime as dt
+import re
 import pytest
 from pathlib import Path
 
@@ -407,6 +408,7 @@ def test_no_old_brand_in_site_source():
         assert "틈틈" not in text and "줍줍" not in text, rel
     tpl = (ROOT / "web/template.html").read_text(encoding="utf-8")
     assert "티끌모아 티끌" in tpl and "__SITE_URL__assets/og.png" in tpl and tpl.count("/*__DATA__*/") == 1
+    assert 'class="mk"' in tpl and not re.search(r'class="mk"[^>]*>\s*티\s*<', tpl)  # 로고 배지가 첫 글자를 한 번 더 보여 '티티끌'이 되지 않는다
     assert 'localStorage' in tpl and '"tt-fav"' in tpl and '"tt-done"' in tpl  # 저장 기록 호환
 
 
@@ -675,6 +677,17 @@ def test_same_form_id_is_one_event():
     assert dedupe_forms({"events": {"a": a, "b": b}}) == 1
     assert a["status"] == "active" and "https://b.example/2" in a["srcUrls"]
     assert b["status"] == "merged" and b["excluded"] == "a"
+    assert any(s.get("url") == "https://b.example/2" for s in a["sources"])
+    # 같은 유튜브 영상·구글 폼 아이디(쿼리만 다름)도 한 건
+    from collector.cleanup import event_key, post_key
+    assert form_key("https://docs.google.com/forms/d/e/FORMID/edit") == "google:FORMID"
+    assert post_key("https://youtu.be/abcdefghijk?si=1") == "youtube:abcdefghijk"
+    assert post_key("https://www.youtube.com/watch?v=abcdefghijk") == "youtube:abcdefghijk"
+    y1 = {"id": "y1", "status": "active", "url": "https://www.youtube.com/watch?v=abcdefghijk", "src": "yv", "srcUrls": [], "firstSeen": "2026-12-01", "cand": True}
+    y2 = {"id": "y2", "status": "active", "url": "https://youtu.be/abcdefghijk", "src": "zz", "srcUrls": [], "firstSeen": "2026-12-01", "cand": True}
+    assert event_key(y1) == event_key(y2) == "youtube:abcdefghijk"
+    assert dedupe_forms({"events": {"y1": y1, "y2": y2}}) == 1
+    assert y2["status"] == "merged" and any(s.get("src") == "zz" for s in y1["sources"])
 
 
 def test_eventhouse_go4_redirect_is_the_form():
