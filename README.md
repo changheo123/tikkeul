@@ -65,7 +65,7 @@ GitHub Actions(수집·빌드)와 GitHub Pages(호스팅)만 써서 월 운영�
 | `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 네이버 클라우드 NAVER API HUB → Application → 인증 정보의 Client ID·Client Secret | 공식 하루 25,000회. 수집기는 20,000회에서 멈춤 | 2시간마다 검색 38건(기존 29 + 폼 주소 검색 9). 진행 중인 글이 있는 동안만 다음 페이지. 하루 최소 456회, 페이지를 끝까지 봐도 약 4,940회 |
 
 키가 없으면 해당 출처는 '연동 필요'로 표시되고 요청을 보내지 않습니다. 결제 수단 등록이 필요한 요금제는 쓰지 않습니다.
-네이버 키는 위 비밀값 이름 그대로 넣습니다. 수집기는 그 값을 `X-NCP-APIGW-API-KEY-ID`, `X-NCP-APIGW-API-KEY` 헤더로 `https://naverapihub.apigw.ntruss.com/search/v1/`(blog·cafearticle·webkr)에 보냅니다. 한 번에 100건까지 받고, 시작 위치는 1000을 넘기지 않습니다. 검색어는 여섯 개씩 동시에 치고, 한 회 수집이 8분을 넘기면 그때까지 모은 것만 저장하고 나머지는 다음 회차로 넘깁니다. 하루 호출이 20,000회에 닿으면 그날 남은 검색은 하지 않고 `data/runs.json`에만 남깁니다. 어제보다 전에 끝난 행사는 매 수집마다 사이트 목록에서 빠지고 `data/archive`로 옮겨집니다.
+네이버 키는 위 비밀값 이름 그대로 넣습니다. 수집기는 그 값을 `X-NCP-APIGW-API-KEY-ID`, `X-NCP-APIGW-API-KEY` 헤더로 `https://naverapihub.apigw.ntruss.com/search/v1/`(blog·cafearticle·webkr)에 보냅니다. 한 번에 100건까지 받고, 시작 위치는 1000을 넘기지 않습니다. 검색어는 여섯 개씩 동시에 치고, 한 회 네이버 검색은 10분에서 멈춘 뒤 그때까지 모은 것을 남깁니다. 이어서 사이트 점검을 하고, 그 결과를 저장·배포합니다. 다음 수집도 같은 10분 검색입니다. 하루 호출이 20,000회에 닿으면 그날 남은 검색은 하지 않고 `data/runs.json`에만 남깁니다. 어제보다 전에 끝난 행사는 매 수집마다 사이트 목록에서 빠지고 `data/archive`로 옮겨집니다.
 
 ## 응모 폼·종료·참여 제한
 

@@ -96,12 +96,13 @@ jobs:
 
       - name: 수집 데이터 커밋
         run: |
+          echo "구간 티끌반영 시작"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          if git diff --cached --quiet; then echo "변경 없음"; echo "구간 티끌반영 끝"; exit 0; fi
           git commit -q -m "수집 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase && git push -q && echo "구간 티끌반영 끝" && exit 0; sleep 5; done
           exit 1
 
       - name: 수집 실패 알림
@@ -119,6 +120,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: 페이지 배포
+        run: echo "구간 페이지배포 시작"
       - id: deployment
         uses: actions/deploy-pages@v4
 

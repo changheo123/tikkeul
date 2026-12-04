@@ -64,10 +64,9 @@ NAVER_HUB = "https://naverapihub.apigw.ntruss.com"
 NAVER_DAILY_LIMIT = 20_000
 NAVER_DISPLAY = 100  # 1~100
 NAVER_START_MAX = 1000  # start는 1~1000. display 100이면 마지막 시작은 901
-# 검색은 미국 러너에서 한국 게이트웨이로 간다. 한 건이 수 초라 순서대로 수백 건을 치면
-# 수집 작업 25분을 넘긴다. 여러 검색어를 동시에 치고, 이 시간이 지나면 모은 것만 반환한다.
+# 한 회차의 네이버 검색은 10분이다. 그 안에 모은 것만 넘기고, 이어서 사이트 점검과 저장이 된다.
 NAVER_WORKERS = 6
-NAVER_BUDGET_SEC = 8 * 60
+NAVER_BUDGET_SEC = 10 * 60
 NAVER_TIMEOUT = 12
 
 _naver_tls = threading.local()

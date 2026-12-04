@@ -374,6 +374,7 @@ def test_naver_stops_at_time_budget(monkeypatch, capsys):
     from collector.sources import api_sources as S
     monkeypatch.setenv("NAVER_CLIENT_ID", "ID1")
     monkeypatch.setenv("NAVER_CLIENT_SECRET", "SEC1")
+    assert S.NAVER_BUDGET_SEC == 10 * 60
     monkeypatch.setattr(S, "NAVER_BUDGET_SEC", 0)
     calls = []
 
@@ -403,7 +404,10 @@ def test_naver_quota_is_logged(tmp_path, monkeypatch, capsys):
     }})
     assert P.main(["--only", "naver", "--no-links"]) == 0
     logged = capsys.readouterr().out
-    assert "출처 시작 naver" in logged and "출처 끝 naver ok" in logged and "후처리 시작" in logged
+    assert "구간 API수집 시작" in logged and "구간 API수집 끝" in logged
+    assert "구간 사이트점검 시작" in logged and "구간 사이트점검 끝" in logged
+    assert "구간 저장 시작" in logged and "구간 저장 끝" in logged
+    assert "출처 시작 naver" in logged and "출처 끝 naver ok" in logged
     runs = json.loads((tmp_path / "runs.json").read_text(encoding="utf-8"))
     logged = runs[-1]["sources"]["naver"]
     assert logged["status"] == "ok" and logged["quota"]["held"] == 29 and "호출하지 않음" in logged["quota"]["note"]

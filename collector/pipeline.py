@@ -548,7 +548,7 @@ def main(argv=None):
     def _log(msg):
         print(msg, flush=True)
 
-    _log(f"수집 시작 {now.isoformat(timespec='seconds')}")
+    _log(f"구간 API수집 시작 {now.isoformat(timespec='seconds')}")
     for name, fn in SOURCES.items():
         sc = cfg.get("sources", {}).get(name, {})
         if a.only and name != a.only:
@@ -613,7 +613,9 @@ def main(argv=None):
         else:
             state.setdefault("fails", {})[name] = 0
 
-    _log(f"후처리 시작 +{time.time()-t0:.0f}s 요청 {f.count}")
+    nv = (run["sources"].get("naver") or {}).get("quota") or {}
+    _log(f"구간 API수집 끝 +{time.time()-t0:.0f}s 요청 {f.count} 네이버호출 {nv.get('calls', 0)}")
+    _log(f"구간 사이트점검 시작 +{time.time()-t0:.0f}s")
     db.pop("_ix", None)  # 색인은 수집 중에만 쓴다(아래에서 항목을 지울 수 있음)
     broken = drop_broken(db)
     dates = normalize_dates(db)
@@ -644,6 +646,7 @@ def main(argv=None):
         noticed = {"error": hide_secrets(f"{type(e).__name__}: {e}")[:200]}
     links = {} if a.no_links else check_links(f, db, today, cfg.get("link_checks_per_run", 25))
     quality = audit(db, today)
+    _log(f"구간 사이트점검 끝 +{time.time()-t0:.0f}s")
     active = sum(1 for e in db["events"].values() if e.get("status") == "active")
     run.update({"added": stats["added"], "merged": stats["merged"], "rejected": stats["rejected"], "pruned": pruned,
                 "shifted": shifted, "formDedupe": deduped,
@@ -658,6 +661,7 @@ def main(argv=None):
         print(json.dumps(run, ensure_ascii=False))
         return 2
 
+    _log(f"구간 저장 시작 +{time.time()-t0:.0f}s")
     db.pop("_ix", None)
     db["meta"] = {"updated": now.isoformat(timespec="seconds")}
     # 오래된 종료 이벤트는 월별 보관 파일로 옮기고 캐시를 정리한다(급감 안전장치를 통과한 뒤에만)
@@ -671,9 +675,10 @@ def main(argv=None):
     dump(DATA / "notices.json", nstore)
     runs.append(run)
     dump(DATA / "runs.json", runs[-300:])
-    print(json.dumps({k: v for k, v in run.items() if k != "sources"}, ensure_ascii=False))
+    print(json.dumps({k: v for k, v in run.items() if k != "sources"}, ensure_ascii=False), flush=True)
     for k, v in run["sources"].items():
-        print(f"  {k}: {json.dumps({x: y for x, y in v.items() if x != 'trace'}, ensure_ascii=False)}")
+        print(f"  {k}: {json.dumps({x: y for x, y in v.items() if x != 'trace'}, ensure_ascii=False)}", flush=True)
+    _log(f"구간 저장 끝 +{time.time()-t0:.0f}s")
     return 0
 
 
