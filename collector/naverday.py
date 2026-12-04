@@ -41,7 +41,7 @@ def main():
         state = json.load(open("data/state.json", encoding="utf-8"))
     except FileNotFoundError:
         state = {}
-    mode, wait = next_plan(state, datetime.now(kst), max_wait=18_000)
+    mode, wait = next_plan(state, datetime.now(kst), max_wait=21_000)
     print(mode)
     print(wait)
 

@@ -179,7 +179,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          sleep 3000
           git pull -q --ff-only origin "${{ github.ref_name }}" || true
           mine=$(gh run view ${{ github.run_id }} --json createdAt --jq .createdAt)
           newer=$(gh run list --workflow collect.yml --limit 5 --json databaseId,createdAt \
@@ -191,12 +190,26 @@ jobs:
           mode=$(printf '%s\n' "$plan" | sed -n '1p')
           wait=$(printf '%s\n' "$plan" | sed -n '2p')
           if [ "$mode" = "hold" ]; then
-            echo "오늘 네이버 2만 회에 닿았습니다. 자정까지 ${wait}초가 남아 이 작업에서는 다음 수집을 요청하지 않습니다."
+            echo "오늘 네이버 2만 회에 닿았습니다. 자정까지 ${wait}초가 남아 오늘은 다음 수집을 요청하지 않습니다."
             exit 0
           fi
           if [ "$mode" = "wait" ]; then
             echo "오늘 네이버 2만 회에 닿았습니다. 한국 시간 자정까지 ${wait}초 기다린 뒤 다음 수집을 요청합니다."
             sleep "$wait"
+          else
+            sleep 3000
+            git pull -q --ff-only origin "${{ github.ref_name }}" || true
+            plan=$(python3 -m collector.naverday)
+            mode=$(printf '%s\n' "$plan" | sed -n '1p')
+            wait=$(printf '%s\n' "$plan" | sed -n '2p')
+            if [ "$mode" = "hold" ]; then
+              echo "기다리는 동안 오늘 2만 회에 닿았습니다. 오늘은 다음 수집을 요청하지 않습니다."
+              exit 0
+            fi
+            if [ "$mode" = "wait" ]; then
+              echo "기다리는 동안 오늘 2만 회에 닿았습니다. 자정까지 ${wait}초 더 기다립니다."
+              sleep "$wait"
+            fi
           fi
           gh workflow run collect.yml --ref "${{ github.ref_name }}"
           echo "다음 수집 실행을 요청했습니다"
