@@ -3,9 +3,14 @@
 import html as htmllib
 import os
 import re
+import time
 import datetime as dt
+import threading
+from concurrent.futures import ThreadPoolExecutor
 
-from ..common import text_of, now_kst, today_kst, find_dates, period
+import requests
+
+from ..common import Fetcher, text_of, now_kst, today_kst, find_dates, period
 from ..extract import build_event, EVENT_WORDS
 from .. import forms
 
@@ -59,21 +64,30 @@ NAVER_HUB = "https://naverapihub.apigw.ntruss.com"
 NAVER_DAILY_LIMIT = 20_000
 NAVER_DISPLAY = 100  # 1~100
 NAVER_START_MAX = 1000  # start는 1~1000. display 100이면 마지막 시작은 901
+# 검색은 미국 러너에서 한국 게이트웨이로 간다. 한 건이 수 초라 순서대로 수백 건을 치면
+# 수집 작업 25분을 넘긴다. 여러 검색어를 동시에 치고, 이 시간이 지나면 모은 것만 반환한다.
+NAVER_WORKERS = 6
+NAVER_BUDGET_SEC = 8 * 60
+NAVER_TIMEOUT = 12
+
+_naver_tls = threading.local()
+
+
+def _log(msg):
+    print(msg, flush=True)
 
 
 def naver_searches(cfg):
     """한 회차에 칠 검색 (종류, 검색어). webkr(웹문서)만 sns_queries를 쓴다.
-    form_queries는 블로그·카페·웹문서에 더한다. 기존 검색어는 빼지 않는다."""
-    out = []
+    form_queries는 블로그·카페·웹문서에 더하고, 먼저 친다. 기존 검색어는 빼지 않는다."""
+    kinds = list(cfg.get("types", ["blog", "cafearticle", "webkr"]))
     extra = [q for q in cfg.get("form_queries", []) if q]
-    for kind in cfg.get("types", ["blog", "cafearticle", "webkr"]):
-        base = list(cfg.get("sns_queries", []) if kind == "webkr" else cfg.get("queries", []))
-        seen = set(base)
-        for query in extra:
-            if query not in seen:
-                base.append(query)
-                seen.add(query)
-        out.extend((kind, query) for query in base)
+    out = []
+    for kind in kinds:
+        out.extend((kind, query) for query in extra)
+    for kind in kinds:
+        base = cfg.get("sns_queries", []) if kind == "webkr" else cfg.get("queries", [])
+        out.extend((kind, query) for query in base if query not in extra)
     return out
 
 
@@ -117,6 +131,22 @@ def _naver_quota(state, today):
     return quota
 
 
+def _naver_session():
+    s = getattr(_naver_tls, "s", None)
+    if s is None:
+        s = requests.Session()
+        s.headers.update({"User-Agent": "tikkeul-bot/1.0", "Accept-Language": "ko-KR,ko;q=0.9"})
+        _naver_tls.s = s
+    return s
+
+
+def _naver_fetch(f, url, headers, params):
+    """테스트 대역은 f.get. 실제 수집은 호스트 간격 없이 스레드마다 세션을 쓴다."""
+    if not isinstance(f, Fetcher):
+        return f.get(url, check_robots=False, headers=headers, params=params)
+    return _naver_session().get(url, headers=headers, params=params, timeout=NAVER_TIMEOUT)
+
+
 def naver(f, state, cfg):
     cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
     if not (cid and sec):
@@ -124,27 +154,56 @@ def naver(f, state, cfg):
     hdr = {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": sec}
     today = today_kst().isoformat()
     quota = _naver_quota(state, today)
-    events, skipped, listed, held = [], {}, 0, 0
     today_d = today_kst()
-    stopped = False
-    # webkr(웹문서) 검색은 인스타그램·X·유튜브 게시물 원문 링크를 찾는 검색엔진 경로로 쓴다.
-    # 최신순이라 뒤 페이지는 오래된 글이다. 이번 페이지에 아직 진행 중인 글이 있을 때만 넘긴다.
-    for kind, query in naver_searches(cfg):
-        if stopped:
-            held += 1
-            continue
-        start = 1
-        while start <= NAVER_START_MAX:
+    plan = naver_searches(cfg)
+    deadline = time.monotonic() + NAVER_BUDGET_SEC
+    lock = threading.Lock()
+    flags = {"time": False, "quota": False, "auth": False}
+    t0 = time.monotonic()
+
+    def take_slot():
+        with lock:
+            if flags["auth"]:
+                return "auth"
+            if time.monotonic() >= deadline:
+                flags["time"] = True
+                return "time"
             if quota["calls"] >= NAVER_DAILY_LIMIT:
-                stopped = True
+                flags["quota"] = True
+                return "quota"
+            quota["calls"] += 1  # 실패해도 네이버는 횟수로 치므로 호출 전에 센다
+            if hasattr(f, "count"):
+                f.count += 1
+            return "ok"
+
+    def one_query(kind, query):
+        events, skipped, listed, held = [], {}, 0, 0
+        start = 1
+        # webkr은 인스타·X·유튜브 원문 링크를 찾는 경로. 최신순이라 뒤는 오래된 글이다.
+        # 남긴 글 가운데 아직 진행 중인 것이 있을 때만 다음 페이지를 본다.
+        while start <= NAVER_START_MAX:
+            slot = take_slot()
+            if slot != "ok":
                 held += 1
                 break
-            quota["calls"] += 1  # 실패해도 네이버는 횟수로 치므로 호출 전에 센다
-            r = f.get(f"{NAVER_HUB}/search/v1/{kind}", check_robots=False, headers=hdr, params={
-                "query": query, "display": NAVER_DISPLAY, "start": start, "sort": "date", "format": "json"})
-            r.raise_for_status()
-            items = r.json().get("items") or []
+            url = f"{NAVER_HUB}/search/v1/{kind}"
+            try:
+                r = _naver_fetch(f, url, hdr, {
+                    "query": query, "display": NAVER_DISPLAY, "start": start, "sort": "date", "format": "json"})
+                if getattr(r, "status_code", 200) in (401, 403):
+                    with lock:
+                        flags["auth"] = True
+                    raise PermissionError("네이버 검색 인증 실패")
+                r.raise_for_status()
+                items = r.json().get("items") or []
+            except PermissionError:
+                raise
+            except Exception as e:
+                skipped[f"{kind}:{query}:{start}"] = type(e).__name__
+                _log(f"naver {kind} start={start} 실패 {type(e).__name__} +{time.monotonic()-t0:.0f}s")
+                break
             ongoing = False
+            kept = 0
             for it in items:
                 title = htmllib.unescape(re.sub(r"<[^>]+>", "", it.get("title") or ""))
                 desc = htmllib.unescape(re.sub(r"<[^>]+>", "", it.get("description") or ""))
@@ -152,12 +211,13 @@ def naver(f, state, cfg):
                 if not link:
                     continue
                 decision, is_open, _direct = naver_snippet(title, desc, link, today_d)
-                if is_open:
+                if decision == "keep" and is_open:
                     ongoing = True
                 if decision != "keep":
                     skipped[link] = "마감된 행사" if decision == "ended" else "요약에 경품·날짜 없음"
                     continue
                 listed += 1
+                kept += 1
                 plat = ("insta" if "instagram.com" in link else "x" if re.search(r"//(?:www\.)?(?:x|twitter)\.com/", link)
                         else "yt" if "youtube.com" in link else "naver" if kind != "webkr" else "web")
                 ev, why = build_event(src="nv", sid=link, title=title, url=link,
@@ -167,11 +227,43 @@ def naver(f, state, cfg):
                     events.append(ev)
                 else:
                     skipped[link] = why
+            _log(f"naver {kind} start={start} calls={quota['calls']} kept={kept} open={int(ongoing)} +{time.monotonic()-t0:.0f}s")
             if len(items) < NAVER_DISPLAY or not ongoing:
                 break
             start += NAVER_DISPLAY
+        return {"events": events, "skipped": skipped, "listed": listed, "held": held}
+
+    events, skipped, listed, held = [], {}, 0, 0
+    workers = NAVER_WORKERS if isinstance(f, Fetcher) and len(plan) > 1 else 1
+    if workers == 1:
+        parts = []
+        for kind, query in plan:
+            try:
+                parts.append(one_query(kind, query))
+            except PermissionError:
+                flags["auth"] = True
+                break
+    else:
+        parts = []
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futs = [pool.submit(one_query, kind, query) for kind, query in plan]
+            for fut in futs:
+                try:
+                    parts.append(fut.result())
+                except PermissionError:
+                    flags["auth"] = True
+                    break
+    if flags["auth"]:
+        raise PermissionError("네이버 검색 인증 실패")
+    for part in parts:
+        events.extend(part["events"])
+        skipped.update(part["skipped"])
+        listed += part["listed"]
+        held += part["held"]
     usage = {"date": today, "calls": quota["calls"], "limit": NAVER_DAILY_LIMIT, "held": held}
-    if held:
+    if flags["time"]:
+        usage["note"] = f"수집 시간 {NAVER_BUDGET_SEC}초가 지나 남은 검색 {held}건은 호출하지 않음"
+    elif flags["quota"] and held:
         usage["note"] = f"하루 한도 {NAVER_DAILY_LIMIT}회에 닿아 검색 {held}건은 호출하지 않음"
     return {"events": events, "seen": [e["id"] for e in events], "listed": listed, "skipped": skipped, "quota": usage}
 

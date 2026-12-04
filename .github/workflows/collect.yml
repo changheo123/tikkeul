@@ -51,6 +51,7 @@ jobs:
         id: collect
         continue-on-error: true
         env:
+          PYTHONUNBUFFERED: "1"
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           # NAVER API HUB의 Client ID·Secret. 헤더는 X-NCP-APIGW-API-KEY-ID / X-NCP-APIGW-API-KEY
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
