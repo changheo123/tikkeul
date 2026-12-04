@@ -374,6 +374,7 @@ def test_naver_stops_at_time_budget(monkeypatch, capsys):
     from collector.sources import api_sources as S
     monkeypatch.setenv("NAVER_CLIENT_ID", "ID1")
     monkeypatch.setenv("NAVER_CLIENT_SECRET", "SEC1")
+    assert S.NAVER_BUDGET_SEC == 10 * 60
     monkeypatch.setattr(S, "NAVER_BUDGET_SEC", 0)
     calls = []
 
@@ -403,10 +404,75 @@ def test_naver_quota_is_logged(tmp_path, monkeypatch, capsys):
     }})
     assert P.main(["--only", "naver", "--no-links"]) == 0
     logged = capsys.readouterr().out
-    assert "출처 시작 naver" in logged and "출처 끝 naver ok" in logged and "후처리 시작" in logged
+    assert "구간 API수집 시작" in logged and "구간 API수집 끝" in logged
+    assert "구간 사이트점검 시작" in logged and "구간 사이트점검 끝" in logged
+    assert "구간 저장 시작" in logged and "구간 저장 끝" in logged
+    assert "출처 시작 naver" in logged and "출처 끝 naver ok" in logged
     runs = json.loads((tmp_path / "runs.json").read_text(encoding="utf-8"))
     logged = runs[-1]["sources"]["naver"]
     assert logged["status"] == "ok" and logged["quota"]["held"] == 29 and "호출하지 않음" in logged["quota"]["note"]
+
+
+def test_naver_count_persists_and_blocks_the_day(tmp_path, monkeypatch, capsys):
+    import json
+    from datetime import timedelta
+    from collector.common import now_kst
+    from collector.sources import api_sources as S
+    from collector import naverday
+    assert S.NAVER_BUDGET_SEC == 10 * 60
+    today = now_kst().date().isoformat()
+    monkeypatch.setenv("NAVER_CLIENT_ID", "ID1")
+    monkeypatch.setenv("NAVER_CLIENT_SECRET", "SEC1")
+
+    class F:
+        def get(self, url, **kw):
+            return _Resp({"items": []})
+
+    st = {"naver": {"date": today, "calls": 4}}
+    S.naver(F(), st, {"queries": ["q"], "types": ["blog"]})
+    assert st["naver"]["calls"] == 5 and st["naver"]["date"] == today
+    S.naver(F(), st, {"queries": ["q"], "types": ["blog"]})
+    assert st["naver"]["calls"] == 6  # 저장해 둔 횟수 다음부터 센다
+
+    monkeypatch.setattr(P, "DATA", tmp_path)
+    monkeypatch.setattr(P, "CONFIG", tmp_path / "none.json")
+    called = []
+
+    def fake(f, state, cfg):
+        called.append(state.get("naver"))
+        state.setdefault("naver", {"date": today, "calls": 0})
+        state["naver"]["calls"] = state["naver"]["calls"] + 1
+        return {"events": [], "seen": [], "listed": 0, "skipped": {}, "quota": dict(state["naver"])}
+
+    monkeypatch.setattr(P, "SOURCES", {"naver": fake})
+    P.dump(tmp_path / "db.json", {"events": {
+        "a": {"id": "a", "title": "t", "url": "https://a.kr/1", "status": "active", "end": "2099-01-01", "tags": [], "reasons": []},
+    }})
+    now = now_kst().isoformat(timespec="seconds")
+    P.dump(tmp_path / "state.json", {"lastRun": {"naver": now}, "naver": {"date": today, "calls": 3}})
+    (tmp_path / "none.json").write_text(json.dumps({"sources": {"naver": {"enabled": True, "interval_min": 120}}}), encoding="utf-8")
+    assert P.main(["--collect-only"]) == 0  # 120분이 안 됐어도 2만 회 전에는 검색한다
+    assert called and json.loads((tmp_path / "state.json").read_text(encoding="utf-8"))["naver"]["calls"] == 4
+    before = (tmp_path / "db.json").read_text(encoding="utf-8")
+    P.dump(tmp_path / "state.json", {"naver": {"date": today, "calls": naverday.LIMIT}})
+
+    def forbidden(f, state, cfg):
+        raise AssertionError("한도에 닿은 날에는 호출하지 않는다")
+
+    monkeypatch.setattr(P, "SOURCES", {"naver": forbidden, "other": forbidden})
+    assert P.main(["--collect-only", "--force"]) == 0
+    out = capsys.readouterr().out
+    assert "구간 API수집 건너뜀" in out and "2만 회" in out
+    assert (tmp_path / "db.json").read_text(encoding="utf-8") == before
+    now = now_kst()
+    capped = {"naver": {"date": today, "calls": naverday.LIMIT}}
+    assert naverday.next_plan({"naver": {"date": today, "calls": 3}}, now) == ("dispatch", 0)
+    # 한도에 닿아도 사슬은 요청을 유지한다. 수집을 건너뛰는 것은 다음 실행이다.
+    assert naverday.next_plan(capped, now, max_wait=3_600) == ("dispatch", 0)
+    early = now.replace(hour=11, minute=0, second=0, microsecond=0)
+    assert naverday.next_plan(capped, early, max_wait=3_600) == ("dispatch", 0)
+    yesterday = (now.date() - timedelta(days=1)).isoformat()
+    assert naverday.next_plan({"naver": {"date": yesterday, "calls": naverday.LIMIT}}, now) == ("dispatch", 0)
 
 
 def test_hide_secrets(monkeypatch):
