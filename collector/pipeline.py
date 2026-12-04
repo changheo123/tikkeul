@@ -545,17 +545,24 @@ def main(argv=None):
     run = {"at": now.isoformat(timespec="seconds"), "seeded": seeded, "sources": {}}
     stats = {"added": 0, "merged": 0, "rejected": 0}
 
+    def _log(msg):
+        print(msg, flush=True)
+
+    _log(f"수집 시작 {now.isoformat(timespec='seconds')}")
     for name, fn in SOURCES.items():
         sc = cfg.get("sources", {}).get(name, {})
         if a.only and name != a.only:
             continue
         if not sc.get("enabled", True):
             run["sources"][name] = {"status": "off"}
+            _log(f"출처 끝 {name} off +{time.time()-t0:.0f}s")
             continue
         if not a.force and not a.only and not due(state, name, sc.get("interval_min", 60), now):
             run["sources"][name] = {"status": "wait"}
+            _log(f"출처 끝 {name} wait +{time.time()-t0:.0f}s")
             continue
         s0, req0 = time.time(), f.count
+        _log(f"출처 시작 {name} +{time.time()-t0:.0f}s")
         f.min_interval = sc.get("min_interval_sec", cfg.get("min_interval_sec", 1.0))  # 사이트별 요청 간격
         if name == "korissue_orgs":
             sc = {**sc, "priority": backfill.via_orgs(db)}  # 아직 모음 사이트 링크인 주최사부터 원문을 찾는다
@@ -587,20 +594,26 @@ def main(argv=None):
             if r.get("quota"):  # 오늘 호출 수. 한도에 닿으면 note를 남기고 나머지는 호출하지 않는다
                 entry["quota"] = r["quota"]
             run["sources"][name] = entry
+            calls = (r.get("quota") or {}).get("calls")
+            extra = f" 네이버호출 {calls}" if calls is not None else ""
+            _log(f"출처 끝 {name} ok +{time.time()-t0:.0f}s 이번요청 {f.count-req0}{extra}")
             state.setdefault("lastRun", {})[name] = now.isoformat(timespec="seconds")
             state.setdefault("lastOk", {})[name] = now.isoformat(timespec="seconds")
             state.setdefault("lastSkipped", {})[name] = dict(list(r.get("skipped", {}).items())[:30])
         except api_sources.NotConfigured as e:
             run["sources"][name] = {"status": "unconfigured", "reason": str(e)}
             state.setdefault("lastRun", {})[name] = now.isoformat(timespec="seconds")
+            _log(f"출처 끝 {name} unconfigured +{time.time()-t0:.0f}s")
         except Exception as e:
             # 출처 하나가 실패해도 다른 출처와 기존 데이터는 그대로 둔다(다음 실행에서 재시도)
             run["sources"][name] = {"status": "error", "error": hide_secrets(f"{type(e).__name__}: {e}")[:300],
                                     "trace": hide_secrets(traceback.format_exc())[-600:]}
             state.setdefault("fails", {})[name] = state.get("fails", {}).get(name, 0) + 1
+            _log(f"출처 끝 {name} error +{time.time()-t0:.0f}s")
         else:
             state.setdefault("fails", {})[name] = 0
 
+    _log(f"후처리 시작 +{time.time()-t0:.0f}s 요청 {f.count}")
     db.pop("_ix", None)  # 색인은 수집 중에만 쓴다(아래에서 항목을 지울 수 있음)
     broken = drop_broken(db)
     dates = normalize_dates(db)

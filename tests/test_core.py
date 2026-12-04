@@ -302,6 +302,8 @@ def test_naver_daily_budget_stays_under_cap():
     for kind, _query in plan:
         counts[kind] = counts.get(kind, 0) + 1
     assert counts == {"blog": 16, "cafearticle": 16, "webkr": 6} and len(plan) == 38
+    assert [q for kind, q in plan if kind == "blog"][:3] == cfg["form_queries"]
+    assert cfg["queries"] == [q for kind, q in plan if kind == "blog"][3:]
     assert cfg["interval_min"] == 120 and S.NAVER_DISPLAY == 100 and S.NAVER_START_MAX == 1000
     pages = (S.NAVER_START_MAX - 1) // S.NAVER_DISPLAY + 1
     runs = S.naver_runs_per_day(cfg["interval_min"])
@@ -355,8 +357,37 @@ def test_naver_pages_only_while_open_and_keeps_form(monkeypatch):
     r = S.naver(Old(), {}, {"queries": ["q"], "types": ["blog"]})
     assert r["events"] == [] and "마감된 행사" in r["skipped"].values()
 
+    # 날짜만 있고 경품·폼이 없는 글은 진행 중으로 치지 않는다. 다음 페이지를 보지 않는다.
+    starts.clear()
 
-def test_naver_quota_is_logged(tmp_path, monkeypatch):
+    class Dated:
+        def get(self, url, **kw):
+            starts.append(kw["params"]["start"])
+            return _Resp({"items": [{"title": f"오늘 날씨 {i}", "description": "2099.12.01 일상",
+                                     "link": f"https://blog.naver.com/a/{i}", "bloggername": "브랜드"} for i in range(100)]})
+
+    r = S.naver(Dated(), {}, {"queries": ["q"], "types": ["blog"]})
+    assert starts == [1] and r["events"] == []
+
+
+def test_naver_stops_at_time_budget(monkeypatch, capsys):
+    from collector.sources import api_sources as S
+    monkeypatch.setenv("NAVER_CLIENT_ID", "ID1")
+    monkeypatch.setenv("NAVER_CLIENT_SECRET", "SEC1")
+    monkeypatch.setattr(S, "NAVER_BUDGET_SEC", 0)
+    calls = []
+
+    class F:
+        def get(self, url, **kw):
+            calls.append(url)
+            return _Resp({"items": []})
+
+    r = S.naver(F(), {}, {"queries": ["q1", "q2"], "types": ["blog"]})
+    assert calls == [] and r["quota"]["held"] == 2 and "수집 시간" in r["quota"]["note"]
+    assert "SEC1" not in capsys.readouterr().out
+
+
+def test_naver_quota_is_logged(tmp_path, monkeypatch, capsys):
     import json
     monkeypatch.setattr(P, "DATA", tmp_path)
     monkeypatch.setattr(P, "CONFIG", tmp_path / "none.json")
@@ -371,6 +402,8 @@ def test_naver_quota_is_logged(tmp_path, monkeypatch):
         "a": {"id": "a", "title": "t", "url": "https://a.kr/1", "status": "active", "end": "2099-01-01", "tags": [], "reasons": []},
     }})
     assert P.main(["--only", "naver", "--no-links"]) == 0
+    logged = capsys.readouterr().out
+    assert "출처 시작 naver" in logged and "출처 끝 naver ok" in logged and "후처리 시작" in logged
     runs = json.loads((tmp_path / "runs.json").read_text(encoding="utf-8"))
     logged = runs[-1]["sources"]["naver"]
     assert logged["status"] == "ok" and logged["quota"]["held"] == 29 and "호출하지 않음" in logged["quota"]["note"]
