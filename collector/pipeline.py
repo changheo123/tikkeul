@@ -17,6 +17,7 @@ from . import backfill, cleanup, electronics, forms, notices, proof, restrict, v
 from .common import Fetcher, deadline_passed, norm_date, now_kst, today_kst
 from .extract import norm_url, norm_title, is_show_invite, pay_required
 from .sources import events_kr, public_boards, api_sources, aggregators, experience, contest_boards, open_sources, extra
+from . import naverday
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -529,7 +530,11 @@ def main(argv=None):
     ap.add_argument("--force", action="store_true", help="주기와 관계없이 모든 출처 실행")
     ap.add_argument("--only", help="이 출처만 실행")
     ap.add_argument("--no-links", action="store_true")
+    ap.add_argument("--collect-only", action="store_true", help="API 수집만 하고 디스크에 체크포인트를 남긴다")
+    ap.add_argument("--check-only", action="store_true", help="저장된 수집분을 점검하고 결과를 저장한다")
     a = ap.parse_args(argv)
+    if a.collect_only and a.check_only:
+        ap.error("--collect-only 와 --check-only 는 같이 쓸 수 없다")
 
     cfg = load(CONFIG, {})
     db = load(DATA / "db.json", {"events": {}})
@@ -548,8 +553,31 @@ def main(argv=None):
     def _log(msg):
         print(msg, flush=True)
 
-    _log(f"구간 API수집 시작 {now.isoformat(timespec='seconds')}")
+    def _persist(phase):
+        db.pop("_ix", None)
+        if phase == "checked":
+            db["meta"] = {"updated": now.isoformat(timespec="seconds")}
+        dump(DATA / "db.json", db)
+        dump(DATA / "state.json", state)
+        saved = dict(run)
+        saved["phase"] = phase
+        runs.append(saved)
+        dump(DATA / "runs.json", runs[-300:])
+
+    if naverday.day_done(state, today) and not a.check_only:
+        calls = naverday.calls_today(state, today)
+        _log(f"구간 API수집 건너뜀 오늘 2만 회 네이버호출 {calls}")
+        run["naverDay"] = "done"
+        run["sources"]["naver"] = {"status": "cap", "reason": "하루 2만 회", "quota": state.get("naver")}
+        runs.append(dict(run, phase="cap"))
+        dump(DATA / "runs.json", runs[-300:])
+        return 0
+
+    if not a.check_only:
+        _log(f"구간 API수집 시작 {now.isoformat(timespec='seconds')}")
     for name, fn in SOURCES.items():
+        if a.check_only:
+            break
         sc = cfg.get("sources", {}).get(name, {})
         if a.only and name != a.only:
             continue
@@ -557,7 +585,13 @@ def main(argv=None):
             run["sources"][name] = {"status": "off"}
             _log(f"출처 끝 {name} off +{time.time()-t0:.0f}s")
             continue
-        if not a.force and not a.only and not due(state, name, sc.get("interval_min", 60), now):
+        if name == "naver" and naverday.day_done(state, today):
+            run["sources"][name] = {"status": "cap", "reason": "하루 2만 회", "quota": state.get("naver")}
+            _log(f"출처 끝 {name} cap +{time.time()-t0:.0f}s 네이버호출 {naverday.calls_today(state, today)}")
+            continue
+        # 2만 회 전에는 120분 주기와 상관없이 매 회차 10분 검색을 한다
+        naver_due = name == "naver"
+        if not naver_due and not a.force and not a.only and not due(state, name, sc.get("interval_min", 60), now):
             run["sources"][name] = {"status": "wait"}
             _log(f"출처 끝 {name} wait +{time.time()-t0:.0f}s")
             continue
@@ -613,8 +647,13 @@ def main(argv=None):
         else:
             state.setdefault("fails", {})[name] = 0
 
-    nv = (run["sources"].get("naver") or {}).get("quota") or {}
-    _log(f"구간 API수집 끝 +{time.time()-t0:.0f}s 요청 {f.count} 네이버호출 {nv.get('calls', 0)}")
+    if not a.check_only:
+        nv = (run["sources"].get("naver") or {}).get("quota") or state.get("naver") or {}
+        _log(f"구간 API수집 끝 +{time.time()-t0:.0f}s 요청 {f.count} 네이버호출 {nv.get('calls', 0)}")
+        _persist("checkpoint")
+        _log(f"구간 체크포인트 저장 +{time.time()-t0:.0f}s")
+        if a.collect_only:
+            return 0
     _log(f"구간 사이트점검 시작 +{time.time()-t0:.0f}s")
     db.pop("_ix", None)  # 색인은 수집 중에만 쓴다(아래에서 항목을 지울 수 있음)
     broken = drop_broken(db)

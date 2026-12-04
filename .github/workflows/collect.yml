@@ -23,8 +23,11 @@ permissions:
 
 jobs:
   collect:
+    outputs:
+      day_done: ${{ steps.api.outputs.day_done }}
+      checked: ${{ steps.check.outputs.ok }}
     runs-on: ubuntu-latest
-    # 제한을 두지 않으면 GitHub 기본값 6시간이다. 수집·후처리·저장·배포가 25분에 끊기지 않게 한다.
+    # 제한을 두지 않으면 GitHub 기본값 6시간이다. 수집·점검·저장·배포가 25분에 끊기지 않게 한다.
     # 데이터 커밋이 겹치지 않게 수집 작업만 한 번에 하나씩(이어달리기 대기 중에도 새 실행은 바로 시작)
     concurrency:
       group: collect
@@ -47,22 +50,47 @@ jobs:
       - name: 단위 테스트
         run: python -m pytest tests -q
 
-      - name: 이벤트 수집
-        id: collect
-        continue-on-error: true
+      - name: API 수집
+        id: api
         env:
           PYTHONUNBUFFERED: "1"
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           # NAVER API HUB의 Client ID·Secret. 헤더는 X-NCP-APIGW-API-KEY-ID / X-NCP-APIGW-API-KEY
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
-        # 코드가 바뀐 push와 수동 강제 실행은 주기와 관계없이 모든 출처를 다시 수집해 새 코드를 검증한다
-        run: python -m collector.pipeline ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.force)) && '--force' || '' }}
+        # 코드가 바뀐 push와 수동 강제 실행은 주기와 상관없이 출처를 다시 수집한다. 네이버는 2만 회 전엔 매번 10분 검색한다.
+        run: |
+          set -o pipefail
+          python -m collector.pipeline --collect-only ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.force)) && '--force' || '' }} | tee /tmp/api.log
+          if grep -q "구간 API수집 건너뜀" /tmp/api.log; then echo "day_done=true" >> "$GITHUB_OUTPUT"; else echo "day_done=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: 수집 체크포인트 커밋
+        if: steps.api.outcome == 'success' && steps.api.outputs.day_done != 'true'
+        run: |
+          echo "구간 체크포인트 시작"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "체크포인트 변경 없음"; echo "구간 체크포인트 끝"; exit 0; fi
+          git commit -q -m "수집 체크포인트 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && echo "구간 체크포인트 끝" && exit 0; sleep 5; done
+          exit 1
+
+      - name: 사이트 점검
+        id: check
+        if: steps.api.outcome == 'success' && steps.api.outputs.day_done != 'true'
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python -m collector.pipeline --check-only
+          echo "ok=true" >> "$GITHUB_OUTPUT"
 
       - name: 사이트 빌드(건수·링크·스크립트 검증)
+        if: steps.check.outputs.ok == 'true'
         run: python build.py
 
       - name: 작업 피드 생성 확인
+        if: steps.check.outputs.ok == 'true'
         run: |
           python - << 'PY'
           import json
@@ -86,6 +114,7 @@ jobs:
           PY
 
       - name: 실제 브라우저 점검
+        if: steps.check.outputs.ok == 'true'
         run: |
           python -m http.server 8765 --bind 127.0.0.1 --directory _site &
           sleep 2
@@ -95,6 +124,7 @@ jobs:
           node tests/browser_test.mjs http://127.0.0.1:8765/ /tmp/bt || (sleep 5 && node tests/browser_test.mjs http://127.0.0.1:8765/ /tmp/bt)
 
       - name: 수집 데이터 커밋
+        if: steps.check.outputs.ok == 'true'
         run: |
           echo "구간 티끌반영 시작"
           git config user.name "github-actions[bot]"
@@ -106,15 +136,17 @@ jobs:
           exit 1
 
       - name: 수집 실패 알림
-        if: steps.collect.outcome == 'failure'
-        run: echo "::warning::수집 단계가 실패해 기존 데이터로 배포했습니다. data/runs.json을 확인하세요."
+        if: steps.api.outcome == 'failure' || steps.check.outcome == 'failure'
+        run: echo "::warning::수집 또는 점검이 실패했습니다. 체크포인트가 커밋됐으면 호출 수와 수집분은 저장돼 있고, 점검 전 데이터로는 사이트를 배포하지 않습니다."
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.check.outputs.ok == 'true'
         with:
           path: _site
 
   deploy:
     needs: collect
+    if: needs.collect.outputs.checked == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -133,22 +165,38 @@ jobs:
     needs: deploy
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 360
     concurrency:
       group: next-run
       cancel-in-progress: true   # 대기 중인 이어달리기는 항상 최신 하나만
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
       - name: 50분 뒤 다음 수집 실행 요청
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
           sleep 3000
+          git pull -q --ff-only origin "${{ github.ref_name }}" || true
           mine=$(gh run view ${{ github.run_id }} --json createdAt --jq .createdAt)
           newer=$(gh run list --workflow collect.yml --limit 5 --json databaseId,createdAt \
             --jq "[.[] | select(.databaseId != ${{ github.run_id }} and .createdAt > \"$mine\")] | length")
           if [ "$newer" -gt 0 ]; then
             echo "이 실행 뒤에 시작된 실행이 있어 그쪽이 다음 회차를 이어받습니다"; exit 0
+          fi
+          plan=$(python3 -m collector.naverday)
+          mode=$(printf '%s\n' "$plan" | sed -n '1p')
+          wait=$(printf '%s\n' "$plan" | sed -n '2p')
+          if [ "$mode" = "hold" ]; then
+            echo "오늘 네이버 2만 회에 닿았습니다. 자정까지 ${wait}초가 남아 이 작업에서는 다음 수집을 요청하지 않습니다."
+            exit 0
+          fi
+          if [ "$mode" = "wait" ]; then
+            echo "오늘 네이버 2만 회에 닿았습니다. 한국 시간 자정까지 ${wait}초 기다린 뒤 다음 수집을 요청합니다."
+            sleep "$wait"
           fi
           gh workflow run collect.yml --ref "${{ github.ref_name }}"
           echo "다음 수집 실행을 요청했습니다"

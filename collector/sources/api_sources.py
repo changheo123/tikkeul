@@ -13,6 +13,7 @@ import requests
 from ..common import Fetcher, text_of, now_kst, today_kst, find_dates, period
 from ..extract import build_event, EVENT_WORDS
 from .. import forms
+from .. import naverday
 
 STRONG = re.compile(r"경품|추첨|증정|기프티콘|당첨")
 
@@ -61,7 +62,7 @@ def youtube(f, state, cfg):
 # 공식 한도는 하루 25,000회. 수집기는 20,000회에서 멈추고 그날은 더 호출하지 않는다.
 # 키는 GitHub secret NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 이고, 헤더 이름만 HUB 방식이다.
 NAVER_HUB = "https://naverapihub.apigw.ntruss.com"
-NAVER_DAILY_LIMIT = 20_000
+NAVER_DAILY_LIMIT = naverday.LIMIT
 NAVER_DISPLAY = 100  # 1~100
 NAVER_START_MAX = 1000  # start는 1~1000. display 100이면 마지막 시작은 901
 # 한 회차의 네이버 검색은 10분이다. 그 안에 모은 것만 넘기고, 이어서 사이트 점검과 저장이 된다.
