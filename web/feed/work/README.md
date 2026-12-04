@@ -33,7 +33,7 @@
 
 ## 항목
 
-`entry_url`은 폼이나 게시물이다. `notice_url`은 공지다. 둘은 다를 수 있다. 안내 페이지만 있으면 `entry_url`은 null이다. 짤짤보드에서 온 X 글은 `status` 주소이면서 리트윗·팔로우·인용일 때만 `entry_url`이 된다. 모음 계정이 퍼온 글은 그 조건을 못 채우면 빠진다.
+`entry_url`은 폼이나 유튜브·인스타·X 게시물이다. `entry_kind`가 `google_form`이면 구글폼, `naver_form`이면 네이버폼이다. `notice_url`은 공지다. 네이버 블로그·카페 글은 공지로만 두고 응모 주소로 쓰지 않는다. 안내 페이지만 있으면 `entry_url`은 null이다. 짤짤보드에서 온 X 글은 `status` 주소이면서 리트윗·팔로우·인용일 때만 `entry_url`이 된다. 모음 계정이 퍼온 글은 그 조건을 못 채우면 빠진다.
 
 `requires_login.required`, `requires_site_account.required`, `requires_identity_verification.required`, `region_restriction.restricted`, `requires_visit.required`는 true/false/null이다. 1.1의 필드는 그대로 두고 1.2에서 `requires_site_account`, 짧은 항목의 `site_account`·`region`, `practical_nationwide.json`을 더했다. `basis`가 `stated`면 글에 적힌 것이고 `inferred`면 주소·이름으로 정한 것이다. null은 확인하지 못한 것이다.
 

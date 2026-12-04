@@ -226,7 +226,8 @@ def test_naver_api(monkeypatch):
             assert kw["headers"]["X-NCP-APIGW-API-KEY-ID"] == "ID1"
             assert kw["headers"]["X-NCP-APIGW-API-KEY"] == "SEC1"
             assert "X-Naver-Client-Id" not in kw["headers"] and "X-Naver-Client-Secret" not in kw["headers"]
-            assert kw["params"] == {"query": kw["params"]["query"], "display": 50, "start": 1, "sort": "date", "format": "json"}
+            assert kw["params"]["display"] == 100 and kw["params"]["start"] == 1
+            assert kw["params"]["sort"] == "date" and kw["params"]["format"] == "json"
             assert 1 <= kw["params"]["display"] <= 100 and kw["params"]["sort"] in ("sim", "date")
             return _Resp({"items": [{"title": "<b>에어팟</b> 증정 &amp; 이벤트", "description": "경품 추첨 응모 2099.11.01 ~ 2099.11.30", "link": "https://blog.naver.com/a/1", "bloggername": "브랜드", "cafename": "카페"}]})
 
@@ -289,22 +290,70 @@ def test_naver_stops_at_daily_limit(monkeypatch):
 
 
 def test_naver_daily_budget_stays_under_cap():
-    """지금 설정: 검색 13개를 blog·cafearticle에, sns 3개를 webkr에, 120분마다. 한 회 29 × 하루 12 = 348."""
+    """기존 검색어는 그대로 두고 폼 주소 검색어를 블로그·카페·웹에 더한다.
+    한 페이지 100건, 진행 중이면 최대 start 1000(10페이지). 그 최댓값도 하루 2만 회 아래."""
     import json
     from collector.sources import api_sources as S
     cfg = json.loads((ROOT / "config" / "sources.json").read_text(encoding="utf-8"))["sources"]["naver"]
+    assert len(cfg["queries"]) == 13 and len(cfg["sns_queries"]) == 3
+    assert cfg["form_queries"] == ["forms.gle 경품", "docs.google.com/forms 경품", "form.naver.com 경품"]
     plan = S.naver_searches(cfg)
     counts = {}
     for kind, _query in plan:
         counts[kind] = counts.get(kind, 0) + 1
-    assert counts == {"blog": 13, "cafearticle": 13, "webkr": 3}
-    assert len(cfg["queries"]) == 13 and len(cfg["sns_queries"]) == 3 and len(plan) == 29
-    assert cfg["interval_min"] == 120
+    assert counts == {"blog": 16, "cafearticle": 16, "webkr": 6} and len(plan) == 38
+    assert cfg["interval_min"] == 120 and S.NAVER_DISPLAY == 100 and S.NAVER_START_MAX == 1000
+    pages = (S.NAVER_START_MAX - 1) // S.NAVER_DISPLAY + 1
     runs = S.naver_runs_per_day(cfg["interval_min"])
     early = S.naver_runs_per_day(cfg["interval_min"], P.DUE_SLACK_SEC)
-    assert runs == 12 and len(plan) * runs == 348
-    assert early == 13 and len(plan) * early == 377  # due가 2분 일찍 허용해도 13회
-    assert len(plan) * early < S.NAVER_DAILY_LIMIT == 20_000
+    assert pages == 10 and runs == 12 and early == 13
+    assert len(plan) * runs == 456  # 한 페이지만
+    assert len(plan) * pages * early == 4940  # 2분 일찍, 페이지를 끝까지
+    assert len(plan) * pages * early < S.NAVER_DAILY_LIMIT == 20_000
+
+
+def test_naver_pages_only_while_open_and_keeps_form(monkeypatch):
+    from collector.sources import api_sources as S
+    monkeypatch.setenv("NAVER_CLIENT_ID", "ID1")
+    monkeypatch.setenv("NAVER_CLIENT_SECRET", "SEC1")
+    starts = []
+
+    def item(i, desc, link=None):
+        return {"title": f"<b>경품</b> {i}", "description": desc, "link": link or f"https://blog.naver.com/a/{i}", "bloggername": "브랜드"}
+
+    class F:
+        def get(self, url, **kw):
+            starts.append(kw["params"]["start"])
+            assert kw["params"]["display"] == 100 and kw["params"]["start"] <= 1000
+            if kw["params"]["start"] == 1:
+                rows = [item(i, "경품 추첨 2099.12.01 ~ 2099.12.31") for i in range(100)]
+                return _Resp({"items": rows})
+            return _Resp({"items": [item(100, "경품 추첨 2000.01.01 ~ 2000.01.02")]})
+
+    r = S.naver(F(), {}, {"queries": ["q"], "types": ["blog"]})
+    assert starts == [1, 101]  # 첫 페이지에 진행 중 글이 있어 한 장만 더 보고, 지난 글에서 멈춘다
+    assert len(r["events"]) == 100 and all(e["end"] == "2099-12-31" for e in r["events"])
+
+    starts.clear()
+
+    class One:
+        def get(self, url, **kw):
+            starts.append(kw["params"]["start"])
+            return _Resp({"items": [item(1, "참여 https://form.naver.com/response/AbCdEf12", "https://blog.naver.com/city/224010")]})
+
+    r = S.naver(One(), {}, {"queries": ["form.naver.com 경품"], "types": ["blog"]})
+    assert starts == [1]  # 날짜가 없어도 폼이 있으면 남기지만, 다음 페이지는 보지 않는다
+    assert r["events"][0]["form_url"] == "https://form.naver.com/response/AbCdEf12"
+    assert r["events"][0]["url"].startswith("https://blog.naver.com/")
+
+    class Old:
+        def get(self, url, **kw):
+            starts.append("called")
+            return _Resp({"items": [item(1, "응모 https://docs.google.com/forms/d/e/OLDID/viewform 기간 2000.01.01 ~ 2000.01.02")]})
+
+    starts.clear()
+    r = S.naver(Old(), {}, {"queries": ["q"], "types": ["blog"]})
+    assert r["events"] == [] and "마감된 행사" in r["skipped"].values()
 
 
 def test_naver_quota_is_logged(tmp_path, monkeypatch):
@@ -904,7 +953,7 @@ def test_eventhouse_number_moved_to_data_attribute():
 def _arch_db():
     e = lambda i, st, end, **k: {"id": i, "status": st, "end": end, "title": i, "url": "https://a.example/" + i, **k}
     return {"events": {
-        "old": e("old", "ended", "2026-11-01"), "recent": e("recent", "ended", "2026-11-18"), "live": e("live", "active", "2026-11-30"),
+        "old": e("old", "ended", "2026-11-01"), "recent": e("recent", "ended", "2026-11-21"), "live": e("live", "active", "2026-11-30"),
         "noend_old": e("noend_old", "ended", None, lastSeen="2026-10-01"), "noend_new": e("noend_new", "ended", None, lastSeen="2026-11-20"),
         "merged": e("merged", "merged", "2026-10-01"), "oldlive": e("oldlive", "active", "2026-10-01"),
     }}
@@ -926,6 +975,8 @@ def test_archive_moves_old_ended_without_loss(tmp_path):
     assert set(vstore["events"]) == {"live"} and vstore["history"] == {"old": [{"field": "x"}]}  # 이력은 남긴다
     assert set(state["shortlinks"]) == {"https://bit.ly/b"} and state["alias"] == {"y-1": "live"}
     assert r["archived"] == 2 and r["verify_pruned"] == 3 and r["shortlinks_pruned"] == 1 and r["alias_pruned"] == 1
+    assert [row["end"] for row in C.site_ended_rows(
+        [{"end": "2026-11-21"}, {"end": "2026-11-20"}, {"end": ""}], "2026-11-22")] == ["2026-11-21"]
     # 다시 실행해도 보관 파일은 그대로(중복·유실 없음), 이후 보관분은 같은 달 파일에 합쳐진다
     db["events"]["recent"]["end"] = "2026-11-02"
     C.archive_ended(db, state, vstore, "2026-11-22", tmp_path)

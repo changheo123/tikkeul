@@ -29,7 +29,7 @@
 
 ## 필드
 
-- `entry_url`: 구글폼·네이버폼·유튜브 영상·인스타 게시물처럼 실제로 여는 주소. 안내 페이지뿐이면 `null`. `notice_url`은 공지 주소로 따로 둔다.
+- `entry_url`: 구글폼·네이버폼·유튜브 영상·인스타 게시물처럼 실제로 여는 주소. 안내 페이지뿐이면 `null`. `notice_url`은 공지 주소로 따로 둔다. 네이버 블로그·카페 글은 공지다. `entry_kind`는 `google_form`·`naver_form`으로 폼을 구분한다.
 - `form_id`: `google:…`, `naver:…`, `youtube:…`처럼 맞춘 키. 같은 키는 한 건으로 합쳐져 있고 `sources`에 출처가 있다.
 - `requires_login`: `{required, platforms, basis}`. `platforms`는 `naver` `google` `instagram` `youtube` `kakao` `x`. `basis`는 `stated`(글에 적힘) 또는 `inferred`(주소·플랫폼으로 정함). 세션이 있는 곳(네이버·구글·유튜브·인스타·X)의 로그인이다.
 - `requires_site_account`: `{required, site, basis}`. 이벤트 사이트·앱의 자체 회원. 세션 플랫폼만 필요하면 `required`는 false다. `site`는 국민생각함·EBS·리뷰노트·미블처럼 알려진 곳이고, 없으면 null이다. 짧은 항목의 `site_account`는 이 `required`만 둔다.

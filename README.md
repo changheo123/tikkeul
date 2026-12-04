@@ -62,10 +62,10 @@ GitHub Actions(수집·빌드)와 GitHub Pages(호스팅)만 써서 월 운영�
 | 이름 | 발급처 | 무료 한도 | 사용량 |
 |---|---|---|---|
 | `YT_API_KEY` | Google Cloud 콘솔 → YouTube Data API v3 사용 설정 → API 키 | 하루 10,000단위 | 3시간마다 검색 3회(300단위) → 하루 약 2,400단위 |
-| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 네이버 클라우드 NAVER API HUB → Application → 인증 정보의 Client ID·Client Secret | 공식 하루 25,000회. 수집기는 20,000회에서 멈춤 | 2시간마다 29회(블로그 13·카페 13·웹문서 3) → 하루 348회 |
+| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 네이버 클라우드 NAVER API HUB → Application → 인증 정보의 Client ID·Client Secret | 공식 하루 25,000회. 수집기는 20,000회에서 멈춤 | 2시간마다 검색 38건(기존 29 + 폼 주소 검색 9). 진행 중인 글이 있는 동안만 다음 페이지. 하루 최소 456회, 페이지를 끝까지 봐도 약 4,940회 |
 
 키가 없으면 해당 출처는 '연동 필요'로 표시되고 요청을 보내지 않습니다. 결제 수단 등록이 필요한 요금제는 쓰지 않습니다.
-네이버 키는 위 비밀값 이름 그대로 넣습니다. 수집기는 그 값을 `X-NCP-APIGW-API-KEY-ID`, `X-NCP-APIGW-API-KEY` 헤더로 `https://naverapihub.apigw.ntruss.com/search/v1/`(blog·cafearticle·webkr)에 보냅니다. 하루 호출이 20,000회에 닿으면 그날 남은 검색은 하지 않고 `data/runs.json`에만 남깁니다. `pipeline.due`가 주기를 2분 일찍 허용하면 하루 13회, 377회이며 20,000회 한도 안에 있습니다.
+네이버 키는 위 비밀값 이름 그대로 넣습니다. 수집기는 그 값을 `X-NCP-APIGW-API-KEY-ID`, `X-NCP-APIGW-API-KEY` 헤더로 `https://naverapihub.apigw.ntruss.com/search/v1/`(blog·cafearticle·webkr)에 보냅니다. 한 번에 100건까지 받고, 시작 위치는 1000을 넘기지 않습니다. 하루 호출이 20,000회에 닿으면 그날 남은 검색은 하지 않고 `data/runs.json`에만 남깁니다. 어제보다 전에 끝난 행사는 매 수집마다 사이트 목록에서 빠지고 `data/archive`로 옮겨집니다.
 
 ## 응모 폼·종료·참여 제한
 

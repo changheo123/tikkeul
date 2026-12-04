@@ -206,6 +206,9 @@ def build_event(*, src, sid, title, url, org=None, body="", start=None, end=None
     direct, short = forms.candidates(f"{full}\n{url}", links)
     ev["formLinks"] = direct + short
     ev["rawText"] = (body or "")[:1500]
-    if not ev["steps"] and prize is None and end is None:
+    if len(direct) == 1:
+        ev["form_url"] = direct[0]  # 요약에 폼이 하나면 그 주소를 응모 주소로 둔다
+    has_form = bool(direct) or any("forms.gle/" in u for u in short)
+    if not ev["steps"] and prize is None and end is None and not has_form:
         return None, "기간·경품·참여 방법 모두 확인 안 됨"
     return ev, None

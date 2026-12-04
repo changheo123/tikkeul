@@ -125,7 +125,13 @@ def test_youtube_query_order_and_blog_ids():
     url, kind, fid, _ = W.direct_entry(ev(url="https://www.youtube.com/watch?si=abc&v=puGIoK3RWOw&feature=youtu.be"))
     assert url == "https://www.youtube.com/watch?v=puGIoK3RWOw" and fid == "youtube:puGIoK3RWOw"
     blog = ev(url="https://blog.naver.com/PostView.naver?blogId=City&logNo=224010")
-    assert W.direct_entry(blog)[2] == "naverblog:city:224010"
+    assert W.direct_entry(blog)[0] is None and "blog.naver.com" in W.direct_entry(blog)[3]
+    formed = ev(url="https://blog.naver.com/city/224010", rawText="응모 https://form.naver.com/response/AbCdEf")
+    url, kind, fid, notice = W.direct_entry(formed)
+    assert url == "https://form.naver.com/response/AbCdEf" and kind == "naver_form" and fid == "naver:AbCdEf"
+    assert "blog.naver.com" in notice
+    gform = ev(url="https://cafe.naver.com/someclub/123", rawText="https://docs.google.com/forms/d/e/GID/viewform")
+    assert W.direct_entry(gform)[1] == "google_form" and "cafe.naver.com" in W.direct_entry(gform)[3]
     # 서로 다른 폼이 둘이면 추측하지 않는다
     two = ev(rawText="https://form.naver.com/response/AAA https://docs.google.com/forms/d/e/BBB/viewform")
     assert W.direct_entry(two)[0] is None

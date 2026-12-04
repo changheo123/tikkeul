@@ -566,9 +566,18 @@ def _as_form(url):
     return None
 
 
+def _entry_post(url):
+    """응모로 여는 게시물. 네이버 블로그·카페 글은 공지라서 응모 주소로 쓰지 않는다."""
+    canon, kind = canonical_post(url or "")
+    if not canon or kind == "blog":
+        return None
+    return canon, kind, post_key(url)
+
+
 def direct_entry(e, resolve=None, extra_text=""):
     """(entry_url, entry_kind, form_id, notice_url).
-    폼·게시물이 하나로 정해질 때만 채운다. 서로 다른 폼이 둘이면 null. 단축 주소는 resolve가 폼을 돌려줄 때만."""
+    폼·게시물이 하나로 정해질 때만 채운다. 서로 다른 폼이 둘이면 null. 단축 주소는 resolve가 폼을 돌려줄 때만.
+    네이버 블로그·카페 글 주소는 notice_url로만 둔다."""
     notice = e.get("original_url") or e.get("url")
     urls = _entry_urls(e, extra_text)
     explicit = _as_form(e.get("form_url") or "")
@@ -581,11 +590,9 @@ def direct_entry(e, resolve=None, extra_text=""):
             if got not in forms_found:
                 forms_found.append(got)
             continue
-        canon, kind = canonical_post(u)
-        if canon:
-            row = (canon, kind, post_key(u))
-            if row not in posts:
-                posts.append(row)
+        row = _entry_post(u)
+        if row and row not in posts:
+            posts.append(row)
             continue
         if forms.SHORT_HOST.match(u or ""):
             base = (u or "").split("?")[0]
@@ -603,11 +610,9 @@ def direct_entry(e, resolve=None, extra_text=""):
             if got and got not in resolved:
                 resolved.append(got)
                 continue
-            canon, kind = canonical_post(final or "")
-            if canon:
-                row = (canon, kind, post_key(final))
-                if row not in resolved_posts:
-                    resolved_posts.append(row)
+            row = _entry_post(final or "")
+            if row and row not in resolved_posts:
+                resolved_posts.append(row)
         if len(resolved) > 1 or (not resolved and len(resolved_posts) > 1):
             return None, None, None, notice
         if len(resolved) == 1:
@@ -615,9 +620,9 @@ def direct_entry(e, resolve=None, extra_text=""):
         if len(resolved_posts) == 1:
             return (*resolved_posts[0], _notice(e, resolved_posts[0][0], notice))
     for u in (e.get("entry_url"), e.get("candidate_url"), e.get("url")):
-        canon, kind = canonical_post(u or "")
-        if canon:
-            return canon, kind, post_key(u), _notice(e, canon, notice)
+        row = _entry_post(u)
+        if row:
+            return (*row, _notice(e, row[0], notice))
     if len(posts) == 1:
         return (*posts[0], _notice(e, posts[0][0], notice))
     return None, None, None, notice

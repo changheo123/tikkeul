@@ -252,7 +252,7 @@ def dedupe_forms(db):
     return merged
 
 
-ARCHIVE_DAYS = 7       # 마감 후 이 기간이 지난 종료 이벤트는 보관 파일로 옮긴다
+ARCHIVE_DAYS = 1       # 어제보다 전에 끝난 행사는 보관 파일로 옮기고, 사이트 목록에는 싣지 않는다
 NO_END_DAYS = 30       # 마감일 없는 종료 이벤트는 마지막으로 본 날 기준
 SHORTLINK_DAYS = 30    # 단축 링크 확인 결과 캐시 보존 기간
 
@@ -308,6 +308,12 @@ def archive_ended(db, state, vstore, today, archive_dir):
         del alias[a]
         res["alias_pruned"] += 1
     return res
+
+
+def site_ended_rows(rows, today, days=ARCHIVE_DAYS):
+    """사이트에 남길 종료 행사. 마감이 days보다 오래 지났거나 마감일이 없으면 뺀다."""
+    keep = (dt.date.fromisoformat(str(today)[:10]) - dt.timedelta(days=days)).isoformat()
+    return [r for r in rows if (r.get("end") or "") >= keep]
 
 
 def load_archive(archive_dir, since):

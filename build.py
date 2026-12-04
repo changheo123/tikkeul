@@ -131,13 +131,8 @@ def main():
     assert len(main) + len(extra) + len(ended) == len(events), "분리 파일 건수 불일치"
     eligible = [e for e in db["events"].values() if e.get("status") == "active" and e.get("is_restricted") is not True and e.get("grade") != "X" and (not e.get("end") or e["end"] >= today)]
     assert main or not eligible, "진행 중 데이터가 있는데 첫 화면 목록이 비어 있습니다"
-    # 보관 파일로 옮긴 최근 60일 종료 이벤트도 종료·저장 목록에 싣는다(예전에 저장한 기록이 그대로 보이도록)
-    since = (now_kst().date() - dt.timedelta(days=60)).isoformat()
-    seen_ids = {x["id"] for x in ended} | live_ids
-    for e in cleanup.load_archive(ROOT / "data" / "archive", since):
-        if e["id"] not in seen_ids:
-            x = enrich(e)
-            ended.append({k: x.get(k) for k in ENDED_KEYS})
+    # 어제보다 전에 끝난 행사는 사이트에 싣지 않는다. 원본은 data/archive에만 있고, 수집할 때마다 거기 옮긴다.
+    ended = cleanup.site_ended_rows(ended, today)
     ended.sort(key=lambda x: x.get("end") or "", reverse=True)
     meta["mainCount"], meta["extraCount"], meta["ended"] = len(main), len(extra), len(ended)
 

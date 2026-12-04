@@ -5,8 +5,9 @@ import os
 import re
 import datetime as dt
 
-from ..common import text_of, now_kst, today_kst, find_dates
+from ..common import text_of, now_kst, today_kst, find_dates, period
 from ..extract import build_event, EVENT_WORDS
+from .. import forms
 
 STRONG = re.compile(r"경품|추첨|증정|기프티콘|당첨")
 
@@ -56,16 +57,45 @@ def youtube(f, state, cfg):
 # 키는 GitHub secret NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 이고, 헤더 이름만 HUB 방식이다.
 NAVER_HUB = "https://naverapihub.apigw.ntruss.com"
 NAVER_DAILY_LIMIT = 20_000
-NAVER_DISPLAY = 50  # 1~100
+NAVER_DISPLAY = 100  # 1~100
+NAVER_START_MAX = 1000  # start는 1~1000. display 100이면 마지막 시작은 901
 
 
 def naver_searches(cfg):
-    """한 회차에 칠 검색 (종류, 검색어). webkr(웹문서)만 sns_queries를 쓴다."""
+    """한 회차에 칠 검색 (종류, 검색어). webkr(웹문서)만 sns_queries를 쓴다.
+    form_queries는 블로그·카페·웹문서에 더한다. 기존 검색어는 빼지 않는다."""
     out = []
+    extra = [q for q in cfg.get("form_queries", []) if q]
     for kind in cfg.get("types", ["blog", "cafearticle", "webkr"]):
-        queries = cfg.get("sns_queries", []) if kind == "webkr" else cfg.get("queries", [])
-        out.extend((kind, query) for query in queries)
+        base = list(cfg.get("sns_queries", []) if kind == "webkr" else cfg.get("queries", []))
+        seen = set(base)
+        for query in extra:
+            if query not in seen:
+                base.append(query)
+                seen.add(query)
+        out.extend((kind, query) for query in base)
     return out
+
+
+def naver_snippet(title, desc, link, today):
+    """검색 요약 한 건. ('keep'|'ended'|'skip', 진행 중이면 True, 직접 폼 목록).
+    구글폼·네이버폼 주소가 있으면 마감일이 요약에 없어도 남긴다. 마감이 지난 글은 버린다.
+    진행 중은 뒤 페이지를 볼지 정할 때만 쓴다. 날짜 없는 폼만으로는 다음 페이지를 보지 않는다."""
+    direct, short = forms.candidates(f"{title}\n{desc}\n{link}")
+    formish = bool(direct) or any("forms.gle/" in u or "form.naver.com/" in u for u in short)
+    _start, end = period(desc or "")
+    if end is None:
+        dates = find_dates(desc or "")
+        end = max(dates) if dates else None
+    if isinstance(today, dt.datetime):
+        today = today.date()
+    ended = end is not None and end < today
+    ongoing = end is not None and end >= today
+    if ended:
+        return "ended", False, direct
+    if formish or (STRONG.search(f"{title}{desc}") and find_dates(desc or "")):
+        return "keep", ongoing, direct
+    return "skip", False, direct
 
 
 def naver_runs_per_day(interval_min, slack_sec=0):
@@ -95,33 +125,51 @@ def naver(f, state, cfg):
     today = today_kst().isoformat()
     quota = _naver_quota(state, today)
     events, skipped, listed, held = [], {}, 0, 0
-    # webkr(웹문서) 검색은 인스타그램·X·유튜브 게시물 원문 링크를 찾는 검색엔진 경로로 쓴다
+    today_d = today_kst()
+    stopped = False
+    # webkr(웹문서) 검색은 인스타그램·X·유튜브 게시물 원문 링크를 찾는 검색엔진 경로로 쓴다.
+    # 최신순이라 뒤 페이지는 오래된 글이다. 이번 페이지에 아직 진행 중인 글이 있을 때만 넘긴다.
     for kind, query in naver_searches(cfg):
-        if quota["calls"] >= NAVER_DAILY_LIMIT:
+        if stopped:
             held += 1
             continue
-        quota["calls"] += 1  # 실패해도 네이버는 횟수로 치므로 호출 전에 센다
-        r = f.get(f"{NAVER_HUB}/search/v1/{kind}", check_robots=False, headers=hdr,
-                  params={"query": query, "display": NAVER_DISPLAY, "start": 1, "sort": "date", "format": "json"})
-        r.raise_for_status()
-        for it in r.json().get("items", []):
-            listed += 1
-            title = htmllib.unescape(re.sub(r"<[^>]+>", "", it["title"]))
-            desc = htmllib.unescape(re.sub(r"<[^>]+>", "", it.get("description", "")))
-            # 검색 결과 요약만 쓰므로 경품 단어와 마감 날짜가 요약에 함께 있어야 후보로 둔다
-            if not (STRONG.search(title + desc) and find_dates(desc)):
-                skipped[it["link"]] = "요약에 경품·날짜 없음"
-                continue
-            link = it["link"]
-            plat = ("insta" if "instagram.com" in link else "x" if re.search(r"//(?:www\.)?(?:x|twitter)\.com/", link)
-                    else "yt" if "youtube.com" in link else "naver" if kind != "webkr" else "web")
-            ev, why = build_event(src="nv", sid=link, title=title, url=link,
-                                  org=it.get("bloggername") or it.get("cafename"), body=desc, plat_hint=plat)
-            if ev:
-                ev["tags"].append("원문 미확인")
-                events.append(ev)
-            else:
-                skipped[it["link"]] = why
+        start = 1
+        while start <= NAVER_START_MAX:
+            if quota["calls"] >= NAVER_DAILY_LIMIT:
+                stopped = True
+                held += 1
+                break
+            quota["calls"] += 1  # 실패해도 네이버는 횟수로 치므로 호출 전에 센다
+            r = f.get(f"{NAVER_HUB}/search/v1/{kind}", check_robots=False, headers=hdr, params={
+                "query": query, "display": NAVER_DISPLAY, "start": start, "sort": "date", "format": "json"})
+            r.raise_for_status()
+            items = r.json().get("items") or []
+            ongoing = False
+            for it in items:
+                title = htmllib.unescape(re.sub(r"<[^>]+>", "", it.get("title") or ""))
+                desc = htmllib.unescape(re.sub(r"<[^>]+>", "", it.get("description") or ""))
+                link = it.get("link") or ""
+                if not link:
+                    continue
+                decision, is_open, _direct = naver_snippet(title, desc, link, today_d)
+                if is_open:
+                    ongoing = True
+                if decision != "keep":
+                    skipped[link] = "마감된 행사" if decision == "ended" else "요약에 경품·날짜 없음"
+                    continue
+                listed += 1
+                plat = ("insta" if "instagram.com" in link else "x" if re.search(r"//(?:www\.)?(?:x|twitter)\.com/", link)
+                        else "yt" if "youtube.com" in link else "naver" if kind != "webkr" else "web")
+                ev, why = build_event(src="nv", sid=link, title=title, url=link,
+                                      org=it.get("bloggername") or it.get("cafename"), body=desc, plat_hint=plat)
+                if ev:
+                    ev["tags"].append("원문 미확인")
+                    events.append(ev)
+                else:
+                    skipped[link] = why
+            if len(items) < NAVER_DISPLAY or not ongoing:
+                break
+            start += NAVER_DISPLAY
     usage = {"date": today, "calls": quota["calls"], "limit": NAVER_DAILY_LIMIT, "held": held}
     if held:
         usage["note"] = f"하루 한도 {NAVER_DAILY_LIMIT}회에 닿아 검색 {held}건은 호출하지 않음"
