@@ -24,7 +24,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # 제한을 두지 않으면 GitHub 기본값 6시간이다. 수집·후처리·저장·배포가 25분에 끊기지 않게 한다.
     # 데이터 커밋이 겹치지 않게 수집 작업만 한 번에 하나씩(이어달리기 대기 중에도 새 실행은 바로 시작)
     concurrency:
       group: collect
