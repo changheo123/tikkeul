@@ -52,6 +52,7 @@ jobs:
         continue-on-error: true
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          # NAVER API HUB의 Client ID·Secret. 헤더는 X-NCP-APIGW-API-KEY-ID / X-NCP-APIGW-API-KEY
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
         # 코드가 바뀐 push와 수동 강제 실행은 주기와 관계없이 모든 출처를 다시 수집해 새 코드를 검증한다

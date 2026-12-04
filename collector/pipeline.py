@@ -514,11 +514,14 @@ def apply_overrides(db):
             db["events"][oid].update(fields)
 
 
+DUE_SLACK_SEC = 120  # 주기가 2분 이내면 이번 회차에 포함한다
+
+
 def due(state, name, interval_min, now):
     last = state.get("lastRun", {}).get(name)
     if not last:
         return True
-    return (now - dt.datetime.fromisoformat(last)).total_seconds() >= interval_min * 60 - 120
+    return (now - dt.datetime.fromisoformat(last)).total_seconds() >= interval_min * 60 - DUE_SLACK_SEC
 
 
 def main(argv=None):
@@ -578,9 +581,12 @@ def main(argv=None):
                 if old and old.get("status") == "active":
                     old["status"] = "ended"
                     old["updatedAt"] = now.isoformat(timespec="seconds")
-            run["sources"][name] = {"status": "ok", "listed": r.get("listed", 0), "new": stats["added"] - added0,
-                                    "merged": stats["merged"] - merged0, "skipped": len(r.get("skipped", {})),
-                                    "requests": f.count - req0, "sec": round(time.time() - s0, 1)}
+            entry = {"status": "ok", "listed": r.get("listed", 0), "new": stats["added"] - added0,
+                     "merged": stats["merged"] - merged0, "skipped": len(r.get("skipped", {})),
+                     "requests": f.count - req0, "sec": round(time.time() - s0, 1)}
+            if r.get("quota"):  # 오늘 호출 수. 한도에 닿으면 note를 남기고 나머지는 호출하지 않는다
+                entry["quota"] = r["quota"]
+            run["sources"][name] = entry
             state.setdefault("lastRun", {})[name] = now.isoformat(timespec="seconds")
             state.setdefault("lastOk", {})[name] = now.isoformat(timespec="seconds")
             state.setdefault("lastSkipped", {})[name] = dict(list(r.get("skipped", {}).items())[:30])

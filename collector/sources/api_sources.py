@@ -5,7 +5,7 @@ import os
 import re
 import datetime as dt
 
-from ..common import text_of, now_kst, find_dates
+from ..common import text_of, now_kst, today_kst, find_dates
 from ..extract import build_event, EVENT_WORDS
 
 STRONG = re.compile(r"경품|추첨|증정|기프티콘|당첨")
@@ -51,39 +51,81 @@ def youtube(f, state, cfg):
     return {"events": events, "seen": [e["id"] for e in events], "listed": len(ids), "skipped": skipped}
 
 
-# ---- 네이버 검색 API(블로그·카페, 무료 하루 25,000회) ----
+# ---- 네이버 클라우드 NAVER API HUB 검색(블로그·카페·웹문서) ----
+# 공식 한도는 하루 25,000회. 수집기는 20,000회에서 멈추고 그날은 더 호출하지 않는다.
+# 키는 GitHub secret NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 이고, 헤더 이름만 HUB 방식이다.
+NAVER_HUB = "https://naverapihub.apigw.ntruss.com"
+NAVER_DAILY_LIMIT = 20_000
+NAVER_DISPLAY = 50  # 1~100
+
+
+def naver_searches(cfg):
+    """한 회차에 칠 검색 (종류, 검색어). webkr(웹문서)만 sns_queries를 쓴다."""
+    out = []
+    for kind in cfg.get("types", ["blog", "cafearticle", "webkr"]):
+        queries = cfg.get("sns_queries", []) if kind == "webkr" else cfg.get("queries", [])
+        out.extend((kind, query) for query in queries)
+    return out
+
+
+def naver_runs_per_day(interval_min, slack_sec=0):
+    """이 주기라면 하루(24시간)에 최대 몇 번 도는지. 첫 실행 뒤 간격마다 한 번.
+    slack_sec는 pipeline.due가 주기보다 일찍 허용하는 초다. 간격이 0 이하면 None."""
+    gap = int(interval_min) * 60 - int(slack_sec)
+    if gap <= 0:
+        return None
+    return 1 + (24 * 60 * 60 - 1) // gap
+
+
+def _naver_quota(state, today):
+    """한국 날짜 기준 오늘 호출 수. 날짜가 바뀌면 0부터 다시 센다."""
+    quota = state.setdefault("naver", {})
+    if quota.get("date") != today:
+        quota["date"] = today
+        quota["calls"] = 0
+    quota["calls"] = int(quota.get("calls") or 0)
+    return quota
+
+
 def naver(f, state, cfg):
     cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
     if not (cid and sec):
         raise NotConfigured("NAVER_CLIENT_ID/SECRET 없음")
-    hdr = {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec}
-    events, skipped, listed = [], {}, 0
+    hdr = {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": sec}
+    today = today_kst().isoformat()
+    quota = _naver_quota(state, today)
+    events, skipped, listed, held = [], {}, 0, 0
     # webkr(웹문서) 검색은 인스타그램·X·유튜브 게시물 원문 링크를 찾는 검색엔진 경로로 쓴다
-    for kind in cfg.get("types", ["blog", "cafearticle", "webkr"]):
-        qs = cfg.get("sns_queries", []) if kind == "webkr" else cfg.get("queries", [])
-        for q in qs:
-            r = f.get(f"https://openapi.naver.com/v1/search/{kind}.json", check_robots=False, headers=hdr,
-                      params={"query": q, "display": 50, "sort": "date"})
-            r.raise_for_status()
-            for it in r.json().get("items", []):
-                listed += 1
-                title = htmllib.unescape(re.sub(r"<[^>]+>", "", it["title"]))
-                desc = htmllib.unescape(re.sub(r"<[^>]+>", "", it.get("description", "")))
-                # 검색 결과 요약만 쓰므로 경품 단어와 마감 날짜가 요약에 함께 있어야 후보로 둔다
-                if not (STRONG.search(title + desc) and find_dates(desc)):
-                    skipped[it["link"]] = "요약에 경품·날짜 없음"
-                    continue
-                link = it["link"]
-                plat = ("insta" if "instagram.com" in link else "x" if re.search(r"//(?:www\.)?(?:x|twitter)\.com/", link)
-                        else "yt" if "youtube.com" in link else "naver" if kind != "webkr" else "web")
-                ev, why = build_event(src="nv", sid=link, title=title, url=link,
-                                      org=it.get("bloggername") or it.get("cafename"), body=desc, plat_hint=plat)
-                if ev:
-                    ev["tags"].append("원문 미확인")
-                    events.append(ev)
-                else:
-                    skipped[it["link"]] = why
-    return {"events": events, "seen": [e["id"] for e in events], "listed": listed, "skipped": skipped}
+    for kind, query in naver_searches(cfg):
+        if quota["calls"] >= NAVER_DAILY_LIMIT:
+            held += 1
+            continue
+        quota["calls"] += 1  # 실패해도 네이버는 횟수로 치므로 호출 전에 센다
+        r = f.get(f"{NAVER_HUB}/search/v1/{kind}", check_robots=False, headers=hdr,
+                  params={"query": query, "display": NAVER_DISPLAY, "start": 1, "sort": "date", "format": "json"})
+        r.raise_for_status()
+        for it in r.json().get("items", []):
+            listed += 1
+            title = htmllib.unescape(re.sub(r"<[^>]+>", "", it["title"]))
+            desc = htmllib.unescape(re.sub(r"<[^>]+>", "", it.get("description", "")))
+            # 검색 결과 요약만 쓰므로 경품 단어와 마감 날짜가 요약에 함께 있어야 후보로 둔다
+            if not (STRONG.search(title + desc) and find_dates(desc)):
+                skipped[it["link"]] = "요약에 경품·날짜 없음"
+                continue
+            link = it["link"]
+            plat = ("insta" if "instagram.com" in link else "x" if re.search(r"//(?:www\.)?(?:x|twitter)\.com/", link)
+                    else "yt" if "youtube.com" in link else "naver" if kind != "webkr" else "web")
+            ev, why = build_event(src="nv", sid=link, title=title, url=link,
+                                  org=it.get("bloggername") or it.get("cafename"), body=desc, plat_hint=plat)
+            if ev:
+                ev["tags"].append("원문 미확인")
+                events.append(ev)
+            else:
+                skipped[it["link"]] = why
+    usage = {"date": today, "calls": quota["calls"], "limit": NAVER_DAILY_LIMIT, "held": held}
+    if held:
+        usage["note"] = f"하루 한도 {NAVER_DAILY_LIMIT}회에 닿아 검색 {held}건은 호출하지 않음"
+    return {"events": events, "seen": [e["id"] for e in events], "listed": listed, "skipped": skipped, "quota": usage}
 
 
 # ---- 텔레그램 공개 채널 웹 미리보기(t.me/s/채널) ----

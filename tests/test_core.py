@@ -221,12 +221,110 @@ def test_naver_api(monkeypatch):
 
     class F:
         def get(self, url, **kw):
-            seen.append(url)
-            assert kw["headers"]["X-Naver-Client-Secret"] == "SEC1"
-            return _Resp({"items": [{"title": "<b>에어팟</b> 증정 &amp; 이벤트", "description": "경품 추첨 응모 2099.11.01 ~ 2099.11.30", "link": "https://blog.naver.com/a/1", "bloggername": "브랜드"}]})
+            seen.append((url, kw))
+            assert "SEC1" not in url and "ID1" not in url
+            assert kw["headers"]["X-NCP-APIGW-API-KEY-ID"] == "ID1"
+            assert kw["headers"]["X-NCP-APIGW-API-KEY"] == "SEC1"
+            assert "X-Naver-Client-Id" not in kw["headers"] and "X-Naver-Client-Secret" not in kw["headers"]
+            assert kw["params"] == {"query": kw["params"]["query"], "display": 50, "start": 1, "sort": "date", "format": "json"}
+            assert 1 <= kw["params"]["display"] <= 100 and kw["params"]["sort"] in ("sim", "date")
+            return _Resp({"items": [{"title": "<b>에어팟</b> 증정 &amp; 이벤트", "description": "경품 추첨 응모 2099.11.01 ~ 2099.11.30", "link": "https://blog.naver.com/a/1", "bloggername": "브랜드", "cafename": "카페"}]})
 
-    r = S.naver(F(), {}, {"queries": ["q1"], "sns_queries": ["q2"], "types": ["blog", "webkr"]})
-    assert len(seen) == 2 and r["events"][0]["title"] == "에어팟 증정 & 이벤트"
+    st = {}
+    r = S.naver(F(), st, {"queries": ["q1"], "sns_queries": ["q2"], "types": ["blog", "cafearticle", "webkr"]})
+    assert [u for u, _ in seen] == [
+        "https://naverapihub.apigw.ntruss.com/search/v1/blog",
+        "https://naverapihub.apigw.ntruss.com/search/v1/cafearticle",
+        "https://naverapihub.apigw.ntruss.com/search/v1/webkr",
+    ]
+    assert [kw["params"]["query"] for _, kw in seen] == ["q1", "q1", "q2"]
+    assert all("openapi.naver.com" not in u for u, _ in seen)
+    assert len(r["events"]) == 3 and r["events"][0]["title"] == "에어팟 증정 & 이벤트"
+    assert r["events"][0]["org"] == "브랜드" and st["naver"]["calls"] == 3 and r["quota"]["held"] == 0
+    assert "SEC1" not in str(r) and "ID1" not in str(r)
+
+
+def test_naver_missing_key_makes_no_request(monkeypatch):
+    from collector.sources import api_sources as S
+    monkeypatch.delenv("NAVER_CLIENT_ID", raising=False)
+    monkeypatch.delenv("NAVER_CLIENT_SECRET", raising=False)
+
+    class F:
+        def get(self, url, **kw):
+            raise AssertionError("키가 없으면 호출하지 않는다")
+
+    with pytest.raises(S.NotConfigured, match="NAVER_CLIENT_ID/SECRET"):
+        S.naver(F(), {}, {"queries": ["q1"], "types": ["blog"]})
+    monkeypatch.setenv("NAVER_CLIENT_ID", "ID1")
+    with pytest.raises(S.NotConfigured):
+        S.naver(F(), {}, {"queries": ["q1"], "types": ["blog"]})
+
+
+def test_naver_stops_at_daily_limit(monkeypatch):
+    from collector.common import today_kst
+    from collector.sources import api_sources as S
+    monkeypatch.setenv("NAVER_CLIENT_ID", "ID1")
+    monkeypatch.setenv("NAVER_CLIENT_SECRET", "SEC1")
+    calls = []
+
+    class F:
+        def get(self, url, **kw):
+            calls.append(url)
+            return _Resp({"items": []})
+
+    today = today_kst().isoformat()
+    cfg = {"queries": ["q1", "q2"], "sns_queries": ["s1"], "types": ["blog", "webkr"]}
+    st = {"naver": {"date": today, "calls": S.NAVER_DAILY_LIMIT - 1}}
+    r = S.naver(F(), st, cfg)
+    assert calls == ["https://naverapihub.apigw.ntruss.com/search/v1/blog"]
+    assert st["naver"]["calls"] == S.NAVER_DAILY_LIMIT and r["quota"]["held"] == 2
+    assert r["quota"]["limit"] == 20_000 and "호출하지 않음" in r["quota"]["note"]
+    calls.clear()
+    r2 = S.naver(F(), st, cfg)  # 이미 한도면 그날은 더 호출하지 않고 기록만 한다
+    assert calls == [] and r2["events"] == [] and r2["quota"]["held"] == 3
+    assert st["naver"]["calls"] == S.NAVER_DAILY_LIMIT
+    st["naver"]["date"] = "2000-01-01"  # 다음 날이면 다시 센다
+    r3 = S.naver(F(), st, cfg)
+    assert len(calls) == 3 and st["naver"]["date"] == today and st["naver"]["calls"] == 3 and r3["quota"]["held"] == 0
+
+
+def test_naver_daily_budget_stays_under_cap():
+    """지금 설정: 검색 13개를 blog·cafearticle에, sns 3개를 webkr에, 120분마다. 한 회 29 × 하루 12 = 348."""
+    import json
+    from collector.sources import api_sources as S
+    cfg = json.loads((ROOT / "config" / "sources.json").read_text(encoding="utf-8"))["sources"]["naver"]
+    plan = S.naver_searches(cfg)
+    counts = {}
+    for kind, _query in plan:
+        counts[kind] = counts.get(kind, 0) + 1
+    assert counts == {"blog": 13, "cafearticle": 13, "webkr": 3}
+    assert len(cfg["queries"]) == 13 and len(cfg["sns_queries"]) == 3 and len(plan) == 29
+    assert cfg["interval_min"] == 120
+    runs = S.naver_runs_per_day(cfg["interval_min"])
+    early = S.naver_runs_per_day(cfg["interval_min"], P.DUE_SLACK_SEC)
+    assert runs == 12 and len(plan) * runs == 348
+    assert early == 13 and len(plan) * early == 377  # due가 2분 일찍 허용해도 13회
+    assert len(plan) * early < S.NAVER_DAILY_LIMIT == 20_000
+
+
+def test_naver_quota_is_logged(tmp_path, monkeypatch):
+    import json
+    monkeypatch.setattr(P, "DATA", tmp_path)
+    monkeypatch.setattr(P, "CONFIG", tmp_path / "none.json")
+
+    def fake(f, state, cfg):
+        return {"events": [], "seen": [], "listed": 0, "skipped": {},
+                "quota": {"date": "2026-12-04", "calls": 20000, "limit": 20000, "held": 29,
+                          "note": "하루 한도 20000회에 닿아 검색 29건은 호출하지 않음"}}
+
+    monkeypatch.setattr(P, "SOURCES", {"naver": fake})
+    P.dump(tmp_path / "db.json", {"events": {
+        "a": {"id": "a", "title": "t", "url": "https://a.kr/1", "status": "active", "end": "2099-01-01", "tags": [], "reasons": []},
+    }})
+    assert P.main(["--only", "naver", "--no-links"]) == 0
+    runs = json.loads((tmp_path / "runs.json").read_text(encoding="utf-8"))
+    logged = runs[-1]["sources"]["naver"]
+    assert logged["status"] == "ok" and logged["quota"]["held"] == 29 and "호출하지 않음" in logged["quota"]["note"]
 
 
 def test_hide_secrets(monkeypatch):
