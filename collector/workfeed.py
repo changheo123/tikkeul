@@ -7,7 +7,7 @@ from .enrich import enrich
 from . import notices as N
 from . import worktags as W
 
-SCHEMA_VERSION = "1.3"
+SCHEMA_VERSION = "1.4"
 TZ = "+09:00"
 DAY_WINDOW = 30
 # 1.3: 포인트·실물(생활용품·식품·화장품·굿즈)을 더한다. 할인쿠폰·응모권·식사권·체험단은 넣지 않는다.
@@ -94,6 +94,28 @@ def item(e, today, notice_text="", resolve=None, now=None):
     }
 
 
+def needs_naver(row):
+    """네이버 폼·블로그이거나, 로그인 플랫폼·미션 단계에 naver가 있으면 true.
+    구글 폼이어도 글이 네이버 로그인을 요구하면 true다."""
+    if row.get("entry_kind") in ("naver_form", "blog"):
+        return True
+    if "naver" in ((row.get("requires_login") or {}).get("platforms") or []):
+        return True
+    for step in ((row.get("mission") or {}).get("steps") or []):
+        plat = step.get("platform") or ""
+        if plat == "naver" or plat.startswith("naver"):
+            return True
+    return False
+
+
+def _by_entry_kind(rows):
+    counts = {k: 0 for k in ("naver_form", "google_form", "youtube", "x", "instagram", "other_form", "blog", "null")}
+    for r in rows:
+        k = r.get("entry_kind")
+        counts[k if k in counts else "null"] += 1
+    return counts
+
+
 def compact(row):
     """피클이 먼저 읽는 짧은 항목. 본문·출처 목록은 feed/work.json에 있다."""
     mission = row.get("mission") or {}
@@ -111,6 +133,7 @@ def compact(row):
         "title": row.get("title"),
         "entry_url": row.get("entry_url"),
         "entry_kind": row.get("entry_kind"),
+        "needs_naver": needs_naver(row),
         "form_id": row.get("form_id"),
         "notice_url": row.get("notice_url"),
         "deadline": mission.get("deadline"),
@@ -276,7 +299,9 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
         "ordered_by": "deadline_asc_value_desc",
         "shape": "compact",
         "detail": site + "feed/work.json",
-        "filter": list(PRACTICAL), "count": len(union), "events": union,
+        "filter": list(PRACTICAL), "count": len(union),
+        "by_entry_kind": _by_entry_kind(union),
+        "events": union,
     }
     # 거주지 제한은 practical.json에 남기고 region으로 표시한다. 전국만 쓰는 쪽은 이 파일을 본다.
     nationwide = [r for r in union if r.get("region") is not True]
@@ -285,7 +310,9 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
         "shape": "compact",
         "detail": site + "feed/work.json",
         "filter": list(PRACTICAL) + ["nationwide"],
-        "count": len(nationwide), "events": nationwide,
+        "count": len(nationwide),
+        "by_entry_kind": _by_entry_kind(nationwide),
+        "events": nationwide,
     }
     practical_counts = {
         "events": len(union),
@@ -294,6 +321,8 @@ def build(events, site, today, generated_at, notice_store=None, resolve=None, no
         "region": _flat_count(union, "region"),
         "nationwide": len(nationwide),
         "by_category": {cat: len(practical[cat]) for cat in PRACTICAL},
+        "by_entry_kind": _by_entry_kind(union),
+        "needs_naver": sum(1 for r in union if r.get("needs_naver")),
     }
 
     start = dt.date.fromisoformat(today) - dt.timedelta(days=DAY_WINDOW - 1)
@@ -350,6 +379,7 @@ SCHEMA = {
         "ordered_by": {"enum": ["first_seen_desc", "deadline_asc_value_desc"]},
         "shape": {"enum": ["compact"]},
         "count": {"type": "integer"},
+        "by_entry_kind": {"type": "object", "description": "1.4. practical.json·practical_nationwide.json 머리의 응모 채널 건수"},
         "events": {"type": "array", "items": {"$ref": "#/$defs/event"}},
     },
     "$defs": {"event": {
@@ -364,6 +394,7 @@ SCHEMA = {
             "notice_url": _S,
             "entry_url": {**_S, "description": "확정된 폼·게시물 주소. 안내 페이지뿐이면 null"},
             "entry_kind": {"enum": ["google_form", "naver_form", "other_form", "youtube", "instagram", "x", "blog", None]},
+            "needs_naver": {"type": "boolean", "description": "1.4. 짧은 항목. 네이버 폼·블로그이거나 로그인·미션에 naver가 있으면 true"},
             "form_id": {**_S, "description": "google:ID, naver:ID, youtube:ID 처럼 정규화된 응모 키"},
             "sources": {"type": "array"},
             "requires_login": {"type": "object", "description": "세션 플랫폼(naver google youtube instagram x kakao). 1.2에서도 유지"},

@@ -1,4 +1,4 @@
-# 작업 피드 (schema 1.3)
+# 작업 피드 (schema 1.4)
 
 피클처럼 이벤트를 대신 넣는 프로그램용이다. 화면 HTML을 읽지 않는다. 매시간 수집 뒤에 다시 만든다. 인증 없음. 시각은 한국 시간(`+09:00`).
 
@@ -33,6 +33,8 @@
 
 ## 항목
 
+`entry_kind`는 응모 채널이다. `naver_form`은 네이버 폼, `google_form`은 구글 폼, `youtube`는 유튜브 영상, `x`는 X 게시물, `instagram`은 인스타그램 게시물, `other_form`은 그 외 폼, `blog`는 blog.naver.com·cafe.naver.com이라 네이버다. 응모 채널은 entry_kind로 구분한다. 네이버가 막혔으면 entry_kind가 naver_form·blog이거나 requires_login.platforms에 naver가 있는 항목을 건너뛴다. 짧은 항목의 `needs_naver`는 그 조건이거나 미션 단계의 platform이 naver이면 true다. 구글 폼이어도 네이버 로그인을 요구하면 true다. `practical.json`과 `practical_nationwide.json` 머리의 `by_entry_kind`는 그 파일 안의 채널별 건수다.
+
 `entry_url`은 폼이나 게시물이다. `notice_url`은 공지다. 둘은 다를 수 있다. 안내 페이지만 있으면 `entry_url`은 null이다. 짤짤보드에서 온 X 글은 `status` 주소이면서 리트윗·팔로우·인용일 때만 `entry_url`이 된다. 모음 계정이 퍼온 글은 그 조건을 못 채우면 빠진다.
 
 `requires_login.required`, `requires_site_account.required`, `requires_identity_verification.required`, `region_restriction.restricted`, `requires_visit.required`는 true/false/null이다. 1.1의 필드는 그대로 두고 1.2에서 `requires_site_account`, 짧은 항목의 `site_account`·`region`, `practical_nationwide.json`을 더했다. `basis`가 `stated`면 글에 적힌 것이고 `inferred`면 주소·이름으로 정한 것이다. null은 확인하지 못한 것이다.
@@ -47,7 +49,7 @@
 
 `mission.steps`의 `action`은 `comment`, `subscribe`, `follow`, `like`, `fill_form`, `quiz` 등이다. 댓글 키워드는 `keyword`, 글에 적힌 퀴즈 정답은 `answer`, 입력 항목은 `fields`다. 정답은 글에 '정답은 …'처럼 적혀 있을 때만 채운다.
 
-`prize.category`는 `gifticon`, `giftcard`, `points`, `electronics`, `household`, `food`, `beauty`, `goods`, `other`다. 1.2까지의 값은 그대로 두고 1.3에서 `points`, `food`, `beauty`, `goods`를 더했다. `points`는 네이버페이·카카오페이·토스 포인트·마일리지·캐시·적립금·현금·상금이다. `household` `food` `beauty` `goods`는 집으로 받는 실물이다. 가격만 깎는 할인쿠폰, 응모권, 식사권·매장 체험, 체험단처럼 서비스만 있는 것은 `other`라서 `practical.json`에 없다. 기프티콘 `subtype`은 `coffee`(커피), `convenience`(편의점), `chicken`(치킨), `other`다. `value_basis`가 `catalog`이면 글에 금액이 없어 흔한 상품 가격으로 어림한 값이다.
+`prize.category`는 `gifticon`, `giftcard`, `points`, `electronics`, `household`, `food`, `beauty`, `goods`, `other`다. 1.2까지의 값은 그대로 두고 1.3에서 `points`, `food`, `beauty`, `goods`를 더했다. 1.4에서는 필드를 지우지 않고 짧은 항목의 `needs_naver`와 머리의 `by_entry_kind`를 더했다. `points`는 네이버페이·카카오페이·토스 포인트·마일리지·캐시·적립금·현금·상금이다. `household` `food` `beauty` `goods`는 집으로 받는 실물이다. 가격만 깎는 할인쿠폰, 응모권, 식사권·매장 체험, 체험단처럼 서비스만 있는 것은 `other`라서 `practical.json`에 없다. 기프티콘 `subtype`은 `coffee`(커피), `convenience`(편의점), `chicken`(치킨), `other`다. `value_basis`가 `catalog`이면 글에 금액이 없어 흔한 상품 가격으로 어림한 값이다.
 
 `sources`는 같은 폼·같은 게시물로 합친 출처 주소다. `form_id`가 같으면 한 건이다.
 

@@ -29,6 +29,7 @@
 
 ## 필드
 
+- `entry_kind`: 응모 채널. `naver_form` 네이버 폼, `google_form` 구글 폼, `youtube` 유튜브, `x` X, `instagram` 인스타, `other_form` 그 외 폼, `blog`는 blog.naver.com·cafe.naver.com이라 네이버다. 네이버가 막혔으면 `naver_form`·`blog`이거나 `requires_login.platforms`에 `naver`가 있는 항목을 건너뛴다. 짧은 항목의 `needs_naver`는 그 조건이거나 미션 단계에 `naver`가 있으면 true다.
 - `entry_url`: 구글폼·네이버폼·유튜브 영상·인스타 게시물처럼 실제로 여는 주소. 안내 페이지뿐이면 `null`. `notice_url`은 공지 주소로 따로 둔다.
 - `form_id`: `google:…`, `naver:…`, `youtube:…`처럼 맞춘 키. 같은 키는 한 건으로 합쳐져 있고 `sources`에 출처가 있다.
 - `requires_login`: `{required, platforms, basis}`. `platforms`는 `naver` `google` `instagram` `youtube` `kakao` `x`. `basis`는 `stated`(글에 적힘) 또는 `inferred`(주소·플랫폼으로 정함). 세션이 있는 곳(네이버·구글·유튜브·인스타·X)의 로그인이다.

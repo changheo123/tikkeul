@@ -9,6 +9,9 @@ AI용 최적 피드: __SITE_URL__feed/work/practical.json
 
 먼저 `practical.json`을 받는다. 기프티콘·상품권·포인트·전자기기·실물(생활용품·식품·화장품·굿즈)이고 응모 주소가 있으며, 유료·종료·현장 방문이 아닌 짧은 항목이다. `points`는 네이버페이·카카오페이·토스 포인트·마일리지·캐시·적립금·현금·상금이다. 할인쿠폰, 응모권, 식사권, 체험단 원고료는 빠진다. 거주지 제한은 `region: true`로 표시만 하고 빼지 않는다. 전국만 쓰려면 `practical_nationwide.json`을 받는다. 경품 종류별 파일은 `gifticon.json`, `giftcard.json`, `points.json`, `electronics.json`, `household.json`, `food.json`, `beauty.json`, `goods.json`이다.
 
+- `entry_kind`: 응모 채널. `naver_form`은 네이버 폼, `google_form`은 구글 폼, `youtube`는 유튜브 영상, `x`는 X 게시물, `instagram`은 인스타그램 게시물, `other_form`은 그 외 폼, `blog`는 blog.naver.com·cafe.naver.com이라 네이버다.
+- 응모 채널은 entry_kind로 구분한다. 네이버가 막혔으면 entry_kind가 naver_form·blog이거나 requires_login.platforms에 naver가 있는 항목을 건너뛴다.
+- `needs_naver`: 짧은 항목의 참/거짓. entry_kind가 naver_form·blog이거나, requires_login.platforms나 mission.steps의 platform에 naver가 있으면 true. 구글 폼이어도 네이버 로그인을 요구하면 true다.
 - `entry_url`: 실제로 여는 폼·영상·게시물. 안내 페이지만 있으면 null. `notice_url`은 공지다.
 - `requires_login`: 세션 플랫폼(naver, google, youtube, instagram, x, kakao). `{required, platforms, basis}`.
 - `requires_site_account`: 이벤트 사이트·앱의 자체 회원. `{required, site, basis}`. 세션만 필요하면 required는 false. 짧은 항목의 `site_account`는 그 required만 둔다.
