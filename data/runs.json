@@ -1,223 +1,6 @@
 [
  {
   "active": 2917,
-  "added": 10,
-  "at": "2026-11-22T08:09:48+09:00",
-  "broken": 0,
-  "dates": 0,
-  "elec": 74,
-  "form": {
-   "direct": 0,
-   "eh_checked": 0,
-   "eh_found": 0,
-   "page_err": 0,
-   "page_found": 0,
-   "pages": 0,
-   "short_ok": 0
-  },
-  "formDedupe": 0,
-  "links": {
-   "checked": 60,
-   "dead": 0,
-   "error": 0,
-   "ok": 60,
-   "skip": 16
-  },
-  "merged": 438,
-  "originals": 0,
-  "prizeFill": {
-   "left": 257,
-   "page": 0,
-   "page_err": 0,
-   "pages": 0,
-   "text": 0,
-   "title": 0,
-   "truncated": {
-    "checked": 0,
-    "err": 0,
-    "restored": 0
-   }
-  },
-  "proof": 683,
-  "pruned": 0,
-  "quality": {
-   "excluded": 0,
-   "flagged": 29,
-   "merged": 0
-  },
-  "rejected": 0,
-  "requests": 97,
-  "restricted": {
-   "restricted": 4678,
-   "review": 24
-  },
-  "sec": 142.4,
-  "seeded": 0,
-  "shifted": {
-   "ended": 0,
-   "realigned": 0
-  },
-  "sources": {
-   "busan": {
-    "listed": 2,
-    "merged": 2,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.9,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "contestkorea": {
-    "listed": 51,
-    "merged": 0,
-    "new": 0,
-    "requests": 6,
-    "sec": 11.2,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "danawa": {
-    "listed": 12,
-    "merged": 12,
-    "new": 0,
-    "requests": 2,
-    "sec": 2.0,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "eventhouse": {
-    "error": "AttributeError: 'NoneType' object has no attribute 'group'",
-    "status": "error",
-    "trace": "gregators.py\", line 214, in eventhouse\n    rows = _eh_page(f, page_file, page)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/aggregators.py\", line 125, in _eh_page\n    return _eh_rows(f, f\"{EH}{page_file}?p=1&page={page}\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/aggregators.py\", line 133, in _eh_rows\n    no = re.search(r\"no=(\\d+)\", a[0]).group(1) if a else None\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'group'\n"
-   },
-   "eventhouse_search": {
-    "error": "AttributeError: 'NoneType' object has no attribute 'group'",
-    "status": "error",
-    "trace": "line.py\", line 523, in main\n    r = fn(f, state, sc)\n        ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/aggregators.py\", line 190, in eventhouse_search\n    rows = _eh_rows(f, f\"{EH}index.php?\" + urlencode({**q, \"page\": page}))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/aggregators.py\", line 133, in _eh_rows\n    no = re.search(r\"no=(\\d+)\", a[0]).group(1) if a else None\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'group'\n"
-   },
-   "events_kr": {
-    "listed": 200,
-    "merged": 0,
-    "new": 0,
-    "requests": 10,
-    "sec": 10.1,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "gangnam": {
-    "status": "off"
-   },
-   "gonggongevent": {
-    "listed": 60,
-    "merged": 12,
-    "new": 0,
-    "requests": 3,
-    "sec": 4.1,
-    "skipped": 48,
-    "status": "ok"
-   },
-   "korissue": {
-    "listed": 306,
-    "merged": 298,
-    "new": 0,
-    "requests": 5,
-    "sec": 5.1,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "korissue_orgs": {
-    "listed": 0,
-    "merged": 0,
-    "new": 0,
-    "requests": 0,
-    "sec": 0.1,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "mohw": {
-    "listed": 12,
-    "merged": 0,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.6,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "mrblog": {
-    "listed": 29,
-    "merged": 25,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.2,
-    "skipped": 4,
-    "status": "ok"
-   },
-   "naver": {
-    "reason": "NAVER_CLIENT_ID/SECRET 없음",
-    "status": "unconfigured"
-   },
-   "reviewnote": {
-    "listed": 81,
-    "merged": 70,
-    "new": 10,
-    "requests": 1,
-    "sec": 0.3,
-    "skipped": 1,
-    "status": "ok"
-   },
-   "sbs": {
-    "listed": 13,
-    "merged": 5,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.0,
-    "skipped": 8,
-    "status": "ok"
-   },
-   "telegram": {
-    "reason": "수집할 공개 채널 목록이 비어 있음",
-    "status": "unconfigured"
-   },
-   "touredu": {
-    "listed": 2,
-    "merged": 0,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.0,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "wevity": {
-    "status": "wait"
-   },
-   "youtube": {
-    "reason": "YT_API_KEY 없음",
-    "status": "unconfigured"
-   },
-   "yuvent": {
-    "listed": 60,
-    "merged": 14,
-    "new": 0,
-    "requests": 3,
-    "sec": 4.7,
-    "skipped": 46,
-    "status": "ok"
-   }
-  },
-  "total": 8704,
-  "verify": {
-   "checked": 10,
-   "due": 10,
-   "failed": 0,
-   "no_request": 0,
-   "rendered": 10,
-   "requests": 10,
-   "stale_ended": 0
-  },
-  "viaLeft": 359
- },
- {
-  "active": 2917,
   "added": 0,
   "at": "2026-11-22T09:03:28+09:00",
   "broken": 0,
@@ -55532,6 +55315,236 @@
    "no_request": 2,
    "rendered": 0,
    "requests": 0,
+   "stale_ended": 0
+  },
+  "viaLeft": 640
+ },
+ {
+  "active": 3979,
+  "added": 39,
+  "archive": {
+   "alias_pruned": 0,
+   "archived": 0,
+   "files": 0,
+   "shortlinks_pruned": 0,
+   "verify_pruned": 0
+  },
+  "at": "2026-12-04T19:20:02+09:00",
+  "broken": 0,
+  "dates": 0,
+  "elec": 57,
+  "form": {
+   "direct": 0,
+   "eh_checked": 0,
+   "eh_found": 0,
+   "page_err": 0,
+   "page_found": 0,
+   "pages": 0,
+   "short_ok": 1
+  },
+  "formDedupe": 0,
+  "links": {
+   "checked": 60,
+   "dead": 0,
+   "error": 0,
+   "ok": 60,
+   "skip": 6
+  },
+  "merged": 854,
+  "notices": {
+   "due": 0,
+   "failed": 0,
+   "fetched": 0,
+   "ok": 0,
+   "pruned": 0,
+   "sec": 0.0,
+   "skipped_budget": 0
+  },
+  "originals": 0,
+  "prizeFill": {
+   "left": 416,
+   "page": 0,
+   "page_err": 0,
+   "pages": 0,
+   "text": 0,
+   "title": 0,
+   "truncated": {
+    "checked": 0,
+    "err": 0,
+    "restored": 0
+   }
+  },
+  "proof": 600,
+  "pruned": 0,
+  "quality": {
+   "excluded": 0,
+   "flagged": 103,
+   "merged": 0
+  },
+  "rejected": 0,
+  "requests": 102,
+  "restricted": {
+   "restricted": 3067,
+   "review": 36
+  },
+  "sec": 184.1,
+  "seeded": 0,
+  "shifted": {
+   "ended": 0,
+   "realigned": 0
+  },
+  "sources": {
+   "busan": {
+    "status": "wait"
+   },
+   "contestkorea": {
+    "listed": 48,
+    "merged": 1,
+    "new": 0,
+    "requests": 6,
+    "sec": 11.9,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "danawa": {
+    "listed": 0,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 2.5,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "ddalkak": {
+    "listed": 200,
+    "merged": 198,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.0,
+    "skipped": 2,
+    "status": "ok"
+   },
+   "eventhouse": {
+    "status": "wait"
+   },
+   "eventhouse_search": {
+    "listed": 32,
+    "merged": 30,
+    "new": 0,
+    "requests": 21,
+    "sec": 23.1,
+    "skipped": 2,
+    "status": "ok"
+   },
+   "events_kr": {
+    "status": "wait"
+   },
+   "gangnam": {
+    "status": "off"
+   },
+   "gonggongevent": {
+    "listed": 60,
+    "merged": 15,
+    "new": 0,
+    "requests": 3,
+    "sec": 3.4,
+    "skipped": 45,
+    "status": "ok"
+   },
+   "korissue": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
+    "status": "error",
+    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
+   },
+   "korissue_orgs": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1685&keyword=%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EB%B6%81%EC%8A%A4",
+    "status": "error",
+    "trace": "word={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1685&keyword=%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EB%B6%81%EC%8A%A4\n"
+   },
+   "mohw": {
+    "status": "wait"
+   },
+   "mrblog": {
+    "listed": 29,
+    "merged": 25,
+    "new": 4,
+    "requests": 1,
+    "sec": 2.0,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "naver": {
+    "reason": "NAVER_CLIENT_ID/SECRET 없음",
+    "status": "unconfigured"
+   },
+   "reviewnote": {
+    "listed": 90,
+    "merged": 51,
+    "new": 29,
+    "requests": 1,
+    "sec": 1.0,
+    "skipped": 10,
+    "status": "ok"
+   },
+   "rss_feeds": {
+    "status": "wait"
+   },
+   "sbs": {
+    "listed": 17,
+    "merged": 7,
+    "new": 0,
+    "requests": 1,
+    "sec": 0.8,
+    "skipped": 10,
+    "status": "ok"
+   },
+   "telegram": {
+    "reason": "수집할 공개 채널 목록이 비어 있음",
+    "status": "unconfigured"
+   },
+   "touredu": {
+    "listed": 2,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.7,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "wevity": {
+    "status": "wait"
+   },
+   "youtube": {
+    "reason": "YT_API_KEY 없음",
+    "status": "unconfigured"
+   },
+   "yuvent": {
+    "listed": 60,
+    "merged": 27,
+    "new": 6,
+    "requests": 3,
+    "sec": 5.3,
+    "skipped": 27,
+    "status": "ok"
+   },
+   "zzalzzal": {
+    "listed": 582,
+    "merged": 500,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.6,
+    "skipped": 82,
+    "status": "ok"
+   }
+  },
+  "total": 6608,
+  "verify": {
+   "checked": 39,
+   "due": 39,
+   "failed": 0,
+   "no_request": 5,
+   "rendered": 25,
+   "requests": 34,
    "stale_ended": 0
   },
   "viaLeft": 640
