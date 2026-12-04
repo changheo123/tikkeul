@@ -465,13 +465,12 @@ def test_naver_count_persists_and_blocks_the_day(tmp_path, monkeypatch, capsys):
     assert "구간 API수집 건너뜀" in out and "2만 회" in out
     assert (tmp_path / "db.json").read_text(encoding="utf-8") == before
     now = now_kst()
+    capped = {"naver": {"date": today, "calls": naverday.LIMIT}}
     assert naverday.next_plan({"naver": {"date": today, "calls": 3}}, now) == ("dispatch", 0)
-    soon = now.replace(hour=23, minute=30, second=0, microsecond=0)
-    mode, wait = naverday.next_plan({"naver": {"date": today, "calls": naverday.LIMIT}}, soon, max_wait=18_000)
-    assert mode == "wait" and 0 < wait < 18_000
-    early = soon - timedelta(hours=12)
-    mode, wait = naverday.next_plan({"naver": {"date": today, "calls": naverday.LIMIT}}, early, max_wait=3_600)
-    assert mode == "hold" and wait > 3_600
+    # 한도에 닿아도 사슬은 요청을 유지한다. 수집을 건너뛰는 것은 다음 실행이다.
+    assert naverday.next_plan(capped, now, max_wait=3_600) == ("dispatch", 0)
+    early = now.replace(hour=11, minute=0, second=0, microsecond=0)
+    assert naverday.next_plan(capped, early, max_wait=3_600) == ("dispatch", 0)
     yesterday = (now.date() - timedelta(days=1)).isoformat()
     assert naverday.next_plan({"naver": {"date": yesterday, "calls": naverday.LIMIT}}, now) == ("dispatch", 0)
 
