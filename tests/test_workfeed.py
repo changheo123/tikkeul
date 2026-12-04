@@ -250,9 +250,14 @@ def test_deadline_clock_and_compact_practical():
     ids = [r["id"] for r in out["feed/work/practical.json"]["events"]]
     assert ids == ["soon", "rich", "later"]  # 마감 빠른 순, 같은 날이면 금액 큰 순. 방문·지난 시각은 제외
     row = out["feed/work/practical.json"]["events"][0]
-    assert set(row) <= {"id", "title", "entry_url", "entry_kind", "form_id", "notice_url", "deadline",
+    assert set(row) <= {"id", "title", "entry_url", "entry_kind", "needs_naver", "form_id", "notice_url", "deadline",
                         "deadline_time_known", "prize", "requires_login", "site_account",
                         "requires_identity_verification", "region", "region_restriction", "requires_visit", "mission"}
+    assert row["entry_kind"] == "google_form" and row["needs_naver"] is False
+    assert out["feed/work/practical.json"]["events"][1]["needs_naver"] is True
+    assert out["feed/work/practical.json"]["by_entry_kind"]["google_form"] == 1
+    assert out["feed/work/practical.json"]["by_entry_kind"]["naver_form"] == 1
+    assert out["feed/work/practical_nationwide.json"]["by_entry_kind"]["youtube"] == 1
     assert {"site_account", "region"} <= set(row)
     assert "sources" not in row and row["requires_login"]["basis"] == "inferred"
     assert out["feed/work/practical_nationwide.json"]["count"] == len(ids)
@@ -262,6 +267,36 @@ def test_deadline_clock_and_compact_practical():
     assert changed.get("gone") == "ended"
     assert out["feed/work/index.json"]["cursor_date"] == "2026-12-01"
     assert stats["region"]["true"] == 0
+
+
+def test_needs_naver_on_google_form_blog_and_step():
+    import datetime as dt
+    events = {
+        "form": {**_raw("form"), "prize": "스타벅스 아메리카노",
+                 "url": "https://docs.google.com/forms/d/e/AAA/viewform",
+                 "title": "네이버 로그인 후 구글폼 제출", "needs": ["네이버 로그인 후 참여"]},
+        "blog": {**_raw("blog"), "prize": "스타벅스 아메리카노",
+                 "url": "https://blog.naver.com/brand/224010"},
+        "step": {**_raw("step"), "prize": "스타벅스 아메리카노",
+                 "url": "https://docs.google.com/forms/d/e/BBB/viewform",
+                 "steps": ["네이버 이웃 추가"]},
+        "yt": {**_raw("yt"), "prize": "메가커피 아메리카노",
+               "url": "https://www.youtube.com/watch?v=abcdefghijk"},
+    }
+    now = dt.datetime(2026, 12, 1, 12, 0, tzinfo=dt.timezone(dt.timedelta(hours=9)))
+    out, _ = WF.build(events, SITE, "2026-12-01", "2026-12-01T12:00:00+09:00", now=now)
+    by_id = {r["id"]: r for r in out["feed/work/practical.json"]["events"]}
+    assert by_id["form"]["entry_kind"] == "google_form" and by_id["form"]["needs_naver"] is True
+    assert "naver" in by_id["form"]["requires_login"]["platforms"]
+    assert by_id["blog"]["entry_kind"] == "blog" and by_id["blog"]["needs_naver"] is True
+    assert by_id["step"]["entry_kind"] == "google_form" and by_id["step"]["needs_naver"] is True
+    assert by_id["step"]["requires_login"]["platforms"] == []
+    assert by_id["yt"]["entry_kind"] == "youtube" and by_id["yt"]["needs_naver"] is False
+    kinds = out["feed/work/practical.json"]["by_entry_kind"]
+    assert kinds["google_form"] == 2 and kinds["blog"] == 1 and kinds["youtube"] == 1 and kinds["naver_form"] == 0
+    assert out["feed/work/practical_nationwide.json"]["by_entry_kind"] == kinds
+    assert out["feed/work/index.json"]["schema_version"] == "1.4"
+    assert out["feed/work/index.json"]["counts"]["practical"]["needs_naver"] == 3
 
 
 def test_same_post_keeps_earlier_id():

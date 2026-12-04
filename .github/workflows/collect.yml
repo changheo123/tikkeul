@@ -76,6 +76,7 @@ jobs:
           assert nationwide.get("shape") == "compact" and nationwide["count"] <= practical["count"]
           if practical["events"]:
               assert "site_account" in practical["events"][0] and "region" in practical["events"][0]
+              assert "needs_naver" in practical["events"][0] and "by_entry_kind" in practical and "by_entry_kind" in nationwide
           assert "site_account" in idx["counts"] and "practical" in idx["counts"]
           assert (Path("_site/feed/work.json")).is_file()
           assert (root / "points.json").is_file()
