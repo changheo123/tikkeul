@@ -1,169 +1,5 @@
 [
  {
-  "active": 2590,
-  "added": 0,
-  "archive": {
-   "alias_pruned": 198,
-   "archived": 396,
-   "files": 1,
-   "shortlinks_pruned": 0,
-   "verify_pruned": 406
-  },
-  "at": "2026-11-23T00:16:34+09:00",
-  "broken": 0,
-  "dates": 0,
-  "elec": 36,
-  "form": {
-   "direct": 0,
-   "eh_checked": 0,
-   "eh_found": 0,
-   "page_err": 3,
-   "page_found": 0,
-   "pages": 35,
-   "short_ok": 0
-  },
-  "formDedupe": 0,
-  "links": {
-   "checked": 60,
-   "dead": 0,
-   "error": 0,
-   "ok": 60,
-   "skip": 0
-  },
-  "merged": 12,
-  "notices": {
-   "due": 0,
-   "failed": 0,
-   "fetched": 0,
-   "ok": 0,
-   "pruned": 0,
-   "sec": 0.0,
-   "skipped_budget": 0
-  },
-  "originals": 0,
-  "prizeFill": {
-   "left": 243,
-   "page": 0,
-   "page_err": 1,
-   "pages": 14,
-   "text": 0,
-   "title": 0,
-   "truncated": {
-    "checked": 0,
-    "err": 0,
-    "restored": 0
-   }
-  },
-  "proof": 356,
-  "pruned": 0,
-  "quality": {
-   "excluded": 0,
-   "flagged": 23,
-   "merged": 0
-  },
-  "rejected": 0,
-  "requests": 68,
-  "restricted": {
-   "restricted": 2976,
-   "review": 18
-  },
-  "sec": 442.8,
-  "seeded": 0,
-  "shifted": {
-   "ended": 0,
-   "realigned": 0
-  },
-  "sources": {
-   "busan": {
-    "status": "wait"
-   },
-   "contestkorea": {
-    "listed": 42,
-    "merged": 0,
-    "new": 0,
-    "requests": 5,
-    "sec": 11.5,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "danawa": {
-    "listed": 12,
-    "merged": 12,
-    "new": 0,
-    "requests": 2,
-    "sec": 2.5,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "eventhouse": {
-    "status": "wait"
-   },
-   "eventhouse_search": {
-    "status": "wait"
-   },
-   "events_kr": {
-    "status": "wait"
-   },
-   "gangnam": {
-    "status": "off"
-   },
-   "gonggongevent": {
-    "status": "wait"
-   },
-   "korissue": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
-    "status": "error",
-    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
-   },
-   "korissue_orgs": {
-    "status": "wait"
-   },
-   "mohw": {
-    "status": "wait"
-   },
-   "mrblog": {
-    "status": "wait"
-   },
-   "naver": {
-    "reason": "NAVER_CLIENT_ID/SECRET 없음",
-    "status": "unconfigured"
-   },
-   "reviewnote": {
-    "status": "wait"
-   },
-   "sbs": {
-    "status": "wait"
-   },
-   "telegram": {
-    "reason": "수집할 공개 채널 목록이 비어 있음",
-    "status": "unconfigured"
-   },
-   "touredu": {
-    "status": "wait"
-   },
-   "wevity": {
-    "status": "wait"
-   },
-   "youtube": {
-    "status": "wait"
-   },
-   "yuvent": {
-    "status": "wait"
-   }
-  },
-  "total": 5170,
-  "verify": {
-   "checked": 324,
-   "due": 552,
-   "failed": 0,
-   "no_request": 208,
-   "rendered": 17,
-   "requests": 120,
-   "stale_ended": 0
-  },
-  "viaLeft": 319
- },
- {
   "active": 2591,
   "added": 1,
   "archive": {
@@ -56217,6 +56053,222 @@
    "no_request": 1,
    "rendered": 3,
    "requests": 120,
+   "stale_ended": 0
+  },
+  "viaLeft": 600
+ },
+ {
+  "active": 4937,
+  "added": 2,
+  "archive": {
+   "alias_pruned": 0,
+   "archived": 0,
+   "files": 0,
+   "shortlinks_pruned": 0,
+   "verify_pruned": 0
+  },
+  "at": "2026-12-05T23:08:31+09:00",
+  "broken": 0,
+  "dates": 0,
+  "elec": 67,
+  "form": {
+   "direct": 0,
+   "eh_checked": 0,
+   "eh_found": 0,
+   "page_err": 0,
+   "page_found": 0,
+   "pages": 0,
+   "short_ok": 1
+  },
+  "formDedupe": 2,
+  "info": {
+   "capped": 0,
+   "excluded": 0,
+   "restored": 0
+  },
+  "links": {
+   "checked": 60,
+   "dead": 0,
+   "error": 0,
+   "ok": 60,
+   "skip": 0
+  },
+  "merged": 2311,
+  "notices": {
+   "due": 1,
+   "failed": 0,
+   "fetched": 1,
+   "hosts": 1,
+   "ok": 0,
+   "pruned": 0,
+   "sec": 1.0,
+   "skipped_budget": 0
+  },
+  "originals": 0,
+  "prizeFill": {
+   "left": 1462,
+   "page": 0,
+   "page_err": 0,
+   "pages": 0,
+   "text": 0,
+   "title": 0,
+   "truncated": {
+    "checked": 0,
+    "err": 0,
+    "restored": 0
+   }
+  },
+  "proof": 473,
+  "pruned": 0,
+  "quality": {
+   "excluded": 0,
+   "flagged": 196,
+   "merged": 0
+  },
+  "rejected": 0,
+  "requests": 381,
+  "restricted": {
+   "restricted": 1846,
+   "review": 64
+  },
+  "sec": 430.5,
+  "seeded": 0,
+  "shifted": {
+   "ended": 0,
+   "realigned": 0
+  },
+  "sources": {
+   "busan": {
+    "listed": 1,
+    "merged": 1,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.8,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "contestkorea": {
+    "listed": 45,
+    "merged": 0,
+    "new": 0,
+    "requests": 5,
+    "sec": 9.3,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "danawa": {
+    "listed": 0,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.8,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "ddalkak": {
+    "status": "wait"
+   },
+   "eventhouse": {
+    "listed": 400,
+    "merged": 256,
+    "new": 0,
+    "requests": 10,
+    "sec": 11.3,
+    "skipped": 2,
+    "status": "ok"
+   },
+   "eventhouse_search": {
+    "status": "wait"
+   },
+   "events_kr": {
+    "listed": 200,
+    "merged": 0,
+    "new": 0,
+    "requests": 10,
+    "sec": 10.2,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "gangnam": {
+    "status": "off"
+   },
+   "gonggongevent": {
+    "status": "wait"
+   },
+   "korissue": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
+    "status": "error",
+    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
+   },
+   "korissue_orgs": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1685&keyword=%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EB%B6%81%EC%8A%A4",
+    "status": "error",
+    "trace": "word={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1685&keyword=%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EB%B6%81%EC%8A%A4\n"
+   },
+   "mohw": {
+    "listed": 12,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 2.6,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "mrblog": {
+    "status": "wait"
+   },
+   "naver": {
+    "listed": 2056,
+    "merged": 2054,
+    "new": 2,
+    "quota": {
+     "calls": 2170,
+     "date": "2026-12-05",
+     "held": 0,
+     "limit": 20000
+    },
+    "requests": 291,
+    "sec": 76.3,
+    "skipped": 23319,
+    "status": "ok"
+   },
+   "reviewnote": {
+    "status": "wait"
+   },
+   "rss_feeds": {
+    "status": "wait"
+   },
+   "sbs": {
+    "status": "wait"
+   },
+   "telegram": {
+    "reason": "수집할 공개 채널 목록이 비어 있음",
+    "status": "unconfigured"
+   },
+   "touredu": {
+    "status": "wait"
+   },
+   "wevity": {
+    "status": "wait"
+   },
+   "youtube": {
+    "status": "wait"
+   },
+   "yuvent": {
+    "status": "wait"
+   },
+   "zzalzzal": {
+    "status": "wait"
+   }
+  },
+  "total": 6678,
+  "verify": {
+   "checked": 82,
+   "due": 286,
+   "failed": 0,
+   "no_request": 0,
+   "rendered": 13,
+   "requests": 117,
    "stale_ended": 0
   },
   "viaLeft": 600
