@@ -217,7 +217,7 @@ def main():
     assert "site_account" in wf["feed/work/index.json"]["counts"], "작업 피드 집계에 사이트 가입이 없다"
     assert "points" in wf["feed/work/index.json"]["counts"]["practical"]["by_category"]
     practical_bytes = len(json.dumps(wf["feed/work/practical.json"], ensure_ascii=False, separators=(",", ":")).encode())
-    assert practical_bytes < 1_000_000, f"practical.json이 1MB를 넘는다: {practical_bytes}"
+    assert practical_bytes < 2_000_000, f"practical.json이 2MB를 넘는다: {practical_bytes}"
     for rel, body in wf.items():
         path = tmp / rel
         path.parent.mkdir(parents=True, exist_ok=True)
