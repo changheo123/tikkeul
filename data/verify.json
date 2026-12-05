@@ -21588,6 +21588,48 @@
    "verification_reason": "정보성 모음 글이라 응모 링크로 확정하지 않음",
    "verification_status": "unverified"
   },
+  "nv-765cf06433": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSe9LH4nuqFPvgLcj2_Mbg8_fWjRDXAiw8bn0B4rdo8Jo6KuzQ/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
+  "nv-76613d63fe": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSck6k6F0sI8ykiRVn4kgpcY1X5V8upX5FblaagP7fRQo6k0JQ/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSck6k6F0sI8ykiRVn4kgpcY1X5V8upX5FblaagP7fRQo6k0JQ/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-76c11d2ec9": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScST9p1f-In0F9Htr7W-U5tnUJmL_f0ZDvG21k8JNj-VZ5ChA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
   "nv-7704dfb693": {
    "candidate_url": "https://cafe.naver.com/koreagift/28733",
    "destination_checked": false,
@@ -21601,6 +21643,216 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "nv-770fd9856a": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSebhxjCZIeJdxM7N9-B1YuZlRpBBrIsJ_9GKfw_s_67RMHa_A/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/stell_up/224482195991",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/stell_up/224482195991",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
+  "nv-7726cc642e": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSfbRqkxnJoRJpNFro9F1dpo4uiw7G5i-d6SZcOGIdm1c7Hirg/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-77402c4014": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSfIEnUP6GL8a8hqHrtnb0d5_vZro1m9V_ZeZopEJnp3PkL7mw/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/autolog/224449231576",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/autolog/224449231576",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
+  "nv-77445a097b": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "not_found",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "폼 페이지를 찾을 수 없음",
+   "verification_status": "unverified"
+  },
+  "nv-778906cd1a": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSeGsI8OKnR2TYsL055L-CZuOpNh-DaLOH89djdWis0mGl32yg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeGsI8OKnR2TYsL055L-CZuOpNh-DaLOH89djdWis0mGl32yg/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-77bbedc33a": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSe9RjV9qdCYmbcp_B7EZ2qs3LlCTBrXXvgQhyILOkiaWl2mpw/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-77d66280c1": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdKTjkvHNmcaxosFckKfcHcHBXpFcZ3Kl2zk0tr8Q6y6MfhCg/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-784c96f7d3": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "not_found",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "폼 페이지를 찾을 수 없음",
+   "verification_status": "unverified"
+  },
+  "nv-786478c42e": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSeJg5URUh3XU4CO7pWErOLwkCvh5QfuzrLofJ4oFu_KlV_lAg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeJg5URUh3XU4CO7pWErOLwkCvh5QfuzrLofJ4oFu_KlV_lAg/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-7868bc29e3": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/mini1023456/224467794918",
+   "verification_code": "closed",
+   "verification_evidence_url": "https://blog.naver.com/mini1023456/224467794918",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-786a166d33": {
+   "candidate_url": "https://form.naver.com/response/FaiepCurh0S",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/FaiepCurh0S",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-7911f7252c": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "not_found",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "폼 페이지를 찾을 수 없음",
+   "verification_status": "unverified"
+  },
+  "nv-79aba2be79": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdMrt-_RYrUCmX1c5Dn-sp8OVfV2wCu1rWeNBLSbQey_fx3-A/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
+  "nv-79d253944a": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSen6kysoAXGw7b0PYFXbV9tHkUW1PN595ps9q3q-lD8L32myg/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-79d5c91798": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSfpnO53KlnsXpDP9Wz6HYsNOXt500OfxqUG6x8FQElyugXVBQ/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
   },
   "nv-79e5b67bba": {
    "candidate_url": "https://form.naver.com/response/4EXKb3ZB8rA",
@@ -21616,6 +21868,132 @@
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
+  "nv-79f85bf70d": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/yubin5363/224494758944",
+   "verification_code": "closed",
+   "verification_evidence_url": "https://blog.naver.com/yubin5363/224494758944",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-7a0f17163b": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/oksusu2211/224501214811",
+   "verification_code": "not_found",
+   "verification_evidence_url": "https://blog.naver.com/oksusu2211/224501214811",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-7a74a5c88f": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSfHnFfhgRpoNIIguhQzZFEibP_OVZzPrMXWOPPtb1AnAlwavA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-7aa9221c1b": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSfQhXe_LNs-ebF_aFUoSbfOs7qUicBRqBN6hrLIbhUPzIVfJg/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-7acb3faa37": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScIo_DotzyCyccv8PcL47tVxdva4tRudtOqlfWUELRDrToCgA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScIo_DotzyCyccv8PcL47tVxdva4tRudtOqlfWUELRDrToCgA/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-7ad68b8702": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSc4RueYjNplEiLYVOoJdToTeGhdzqP_WOXo1BcoddX7uZYuPQ/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/seocheoncclim/224471936983",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/seocheoncclim/224471936983",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified"
+  },
+  "nv-7b654f71e6": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScb0YJxBUPfwuxxY-EyWfQufdOdRxSq8g5UaQ_UjYtXyhb2-Q/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-7be1bcaf2d": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeIic_ee7yYBedoOoHzXnu3I4P9yO2PoxxZEGTinmgw4GDKQQ/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-7bfcc66abb": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "info_roundup",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "정보성 모음 글이라 응모 링크로 확정하지 않음",
+   "verification_status": "unverified"
+  },
   "nv-7c420011cb": {
    "candidate_url": null,
    "destination_checked": false,
@@ -21628,6 +22006,104 @@
    "verification_evidence_url": null,
    "verification_grade": "C",
    "verification_reason": "폼 페이지를 찾을 수 없음",
+   "verification_status": "unverified"
+  },
+  "nv-7c5511353a": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/nfqs1937/224450967884",
+   "verification_code": "closed",
+   "verification_evidence_url": "https://blog.naver.com/nfqs1937/224450967884",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-7c7a37d1f7": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScBmXkrJvhhc_Rnjv_SxbJS48sRzkEJWsnKbhrwNvkAaNqQuw/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-7c83fea828": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSfrZq3oxisPcZ0O0SJ9UPlQWHtg1PRP9g0ObsvePWIXeLoqIA/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/swmaven/224470358007",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/swmaven/224470358007",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
+  "nv-7ce101b27c": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdslTVz9lvTLO3cp82q2lMvLcdKSWIoVfhcx_HqjKml6cwS0w/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdslTVz9lvTLO3cp82q2lMvLcdKSWIoVfhcx_HqjKml6cwS0w/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-7d89ea4454": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSc5r_eHR5xAi-ajS9_97KpBjjqK9UI_NcOryuo46TwdsjVVxw/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSc5r_eHR5xAi-ajS9_97KpBjjqK9UI_NcOryuo46TwdsjVVxw/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-7db8954291": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdLrlVsXbJwVDE5VJYEA-Q8NihAgjcRyzVGpBNcD9DWOrMw3Q/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-7ddfccb048": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdv_tT7vXv3v7mB338nFzGYmHLmab0eqZ3rE_OWIEL4yYeUwA/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
    "verification_status": "unverified"
   },
   "nv-7dfa10bf2d": {
@@ -21644,6 +22120,34 @@
    "verification_reason": "정보성 모음 글이라 응모 링크로 확정하지 않음",
    "verification_status": "unverified"
   },
+  "nv-7e4cd4266b": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdi6Uy_7gVkN6L3MX223GY4DAZWawRpMiSxIFYUwBbg_DQKzA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-7f24a45a5f": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSealSzHcdg1OBiVQi1QlpeLEZSSz_4TyPcdov1tQzB7HIJ1xQ/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/pass_adm/224493255529",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/pass_adm/224493255529",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
   "nv-7fb9090c6f": {
    "candidate_url": "https://cafe.naver.com/jeolmiincome/1043",
    "destination_checked": false,
@@ -21658,6 +22162,118 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "nv-80286b6b1f": {
+   "candidate_url": "https://form.naver.com/response/6gKnL8kaJho",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/6gKnL8kaJho",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-80533f0647": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdbHpLpE_r0sJZjDdGT7lIqqv6w8DH-Ok4JhBUccklcDpYb7A/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdbHpLpE_r0sJZjDdGT7lIqqv6w8DH-Ok4JhBUccklcDpYb7A/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-80841ef098": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/2000youth0/224471376185",
+   "verification_code": "multiple_forms",
+   "verification_evidence_url": "https://blog.naver.com/2000youth0/224471376185",
+   "verification_grade": "C",
+   "verification_reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함",
+   "verification_status": "unverified"
+  },
+  "nv-80c9ab1bd6": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSf6J1OXXKC_VuK1z_1aG7xRSEGXspyzl_nbcMBoiSvhF_W03Q/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-80f9fba43c": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/i-arisu-u/224462365117",
+   "verification_code": "multiple_forms",
+   "verification_evidence_url": "https://blog.naver.com/i-arisu-u/224462365117",
+   "verification_grade": "C",
+   "verification_reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함",
+   "verification_status": "unverified"
+  },
+  "nv-8144c990c0": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/necahta/224475480336",
+   "verification_code": "closed",
+   "verification_evidence_url": "https://blog.naver.com/necahta/224475480336",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-815aa76ca5": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSctdvSqdJacBwK9eDhhZFJaBzMVnOqwxZDs9sRiqmsrDoKhqw/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSctdvSqdJacBwK9eDhhZFJaBzMVnOqwxZDs9sRiqmsrDoKhqw/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-816b553ec8": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSes9t4H3Oqn96E7R5q0dtWqpvj5WkWJUajNhGrpAEtH9asQpA/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/kh1973/224499880711",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/kh1973/224499880711",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified"
+  },
   "nv-81ad1c6fa4": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdw6t33PbroOcf3sag4DkBXozvmjSATK47QEx-_WlqKsxwl5w/viewform",
    "destination_checked": false,
@@ -21671,6 +22287,118 @@
    "verification_grade": "B",
    "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
+  },
+  "nv-81da5e0733": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScfGycLfBcQwdqOMd_YyuYDPd-N8ZY0-i0oUG-PsMHBZ5ORSQ/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-8210de2a27": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://form.naver.com/response/BZE43FO7d0m",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
+  "nv-821c4d6589": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSc8BcJD7gI9yt3yZq1Y4GQrLjDa24g9e1dknVsa4KeN6m38tA/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-826d25d62b": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://form.naver.com/response/JjKMPmY3jj7",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
+  "nv-826e445b64": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSfIHklpM0PObkF-YqCLqaRFH5f35jNWCaheLNDGiNbb1SQTeg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-8323319ff7": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSfGPqMiBXwEVs0Fty0S5-cXCgkJ9uupsma5gq2i9zA_kV9WAg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-83a232c199": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScVDMWgCeG-JBfiPc1OXBMe8ndwN6tOxlw6FLZAv1vdYxezsg/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
+  "nv-83c755fecf": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/cropkorea/224446648217",
+   "verification_code": "closed",
+   "verification_evidence_url": "https://blog.naver.com/cropkorea/224446648217",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
   },
   "nv-83e79e0bf0": {
    "candidate_url": "https://cafe.naver.com/onepieceholicplus/6222082",
@@ -21712,6 +22440,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "nv-84727d6dc6": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdlVLKq1aPLJstdes4jUqELjryYK-y565wsImkv4lPaAsDd3w/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdlVLKq1aPLJstdes4jUqELjryYK-y565wsImkv4lPaAsDd3w/closedform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "nv-848f313dea": {
@@ -21840,6 +22582,34 @@
    "verification_reason": "페이지 접속 오류 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "nv-862995b1da": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSdNDm0SQPT9218o6Ul36Nx4m5iuraxGR1godvKTbIn7RpWaXQ/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/rnlenqnekd3/224502394961",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/rnlenqnekd3/224502394961",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
+  "nv-86cd8b7d19": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSeu7BaoC_0Y9mKNb-CNKbBwExvJl4JJrD-zqGjmdzZoYELaEg/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/mirae_saram/224493396416",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/mirae_saram/224493396416",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified"
+  },
   "nv-878d6ce8ef": {
    "candidate_url": "https://cafe.naver.com/worldcupmoms/303074",
    "destination_checked": false,
@@ -21868,6 +22638,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "nv-88103d048b": {
+   "candidate_url": "https://form.naver.com/response/IgudwwwYguk",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/IgudwwwYguk",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-88391aa079": {
    "candidate_url": "https://cafe.naver.com/msbabys/5068567",
    "destination_checked": false,
@@ -21880,6 +22664,34 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "nv-883ef4ca63": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://form.naver.com/response/8GSFb75C5a4",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
+  "nv-8857cf11d7": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSeSguabc5R4vtE5Dn2F56nleXF9RpcJPV-Jwwu_umLQ3h8PtA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeSguabc5R4vtE5Dn2F56nleXF9RpcJPV-Jwwu_umLQ3h8PtA/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "nv-8866edd8d5": {
@@ -21895,6 +22707,20 @@
    "verification_grade": "B",
    "verification_reason": "페이지가 이벤트와 일부 일치",
    "verification_status": "needs_review"
+  },
+  "nv-8875ebcc4e": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSflNVwllr1YhR04HgzsqJHawnBEqs2WfkoW6S7wUJ3owppscQ/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
   },
   "nv-88c982335c": {
    "candidate_url": null,
@@ -21922,6 +22748,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "nv-8a378a8cc1": {
+   "candidate_url": "https://form.naver.com/response/IWEwBhRt8LH",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/IWEwBhRt8LH",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "nv-8a6527a588": {
@@ -21965,6 +22805,20 @@
    "verification_grade": "C",
    "verification_reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함",
    "verification_status": "unverified"
+  },
+  "nv-8aaf0982a1": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/BHYVR6InSQX",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/baro_114/224503894717",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/baro_114/224503894717",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
   },
   "nv-8ab03fd75a": {
    "candidate_url": null,
@@ -22050,6 +22904,34 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "nv-8c2592398a": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeW5m-UjGABd6St_3WsYf2oqutNrhn2bdjJ10lOk4X__z0baQ/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-8c3038e9af": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/sisi0312/224490033431",
+   "verification_code": "not_found",
+   "verification_evidence_url": "https://blog.naver.com/sisi0312/224490033431",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
   "nv-8c681f2366": {
    "candidate_url": "https://international.pusan.ac.kr/international/15224/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW50ZXJuYXRpb25hbCUyRjIwODElMkYxNDY0MTMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
    "destination_checked": false,
@@ -22062,6 +22944,20 @@
    "verification_evidence_url": "https://international.pusan.ac.kr/international/15224/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW50ZXJuYXRpb25hbCUyRjIwODElMkYxNDY0MTMwJTJGYXJ0Y2xWaWV3LmRvJTNG",
    "verification_grade": "B",
    "verification_reason": "페이지가 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-8c6a587b6c": {
+   "candidate_url": "https://form.naver.com/response/JI8dbalaQri",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/JI8dbalaQri",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "nv-8c6ecb44b4": {
@@ -22092,6 +22988,20 @@
    "verification_reason": "접근이 제한된 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "nv-8d289ee4ac": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdGcmZv3xH_yZ4vCmX0D2tDH-gSlwioRXsEiZLs1x42Q5aH7A/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
   "nv-8d65ee3421": {
    "candidate_url": "https://saif.or.kr/conference/286",
    "destination_checked": false,
@@ -22104,6 +23014,48 @@
    "verification_evidence_url": "https://saif.or.kr/conference/286",
    "verification_grade": "B",
    "verification_reason": "페이지가 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-8d9050269d": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/BSwfPbusBP3",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/keereydes/224504534915",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/keereydes/224504534915",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
+  "nv-8de2ea9d29": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSfkpDZHSwiMC3AvLHHVLdHdux675gTDkkrFNL2qkqcBI7t_-g/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-8e3da7d397": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSecZ69n4D24o6etSa6f60P28_-ie775FWjXmnBNcVevCBNaPg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
   "nv-8e5dbcea64": {
@@ -22119,6 +23071,20 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "nv-8e6e579e1f": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLScDSVqNN8QilRxOhg0SLwARX8aEwCCT7AIlGuIzfCHNL1G1Bw/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/changbi_book/224498369994",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/changbi_book/224498369994",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
   },
   "nv-8f0d2c7b55": {
    "candidate_url": "https://cafe.naver.com/postmore/109595",
@@ -22146,6 +23112,20 @@
    "verification_evidence_url": "https://blog.naver.com/momscareer/224479198710",
    "verification_grade": "C",
    "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-8f6f9ae45b": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://form.naver.com/response/BEXRHxynKk",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
    "verification_status": "unverified"
   },
   "nv-9080457a14": {
@@ -22232,6 +23212,34 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "nv-91a61a335c": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "not_found",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "폼 페이지를 찾을 수 없음",
+   "verification_status": "unverified"
+  },
+  "nv-91d567ceb2": {
+   "candidate_url": "https://form.naver.com/response/JwZxPGkM7sY",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/JwZxPGkM7sY",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-91fbbbe246": {
    "candidate_url": null,
    "destination_checked": true,
@@ -22274,6 +23282,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "nv-92c1bd09d8": {
+   "candidate_url": "https://smore.im/form/6iFu48xpf8",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://smore.im/form/6iFu48xpf8",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-93775e68a9": {
    "candidate_url": null,
    "destination_checked": false,
@@ -22302,6 +23324,34 @@
    "verification_reason": "접근이 제한된 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "nv-93ffc06bdf": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSeIt9WkYRGVqMhIzyShFPZG4meYGy17TyZ4ulFdgJwl2jsIGw/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-9434b7129f": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdN-tAxED0SUV2_1luMBjJMnrAzITNaTe8llj2lLmiJIAXgIQ/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdN-tAxED0SUV2_1luMBjJMnrAzITNaTe8llj2lLmiJIAXgIQ/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-94cb883742": {
    "candidate_url": "https://cafe.naver.com/jahanuri/13659",
    "destination_checked": false,
@@ -22328,6 +23378,34 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "페이지 접속 오류 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "nv-956429aa2d": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSd9cl1QKOQTPucw_Jg4j1qqL5P1AHgSL5oE9f7ro8FF29Pd5A/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
+  "nv-9568791c0d": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSca0D9pUO4ydTXcnQwa9AeTLeQPQ5XMfJIAP32jEdYWIzNtgQ/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
   "nv-959765c73f": {
@@ -22372,6 +23450,20 @@
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
   },
+  "nv-961eee0e61": {
+   "candidate_url": "https://form.naver.com/response/FJvNUYvEEJw",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/FJvNUYvEEJw",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-9655c0da37": {
    "candidate_url": "https://cafe.naver.com/skinside2024/32643",
    "destination_checked": false,
@@ -22412,6 +23504,20 @@
    "verification_evidence_url": "https://blog.naver.com/mopaspr/224488235653",
    "verification_grade": "C",
    "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-9693e202d0": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSebFvfSuMnG_g9nhL0fOHaGSP_pMxcT78IzqF_ix02tlyRE8A/closedform",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified"
   },
   "nv-96c440c7e7": {
@@ -22470,6 +23576,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "nv-97a1d2485f": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/scctf1206/224466257961",
+   "verification_code": "not_found",
+   "verification_evidence_url": "https://blog.naver.com/scctf1206/224466257961",
+   "verification_grade": "C",
+   "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
   "nv-98b1c53213": {
    "candidate_url": null,
    "destination_checked": false,
@@ -22526,6 +23646,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "nv-996075a9f9": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-05",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/gfwri/224500915019",
+   "verification_code": "multiple_forms",
+   "verification_evidence_url": "https://blog.naver.com/gfwri/224500915019",
+   "verification_grade": "C",
+   "verification_reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함",
+   "verification_status": "unverified"
+  },
   "nv-99f67ad184": {
    "candidate_url": "https://cafe.naver.com/dokchi/13389641",
    "destination_checked": false,
@@ -22539,6 +23673,20 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "nv-9b3ba60388": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLScH0HTyENiKjEfMy-GrmhYOFFnpoe6mLcd8co2KOpksjrT0XA/viewform",
+   "last_checked_at": "2026-12-05",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/ok_sobujang/224470112344",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/ok_sobujang/224470112344",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
   },
   "nv-9b7714637f": {
    "candidate_url": "https://gall.dcinside.com/mgallery/board/view/?id=transit&no=746174",
@@ -73677,6 +74825,15 @@
     "reason": "페이지의 기간이 지난 행사로 확인됨"
    }
   ],
+  "nv-9693e202d0": [
+   {
+    "at": "2026-12-05",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://cafe.naver.com/onepieceholicplus/6245223",
+    "reason": "응답이 마감된 폼"
+   }
+  ],
   "nv-aeb1375b34": [
    {
     "at": "2026-12-05",
@@ -105934,6 +107091,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/L0d47KrCLQI"
   },
+  "https://bit.ly/48Gjjay": {
+   "at": "2026-12-05",
+   "final": null,
+   "status": "not_form",
+   "to": "https://www.youtube.com/watch?v=iElilM5yGqE"
+  },
   "https://bit.ly/4AsL7er": {
    "at": "2026-12-05",
    "final": null,
@@ -105975,6 +107138,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSdSwewX-QML0Vh_s2QHPknZFxi-Uoh3WKBz1mtAG6DOh28IuA/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSdSwewX-QML0Vh_s2QHPknZFxi-Uoh3WKBz1mtAG6DOh28IuA/viewform?usp=send_form"
+  },
+  "https://forms.gle/1mk9KvRqnvozuBRU9": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfrZq3oxisPcZ0O0SJ9UPlQWHtg1PRP9g0ObsvePWIXeLoqIA/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfrZq3oxisPcZ0O0SJ9UPlQWHtg1PRP9g0ObsvePWIXeLoqIA/viewform?usp=send_form"
   },
   "https://forms.gle/1nXZGGy2u7K1vWgaA": {
    "at": "2026-12-05",
@@ -106078,6 +107247,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfa6xVG1NbbV7twnRSy2G-XhL41eBOmz8XP_3hlqhPb_3XVrA/viewform?usp=send_form"
   },
+  "https://forms.gle/4N5wFQ3n8c3URDWQA": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSctQG6SKuzcWfCphYHDBvslL2SZxhiPGnOkMF0J1z0SKGZG-g/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSctQG6SKuzcWfCphYHDBvslL2SZxhiPGnOkMF0J1z0SKGZG-g/viewform?usp=send_form"
+  },
   "https://forms.gle/4jCc4u9NAQ2qZ3PaA": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSe03_B_CpF2OL1Su03AeDtpeLglyz1NJI1QWGcTRacnsHMEjg/viewform",
@@ -106137,6 +107312,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSc5M-PZ_l-yriUAT546pFPY36iwRftgP9x8WqzHpiV0cT-XbQ/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSc5M-PZ_l-yriUAT546pFPY36iwRftgP9x8WqzHpiV0cT-XbQ/viewform?usp=send_form"
+  },
+  "https://forms.gle/5wNDR742yKLacNzF9": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScU3ynunZnbZoxOTSqclTiD9jgJbx39zawHkTq_Mu9QPfHJCw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScU3ynunZnbZoxOTSqclTiD9jgJbx39zawHkTq_Mu9QPfHJCw/viewform?usp=send_form"
   },
   "https://forms.gle/6fr73FBvaeAba2D88": {
    "at": "2026-12-05",
@@ -106234,6 +107415,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSd2lMaILU-n2fY3Qu3estK_WXSxWZkbF939M4wXO930_9eqVQ/viewform?usp=send_form"
   },
+  "https://forms.gle/AoARGBBnaz1HeEcN8": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSebYRKtq-xNjSSxPk--vao66vJtP4HThC2d6TsPJ_On_I5ndg/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSebYRKtq-xNjSSxPk--vao66vJtP4HThC2d6TsPJ_On_I5ndg/viewform?usp=send_form"
+  },
   "https://forms.gle/AzDb6SsUA1jZKZKY9": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSfNr5KUaBKKOu7Xz1r4ClnU6KqG6_MJ5eaAFn3FWr20TINAkA/viewform",
@@ -106294,11 +107481,23 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSctws0I_vE1DdxOxtaQiYjHYxuveVo_ho8NjA_0-m87CNnwxQ/viewform?usp=send_form"
   },
+  "https://forms.gle/CvVMiDQv9r6KYgTC6": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfIEnUP6GL8a8hqHrtnb0d5_vZro1m9V_ZeZopEJnp3PkL7mw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfIEnUP6GL8a8hqHrtnb0d5_vZro1m9V_ZeZopEJnp3PkL7mw/viewform?usp=send_form"
+  },
   "https://forms.gle/DRVMuPo6yLotTL4r7": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSfkS1HlZmMjV5AZ_n3BIcMkB6XPKVEgvjHQxOuAIxQDj6gWhQ/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfkS1HlZmMjV5AZ_n3BIcMkB6XPKVEgvjHQxOuAIxQDj6gWhQ/viewform?usp=send_form"
+  },
+  "https://forms.gle/E2cU7nXtmi4CpPsy6": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSedBW0O0-zsalFrwvmoPd8pPtBRPjnL02JzUHAHC44Y-qZl6A/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSedBW0O0-zsalFrwvmoPd8pPtBRPjnL02JzUHAHC44Y-qZl6A/viewform?usp=send_form"
   },
   "https://forms.gle/ERkbnYPf1iQ5bUYE7": {
    "at": "2026-12-05",
@@ -106648,6 +107847,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScNvS9nYBPdvs2XgIg1VoKimyLfMD9QLQoNMXjHC3OADnNh0A/viewform?usp=send_form"
   },
+  "https://forms.gle/SwEurm3ZQmWnGM8LA": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSevepmVwxP-hCYY12M3g8lcTqrmHj3nIZehZThlKXYrOgg6sw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSevepmVwxP-hCYY12M3g8lcTqrmHj3nIZehZThlKXYrOgg6sw/viewform?usp=send_form"
+  },
   "https://forms.gle/SxeCbeo2vXCSGYjbA": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSdkNqsXlBj9N4gcUG02W5DzS-X_bZvFzst4yOgfFP-FYJs_Sg/viewform",
@@ -106665,6 +107870,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSfi_SZJ9HCDL9vfuujiVpgMWEZsTv23DqWOx6y3pgfNF2w8dQ/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfi_SZJ9HCDL9vfuujiVpgMWEZsTv23DqWOx6y3pgfNF2w8dQ/viewform?usp=send_form"
+  },
+  "https://forms.gle/TAUcGg8zGF2vKAcs5": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScH0HTyENiKjEfMy-GrmhYOFFnpoe6mLcd8co2KOpksjrT0XA/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScH0HTyENiKjEfMy-GrmhYOFFnpoe6mLcd8co2KOpksjrT0XA/viewform?usp=send_form"
   },
   "https://forms.gle/TEEcy4R5ziB2mTm39": {
    "at": "2026-12-05",
@@ -106738,6 +107949,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfmEKkGLvZb3WFYqmYtH3zgQ7wzr71SfkPIRk0lz3xSFC7oDg/viewform?usp=send_form"
   },
+  "https://forms.gle/W7kXyRwEgsaqqSvL7": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSf9hPeXV2m-VIW9qEiQiu92JVdH2YtFyDmtxysQato-tudHgg/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSf9hPeXV2m-VIW9qEiQiu92JVdH2YtFyDmtxysQato-tudHgg/viewform?usp=send_form"
+  },
   "https://forms.gle/WEJvzUS8NupJUMcz9": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSdmTlVLbezIrLAOHUvyj5BhJ07UmXnyOxa-7IJzHvkEnnvjfQ/viewform",
@@ -106792,6 +108009,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScYn6D18X74xXTSt_sSsmv5r8RUTfW54Vt7XN9tfiKz_L-Z6Q/viewform?usp=send_form"
   },
+  "https://forms.gle/YJZsWB1KWxf7z6ev9": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfkKiIZkjKRQcXL4R_xjY-bxDAA2BkaSkovufGBdYRcd-JNbg/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfkKiIZkjKRQcXL4R_xjY-bxDAA2BkaSkovufGBdYRcd-JNbg/viewform?usp=send_form"
+  },
   "https://forms.gle/YVVXebnpCbfVyDmi6": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSe2zPkotLRWcv9VZ7v4ANtG1CnF97RFoxNPg6zIueLQmqIHEw/viewform",
@@ -106809,6 +108032,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLScxLB5JuUPC_REz7oZEo-MXItnWvUO2bXeTwxwfEXYYlW8Gdw/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScxLB5JuUPC_REz7oZEo-MXItnWvUO2bXeTwxwfEXYYlW8Gdw/viewform?usp=send_form"
+  },
+  "https://forms.gle/ZCEkQDEQAmuJYVWDA": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSebhxjCZIeJdxM7N9-B1YuZlRpBBrIsJ_9GKfw_s_67RMHa_A/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSebhxjCZIeJdxM7N9-B1YuZlRpBBrIsJ_9GKfw_s_67RMHa_A/viewform?usp=send_form"
   },
   "https://forms.gle/ZGEJiNNKAmtqoeTy8": {
    "at": "2026-12-05",
@@ -106900,6 +108129,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScbMb98CqRB3XMhTUXQnge-0Vjsfa5vq8J2Tvr8lKfLE56hbQ/viewform?usp=send_form"
   },
+  "https://forms.gle/cQaKG2U6Y4nZCS2eA": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSealSzHcdg1OBiVQi1QlpeLEZSSz_4TyPcdov1tQzB7HIJ1xQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSealSzHcdg1OBiVQi1QlpeLEZSSz_4TyPcdov1tQzB7HIJ1xQ/viewform?usp=send_form"
+  },
   "https://forms.gle/cb7zNJn1f3ijy4Yh8": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSd0qAQUz9Kn6GePQtAmI8Hmq-DhwFD52On1zwzgLO6HiUu9fQ/viewform",
@@ -106978,6 +108213,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSede_dOXMyn_NELsRn5-8FT99TarHtXduF2R9kIE7zJpedouw/viewform?usp=send_form"
   },
+  "https://forms.gle/esyXtSiP9q1CkKHZ9": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSes9t4H3Oqn96E7R5q0dtWqpvj5WkWJUajNhGrpAEtH9asQpA/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSes9t4H3Oqn96E7R5q0dtWqpvj5WkWJUajNhGrpAEtH9asQpA/viewform?usp=send_form"
+  },
   "https://forms.gle/evkTdcpdAuqFg8u19": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSciexJBYuzUYqKa6wRXrw5nu996TxdquYppnaB75SX6zmc8zw/viewform",
@@ -107043,6 +108284,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLScsCE_3iySAe-6CVQgO__uRtI47url0y_4ps_kTg9n6xIisXw/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScsCE_3iySAe-6CVQgO__uRtI47url0y_4ps_kTg9n6xIisXw/viewform?usp=send_form"
+  },
+  "https://forms.gle/hA581kmbjFSogGd68": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScDXLnruNtd8kyy4o3qWj26hWb-yYibQOiXkmrdTq8sIt_bEQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScDXLnruNtd8kyy4o3qWj26hWb-yYibQOiXkmrdTq8sIt_bEQ/viewform?usp=send_form"
   },
   "https://forms.gle/hVev1FiLwUY48yQQA": {
    "at": "2026-12-02",
@@ -107194,6 +108441,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScANwsvP6s2_epqB4z006w0Xi3wwn8SaZAJIZJl1TvCSW3Gvw/viewform?usp=send_form"
   },
+  "https://forms.gle/nne5KSMMG5yNsRJc7": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfXZKV65oW6ILy1vCSfkaw9jwte494F5PSED9_6bPeSIS3nHQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfXZKV65oW6ILy1vCSfkaw9jwte494F5PSED9_6bPeSIS3nHQ/viewform?usp=send_form"
+  },
   "https://forms.gle/noEug8ubKyt5dzUYA": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSfTq97cTR4lBczfRdAF1RlKg309FNMhvK29UZCWNy75TDoPHg/viewform",
@@ -107211,6 +108464,18 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSeUoxlVj6xDKTkZE5v-guZ2qALqyQJ5KZUMa_X2TxnK7R_HFw/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSeUoxlVj6xDKTkZE5v-guZ2qALqyQJ5KZUMa_X2TxnK7R_HFw/viewform?usp=send_form"
+  },
+  "https://forms.gle/ocwmfbCc7mMhiXue9": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSc4RueYjNplEiLYVOoJdToTeGhdzqP_WOXo1BcoddX7uZYuPQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSc4RueYjNplEiLYVOoJdToTeGhdzqP_WOXo1BcoddX7uZYuPQ/viewform?usp=send_form"
+  },
+  "https://forms.gle/odpxYmn9b1gXR8bE9": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScRipL_idryfu56tlHtiG6EEpwbgtxQkv-UCz3Z9N-saty16w/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScRipL_idryfu56tlHtiG6EEpwbgtxQkv-UCz3Z9N-saty16w/viewform?usp=send_form"
   },
   "https://forms.gle/oehU29QQj4DCCm538": {
    "at": "2026-12-05",
@@ -107313,6 +108578,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSc5rxbZsNK2I9O6B0XB_xMKGp6LfQFneHuGCcj8Vqp8Dcw2VA/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSc5rxbZsNK2I9O6B0XB_xMKGp6LfQFneHuGCcj8Vqp8Dcw2VA/viewform?usp=send_form"
+  },
+  "https://forms.gle/sCh8RagVRSAbih9g7": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSeu7BaoC_0Y9mKNb-CNKbBwExvJl4JJrD-zqGjmdzZoYELaEg/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSeu7BaoC_0Y9mKNb-CNKbBwExvJl4JJrD-zqGjmdzZoYELaEg/viewform?usp=send_form"
   },
   "https://forms.gle/sEgrYftbys4xeGNU8": {
    "at": "2026-12-05",
@@ -107481,6 +108752,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLScGYhadFaMD-sXfXs782padIKe20E8edLToJe31wB0MxIK9Xw/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScGYhadFaMD-sXfXs782padIKe20E8edLToJe31wB0MxIK9Xw/viewform?usp=send_form"
+  },
+  "https://forms.gle/xEQafgRzxaN9oMej8": {
+   "at": "2026-12-05",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSetfxethRGSd99zsSp6nKobrIe3M2JCeU6kMJsIUId37e9sWQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSetfxethRGSd99zsSp6nKobrIe3M2JCeU6kMJsIUId37e9sWQ/viewform?usp=send_form"
   },
   "https://forms.gle/xWTCFy4gP1z4LLM48": {
    "at": "2026-12-05",
@@ -108028,6 +109305,14 @@
    "at": "2026-12-04",
    "status": "forbidden"
   },
+  "https://cjyu.cheongju.go.kr/home/sub.do?menukey=7501&mode=view&dsn=1761116447-276-619": {
+   "at": "2026-12-05",
+   "status": "error"
+  },
+  "https://cjyu.cheongju.go.kr/home/sub.do?menukey=7501&mode=view&dsn=1766368425-192-866": {
+   "at": "2026-12-05",
+   "status": "error"
+  },
   "https://coolenjoy.net/bbs/38/6928676": {
    "at": "2026-12-05",
    "status": "error"
@@ -108056,7 +109341,15 @@
    "at": "2026-12-05",
    "status": "error"
   },
+  "https://coolenjoy.net/bbs/jirum2/144271": {
+   "at": "2026-12-05",
+   "status": "error"
+  },
   "https://coolenjoy.net/bbs/jirum2/149629": {
+   "at": "2026-12-05",
+   "status": "error"
+  },
+  "https://coolenjoy.net/bbs/jirum2/325006": {
    "at": "2026-12-05",
    "status": "error"
   },
@@ -108097,6 +109390,10 @@
    "status": "not_found"
   },
   "https://docs.google.com/forms/d/e/1FA": {
+   "at": "2026-12-05",
+   "status": "not_found"
+  },
+  "https://docs.google.com/forms/d/e/1FAI": {
    "at": "2026-12-05",
    "status": "not_found"
   },
@@ -108145,7 +109442,7 @@
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSc4RueYjNplEiLYVOoJdToTeGhdzqP_WOXo1BcoddX7uZYuPQ/viewform": {
-   "at": "2026-11-24",
+   "at": "2026-12-05",
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSc5M-PZ_l-yriUAT546pFPY36iwRftgP9x8WqzHpiV0cT-XbQ/viewform": {
@@ -108192,6 +109489,10 @@
    "at": "2026-11-17",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSc8BcJD7gI9yt3yZq1Y4GQrLjDa24g9e1dknVsa4KeN6m38tA/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSc8iVwzbHvbJm977yLqWdklgY_D3zj0Sl7-klHiCN1DLs0x_Q/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -108210,6 +109511,14 @@
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScBMeVM9_rMmMsN1l-2LgZjIcVD_LtowUm3SvO_x_EnanwVXw/viewform": {
    "at": "2026-11-23",
+   "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScBi2B-rsiENA_v7U2hlLbQSAm566A9C14hYj1nP5ImAzDuSw/viewform": {
+   "at": "2026-12-05",
+   "status": "not_found"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScBmXkrJvhhc_Rnjv_SxbJS48sRzkEJWsnKbhrwNvkAaNqQuw/viewform": {
+   "at": "2026-12-05",
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScFJCvERb7zhRvw-cnAjfqtgDEYOJdnF5ptUKADph2BJ6bfMA/viewform": {
@@ -108308,6 +109617,10 @@
    "at": "2026-12-05",
    "status": "closed"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLScST9p1f-In0F9Htr7W-U5tnUJmL_f0ZDvG21k8JNj-VZ5ChA/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLScSYqsDMNdSlzcSNuLY3FJe88L17wP4g1IuyCkPZejhy6i8Mg/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -108327,6 +109640,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLScTyvkliJcrnOdQ86YaoZrqpNZKKXx6LGHM6OOaBDUDbJcjbQ/viewform": {
    "at": "2026-12-05",
    "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScU3ynunZnbZoxOTSqclTiD9jgJbx39zawHkTq_Mu9QPfHJCw/viewform": {
+   "at": "2026-12-05",
+   "status": "not_found"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA": {
    "at": "2026-12-05",
@@ -108369,7 +109686,7 @@
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSca0D9pUO4ydTXcnQwa9AeTLeQPQ5XMfJIAP32jEdYWIzNtgQ/viewform": {
-   "at": "2026-11-24",
+   "at": "2026-12-05",
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSca1Fdf15FmwY7wVDPnfx5oAqBx7_VZ5nzbVA__Dds4ArBeNA/viewform": {
@@ -108379,6 +109696,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLScaHf_nXrDx8PqxwPOiMhlhuaSNGjnINPb0I9PB8eno4uF2vA/viewform": {
    "at": "2026-11-18",
    "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScb0YJxBUPfwuxxY-EyWfQufdOdRxSq8g5UaQ_UjYtXyhb2-Q/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScbDpHd9F_Sp-1r6ww54w4Xy1ow2M_T80CNgi_VKvXaW3RsEQ/viewform": {
    "at": "2026-12-05",
@@ -108415,6 +109736,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLSce7sXn84DglTpkpWRtAtPH7lcM3QpLKuVsYsTOuynLuEfazA/viewform": {
    "at": "2026-11-09",
    "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScfGycLfBcQwdqOMd_YyuYDPd-N8ZY0-i0oUG-PsMHBZ5ORSQ/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScfrcVNrnS9o0Wn2Yhk_lzxYDrDIk8GQd-5K7MI47qaZmvc2g/viewform": {
    "at": "2026-11-24",
@@ -108519,6 +109844,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLScsvNqU1J1D-03M0W2PZ0XVxD5xuL_3nGwqfXU6AaPhXrxkvg/viewform": {
    "at": "2026-11-17",
    "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSctQG6SKuzcWfCphYHDBvslL2SZxhiPGnOkMF0J1z0SKGZG-g/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScuNnuziHdB2lv4k1o4VOZKAeaBv5zjrzSwxvgGTOeyPuZuuQ/viewform": {
    "at": "2026-12-05",
@@ -108649,8 +109978,8 @@
    "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSd9cl1QKOQTPucw_Jg4j1qqL5P1AHgSL5oE9f7ro8FF29Pd5A/viewform": {
-   "at": "2026-11-09",
-   "status": "forbidden"
+   "at": "2026-12-05",
+   "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSd9h58gGW6tsbEk8Yhr7OflbBEczLmlJHtRKca33DyVjz8ttg/viewform": {
    "at": "2026-12-05",
@@ -108740,6 +110069,10 @@
    "at": "2026-11-12",
    "status": "not_found"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSdKTjkvHNmcaxosFckKfcHcHBXpFcZ3Kl2zk0tr8Q6y6MfhCg/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSdL25mQzB9j7Ot3IDS3WeI6YgETkoUQAjfXr0zZoGZg4uvWZw/viewform": {
    "at": "2026-12-01",
    "status": "forbidden"
@@ -108755,6 +110088,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLSdLXzw8VSqpZ4_aSnBfqD9g3r5DrFgiOvzpn68_1s3McUjBVA/viewform": {
    "at": "2026-12-05",
    "status": "not_found"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSdLrlVsXbJwVDE5VJYEA-Q8NihAgjcRyzVGpBNcD9DWOrMw3Q/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSdM-5I3YKKEWQpUd2Qodrc4CN9X9EjymLlmH7wlM5tLdlVFLw/viewform": {
    "at": "2026-12-05",
@@ -108896,6 +110233,10 @@
    "at": "2026-12-05",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSdi6Uy_7gVkN6L3MX223GY4DAZWawRpMiSxIFYUwBbg_DQKzA/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSdivsk8YLdxpHr8Ed_8fi2pW6PHHuL68_a3q_nF3vjXle6CfQ/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -108979,6 +110320,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLSdsqdKnYy9p9YP3-Y2bFNVvnAdL7DMHP1ZmHnHFvoznTIwD3Q/viewform": {
    "at": "2026-12-05",
    "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSdt00styPp3pjz5CK7qDH2bZwSjZH3sEx603S3dpmBEHwB2gQ/viewform": {
+   "at": "2026-12-05",
+   "status": "not_found"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSdtimcEC1rOOUA4X_eP1KvM0Eb_BYaukQsRvIXIa4DyLTyXwQ/viewform": {
    "at": "2026-12-05",
@@ -109076,6 +110421,10 @@
    "at": "2026-12-05",
    "status": "not_found"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSe9RjV9qdCYmbcp_B7EZ2qs3LlCTBrXXvgQhyILOkiaWl2mpw/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSeADGtGh0JgQ74yEprvJ3LUpfHSbRYkcpYRN_tBUm4mpqMZ7g/viewform": {
    "at": "2026-12-05",
    "status": "forbidden"
@@ -109091,6 +110440,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLSeCDrCQFfWg4zrQlL1KExihK8-FF-5sJo55UHaIJXTbgaWqYA/viewform": {
    "at": "2026-12-05",
    "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSeCXaNVKpmjOiwaPem8vNB_hvrnNVFpIS-RlqWG8yxkjMIqrA/viewform": {
+   "at": "2026-12-05",
+   "status": "not_found"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSeCZY44O0qheByOA8FXDllIa_nugELb-M_qb8b8id_pm4nzyg/viewform": {
    "at": "2026-11-10",
@@ -109160,6 +110513,14 @@
    "at": "2026-12-01",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSeIic_ee7yYBedoOoHzXnu3I4P9yO2PoxxZEGTinmgw4GDKQQ/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSeIt9WkYRGVqMhIzyShFPZG4meYGy17TyZ4ulFdgJwl2jsIGw/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSeJIdOHh1h4LvPXLbtVOWn4J1FWwhUjKXsAvD6LVa-GuYecpQ/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -109212,6 +110573,10 @@
    "at": "2026-12-05",
    "status": "closed"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSeQ": {
+   "at": "2026-12-05",
+   "status": "not_found"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSeQNoEbjprzrp050edLXbc4P70jjmvOtdLYjLxlhgl2pZt8Dg/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -109251,6 +110616,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLSeV3bcQ2zLNd51vpv_Q1kq6Pa63QzaHdc8gNFa3a8u0ugVapw/viewform": {
    "at": "2026-11-29",
    "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSeW5m-UjGABd6St_3WsYf2oqutNrhn2bdjJ10lOk4X__z0baQ/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSeWE0GQ8SA3BPCX4KDkYY6JFBa_RyKQOQ7LCxO7GLXepl-LUA/viewform": {
    "at": "2026-12-05",
@@ -109312,9 +110681,21 @@
    "at": "2026-12-03",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSebFvfSuMnG_g9nhL0fOHaGSP_pMxcT78IzqF_ix02tlyRE8A/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSebYRKtq-xNjSSxPk--vao66vJtP4HThC2d6TsPJ_On_I5ndg/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSebmnvRXH": {
    "at": "2026-12-05",
    "status": "not_found"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSecZ69n4D24o6etSa6f60P28_-ie775FWjXmnBNcVevCBNaPg/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSedG41LRNW8bCzvZ4pOSUUV7wOU3LjvdZql_iZh57sE8hGqrQ/viewform": {
    "at": "2026-11-17",
@@ -109376,6 +110757,10 @@
    "at": "2026-12-05",
    "status": "closed"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSen6kysoAXGw7b0PYFXbV9tHkUW1PN595ps9q3q-lD8L32myg/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSenmVJDLw4mJhkuxzBOCfVtz5nm2m-_6Grc_1aXINuHYC3KHA/viewform": {
    "at": "2026-12-05",
    "status": "forbidden"
@@ -109428,6 +110813,10 @@
    "at": "2026-11-27",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSes9t4H3Oqn96E7R5q0dtWqpvj5WkWJUajNhGrpAEtH9asQpA/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSesb-JXZ_feMDrIAqyP9iqAO4aSzY60UJkFiRWapVLrxxsrKQ/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -109445,6 +110834,10 @@
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSeuVTZrihVVmskOXn_JoJHjhweu-qbZ8Uizb6Vxtb1rEEBrpw/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSevepmVwxP-hCYY12M3g8lcTqrmHj3nIZehZThlKXYrOgg6sw/viewform": {
    "at": "2026-12-05",
    "status": "closed"
   },
@@ -109536,6 +110929,10 @@
    "at": "2026-12-05",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSf6J1OXXKC_VuK1z_1aG7xRSEGXspyzl_nbcMBoiSvhF_W03Q/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSf6scpce_D8uE83fWWQYXcC-vO3k4KCP_84GTPiv8P_f9dCYA/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -109555,6 +110952,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw/viewform": {
    "at": "2026-12-04",
    "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSf9hPeXV2m-VIW9qEiQiu92JVdH2YtFyDmtxysQato-tudHgg/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSfAaO-opVUqctjBQT624Uc07k2690siIzyb1q5PadP3cZm2vg/viewform": {
    "at": "2026-11-18",
@@ -109592,8 +110993,20 @@
    "at": "2026-12-05",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfGPqMiBXwEVs0Fty0S5-cXCgkJ9uupsma5gq2i9zA_kV9WAg/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfHnFfhgRpoNIIguhQzZFEibP_OVZzPrMXWOPPtb1AnAlwavA/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSfI7r0i1oW84SWwdbindNzwwvpax8owFjSWbdzwvsZiy847QA/viewform": {
    "at": "2026-12-02",
+   "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfIHklpM0PObkF-YqCLqaRFH5f35jNWCaheLNDGiNbb1SQTeg/viewform": {
+   "at": "2026-12-05",
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSfJ2v426EsxKHYMxyns3etdp8x7lA068EAmRFfXrt8X7y9Kbg/viewform": {
@@ -109672,6 +111085,10 @@
    "at": "2026-11-10",
    "status": "closed"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfQhXe_LNs-ebF_aFUoSbfOs7qUicBRqBN6hrLIbhUPzIVfJg/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSfQxSLys3Ich--HaQ4nVHr5HxqK_iWrxOqInbYsfPmpVQTs5Q/viewform": {
    "at": "2026-12-05",
    "status": "not_found"
@@ -109728,6 +111145,10 @@
    "at": "2026-12-05",
    "status": "closed"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfXZKV65oW6ILy1vCSfkaw9jwte494F5PSED9_6bPeSIS3nHQ/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSfYXtDMRoqUFAVsbqS0NGBvDcmeSRB-xDZQfcrbTvemdMtStQ/viewform": {
    "at": "2026-11-11",
    "status": "closed"
@@ -109769,6 +111190,10 @@
    "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSfb8uM4H6JhiXw0DweRb1XDtA-1QSK1t8sIZqXD1rgJiSZ7Rg/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfbRqkxnJoRJpNFro9F1dpo4uiw7G5i-d6SZcOGIdm1c7Hirg/viewform": {
    "at": "2026-12-05",
    "status": "closed"
   },
@@ -109852,6 +111277,10 @@
    "at": "2026-12-01",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfkpDZHSwiMC3AvLHHVLdHdux675gTDkkrFNL2qkqcBI7t_-g/viewform": {
+   "at": "2026-12-05",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSfm8sgMYUfUh4aLpEEwv433Cwz2upABzw131_Huv_G2ajOEqg/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -109877,6 +111306,10 @@
    "status": "closed"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSfoUtqaMZ2Ao0HqOGzmrMj5A5eUkMfC1pbDNWZovDSZYOqMcQ/viewform": {
+   "at": "2026-12-05",
+   "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSfpnO53KlnsXpDP9Wz6HYsNOXt500OfxqUG6x8FQElyugXVBQ/viewform": {
    "at": "2026-12-05",
    "status": "closed"
   },
@@ -111115,6 +112548,10 @@
   "https://rang.edunet.net/main.do": {
    "at": "2026-11-09",
    "status": "robots"
+  },
+  "https://smore.im/form/3GC5ZU0LQB": {
+   "at": "2026-12-05",
+   "status": "not_found"
   },
   "https://srv.sthp.kr/survey/20260453/": {
    "at": "2026-12-05",
