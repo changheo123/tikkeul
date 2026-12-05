@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 from urllib.parse import urlparse
 
-from . import forms, linktrace
+from . import forms, linktrace, roundup
 from .backfill import AGG_URL
 from .common import Fetcher, period
 from .enrich import prize_items
@@ -217,6 +217,9 @@ class Checker:
         url = e.get("url") or ""
         form = e.get("form_url")
         src = e.get("src")
+        if src == "nv" and roundup.informational_title(e.get("title")):
+            roundup.keep_form(e)
+            return _rec("C", entry_type(e.get("form_url") or url), "정보성 모음 글이라 응모 링크로 확정하지 않음", "info_roundup", today)
         is_agg = bool(AGG_URL.search(url))
         kind = entry_type(url if not is_agg else form or "")
         if src == "ki" and title_is_stale(e):
@@ -285,6 +288,9 @@ class Checker:
                 return _rec("C", kind, reason, p.status, today, entry=url)
             return _rec("B", kind, reason + " (이벤트 글에 적힌 주소)", p.status, today, entry=url, link=ev_type)
         idn = identity(e, p)
+        if src == "nv" and roundup.informational_title(p.title):
+            roundup.keep_form(e)
+            return _rec("C", kind, "연 페이지가 정보성 모음 글이라 응모 링크로 확정하지 않음", "info_roundup", today, evidence=p.final)
         if idn["stale"]:
             return _rec("C", kind, "페이지에 적힌 기간이 지난 행사와 일치", "stale_year", today, entry=url, evidence=p.final)
         self_src = src in SELF_SOURCE and idn["title_ratio"] >= 0.6 and not idn["conflict"]
@@ -380,7 +386,12 @@ def run(db, store, today, cfg, renderer_cls=linktrace.Renderer):
     active = [e for e in db["events"].values() if e.get("status") == "active"]
     for e in active:
         if e["id"] in events:
-            apply_record(e, events[e["id"]], history, events[e["id"]].get("last_checked_at") or today)
+            cached = events[e["id"]]
+            if e.get("src") == "nv" and roundup.informational_title(e.get("title")) and cached.get("verification_grade") in ("A", "B"):
+                roundup.keep_form(e)
+                cached = _rec("C", entry_type(e.get("form_url") or e.get("url")), "정보성 모음 글이라 응모 링크로 확정하지 않음", "info_roundup", cached.get("last_checked_at") or today)
+                events[e["id"]] = cached
+            apply_record(e, cached, history, cached.get("last_checked_at") or today)
     active = [e for e in active if e.get("status") == "active"]
     due = []
     for e in active:

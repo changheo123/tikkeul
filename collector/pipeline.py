@@ -13,7 +13,7 @@ from pathlib import Path
 
 from lxml import html as LH
 
-from . import backfill, cleanup, electronics, forms, notices, proof, restrict, verify
+from . import backfill, cleanup, electronics, forms, notices, proof, restrict, roundup, verify
 from .common import Fetcher, deadline_passed, norm_date, now_kst, today_kst
 from .extract import norm_url, norm_title, is_show_invite, pay_required
 from .sources import events_kr, public_boards, api_sources, aggregators, experience, contest_boards, open_sources, extra
@@ -624,6 +624,7 @@ def main(argv=None):
     prize_fill = backfill.fill_prizes(db, today, {**cfg, "prize_pages_per_run": 0} if a.no_links else cfg)
     prize_fill["truncated"] = backfill.restore_truncated(db, today, {**cfg, "truncated_checks_per_run": 0} if a.no_links else cfg)
     form = process_forms(db, state, today, fcfg)
+    info = roundup.exclude_informational(db, today, now)  # 네이버 정보성 글은 매 실행 다시 판정
     deduped = cleanup.dedupe_forms(db)
     restricted = classify_restrictions(db)
     elec = classify_electronics(db)
@@ -647,7 +648,7 @@ def main(argv=None):
     active = sum(1 for e in db["events"].values() if e.get("status") == "active")
     run.update({"added": stats["added"], "merged": stats["merged"], "rejected": stats["rejected"], "pruned": pruned,
                 "shifted": shifted, "formDedupe": deduped,
-                "links": links, "quality": quality, "form": form, "restricted": restricted, "dates": dates, "broken": broken, "elec": elec, "proof": proofs, "originals": originals, "prizeFill": prize_fill, "verify": verified, "notices": noticed, "viaLeft": sum(1 for e in db["events"].values() if e.get("status") == "active" and AGG_URL.search(e.get("url") or "")), "active": active, "total": len(db["events"]), "requests": f.count,
+                "links": links, "quality": quality, "form": form, "info": info, "restricted": restricted, "dates": dates, "broken": broken, "elec": elec, "proof": proofs, "originals": originals, "prizeFill": prize_fill, "verify": verified, "notices": noticed, "viaLeft": sum(1 for e in db["events"].values() if e.get("status") == "active" and AGG_URL.search(e.get("url") or "")), "active": active, "total": len(db["events"]), "requests": f.count,
                 "sec": round(time.time() - t0, 1)})
 
     # 안전장치: 진행 중 건수가 이전의 절반 아래로 급감하면 저장하지 않고 실패로 끝낸다(기존 사이트 유지)

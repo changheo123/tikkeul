@@ -12,7 +12,7 @@ import requests
 
 from ..common import Fetcher, text_of, now_kst, today_kst, find_dates, period
 from ..extract import build_event, EVENT_WORDS
-from .. import forms
+from .. import forms, roundup
 
 STRONG = re.compile(r"경품|추첨|증정|기프티콘|당첨")
 
@@ -211,22 +211,22 @@ def naver(f, state, cfg):
                 if not link:
                     continue
                 decision, is_open, _direct = naver_snippet(title, desc, link, today_d)
-                if decision == "keep" and is_open:
-                    ongoing = True
                 if decision != "keep":
                     skipped[link] = "마감된 행사" if decision == "ended" else "요약에 경품·날짜 없음"
                     continue
-                listed += 1
-                kept += 1
                 plat = ("insta" if "instagram.com" in link else "x" if re.search(r"//(?:www\.)?(?:x|twitter)\.com/", link)
                         else "yt" if "youtube.com" in link else "naver" if kind != "webkr" else "web")
                 ev, why = build_event(src="nv", sid=link, title=title, url=link,
                                       org=it.get("bloggername") or it.get("cafename"), body=desc, plat_hint=plat)
-                if ev:
-                    ev["tags"].append("원문 미확인")
-                    events.append(ev)
-                else:
-                    skipped[link] = why
+                if not ev or roundup.reject_incoming(ev):
+                    skipped[link] = "정보성 글" if ev else why
+                    continue
+                if is_open:
+                    ongoing = True
+                listed += 1
+                kept += 1
+                ev["tags"].append("원문 미확인")
+                events.append(ev)
             _log(f"naver {kind} start={start} calls={quota['calls']} kept={kept} open={int(ongoing)} +{time.monotonic()-t0:.0f}s")
             if len(items) < NAVER_DISPLAY or not ongoing:
                 break

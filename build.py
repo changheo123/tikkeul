@@ -88,7 +88,7 @@ def main():
             continue  # 반려(rejected)·링크 끊김(removed)은 싣지 않는다
         x = enrich(e)
         x["via"] = sorted(via.get(e["id"], []))
-        for k in ("srcUrls", "linkFail", "platHint", "rawText", "formLinks", "pageFlags", "formPending", "formChecked", "formScanV", "prizeChecked", "truncChecked", "prizeFrom", "linkChecked", "lastSeen", "linkStatus"):
+        for k in ("srcUrls", "linkFail", "platHint", "rawText", "formLinks", "pageFlags", "formPending", "formChecked", "formScanV", "prizeChecked", "truncChecked", "prizeFrom", "linkChecked", "lastSeen", "linkStatus", "sources", "updatedAt", "place"):
             x.pop(k, None)
         x["isAuto"] = bool(e.get("cand"))
         events.append(x)
@@ -121,7 +121,8 @@ def main():
     # 첫 화면에는 기본 노출 이벤트만 싣고, 나머지는 필요할 때 불러온다
     live_ids = {x["id"] for x in live}
     # 메인 피드(events.json)는 진행 중만. 종료는 archive.json. 첫 화면에는 검증에 쓰는 값만 싣는다
-    slim = lambda x: {k: v for k, v in x.items() if (v is not None or k == "tb") and k not in ("listUrl", "isAuto", "excluded", "verification_evidence_url", "verification_status", "verified_at", "last_checked_at", "link_evidence", "destination_checked", "addedAt")}
+    # 첫 화면은 목록·상세에 쓰는 값만. 출처 묶음(sources)과 내부 시각은 피드·DB에 있다
+    slim = lambda x: {k: v for k, v in x.items() if (v is not None or k == "tb") and k not in ("listUrl", "isAuto", "excluded", "verification_evidence_url", "verification_status", "verified_at", "last_checked_at", "link_evidence", "destination_checked", "addedAt", "sources", "updatedAt", "place", "form_url", "src")}
     main = [slim(x) for x in live if x.get("is_restricted") is not True and x.get("grade") != "X"]
     main_ids = {x["id"] for x in main}
     extra = [slim(x) for x in live if x["id"] not in main_ids]
@@ -173,7 +174,7 @@ def main():
     assert fd["count"] == len(live) and all(x["notice_url"].startswith("http") for x in fd["events"]), "피드 검증 실패"
     assert all((x["entry"]["url"] is None) == (x["entry"]["grade"] not in ("A", "B")) for x in fd["events"]), "피드 응모 주소 규칙 위반"
     (tmp_feed := json.dumps(fd, ensure_ascii=False, separators=(",", ":")))
-    (tmp / "data" / "events.json").write_text(json.dumps({"meta": meta, "events": current}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (tmp / "data" / "events.json").write_text(json.dumps({"meta": meta, "events": current}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (tmp / "data" / "feed.json").write_text(tmp_feed, encoding="utf-8")
     (tmp / "data" / "feed.schema.json").write_text(json.dumps(feed.SCHEMA, ensure_ascii=False, indent=1), encoding="utf-8")
     # 에이전트 피드(feed/): 진행 중 전체·일자별 신규·Atom·스키마·문서. 화면 HTML을 읽지 않고 쓰도록 한다
