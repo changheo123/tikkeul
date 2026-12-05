@@ -1,223 +1,5 @@
 [
  {
-  "active": 2969,
-  "added": 6,
-  "archive": {
-   "alias_pruned": 0,
-   "archived": 0,
-   "files": 0,
-   "shortlinks_pruned": 0,
-   "verify_pruned": 0
-  },
-  "at": "2026-11-22T15:37:26+09:00",
-  "broken": 0,
-  "dates": 0,
-  "elec": 36,
-  "form": {
-   "direct": 0,
-   "eh_checked": 0,
-   "eh_found": 0,
-   "page_err": 0,
-   "page_found": 0,
-   "pages": 0,
-   "short_ok": 1
-  },
-  "formDedupe": 0,
-  "links": {
-   "checked": 60,
-   "dead": 0,
-   "error": 0,
-   "ok": 60,
-   "skip": 2
-  },
-  "merged": 658,
-  "originals": 0,
-  "prizeFill": {
-   "left": 259,
-   "page": 0,
-   "page_err": 0,
-   "pages": 0,
-   "text": 0,
-   "title": 0,
-   "truncated": {
-    "checked": 0,
-    "err": 0,
-    "restored": 0
-   }
-  },
-  "proof": 356,
-  "pruned": 0,
-  "quality": {
-   "excluded": 0,
-   "flagged": 29,
-   "merged": 0
-  },
-  "rejected": 0,
-  "requests": 116,
-  "restricted": {
-   "restricted": 2969,
-   "review": 18
-  },
-  "sec": 139.6,
-  "seeded": 0,
-  "shifted": {
-   "ended": 0,
-   "realigned": 0
-  },
-  "sources": {
-   "busan": {
-    "listed": 2,
-    "merged": 2,
-    "new": 0,
-    "requests": 1,
-    "sec": 2.2,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "contestkorea": {
-    "status": "wait"
-   },
-   "danawa": {
-    "status": "wait"
-   },
-   "eventhouse": {
-    "listed": 320,
-    "merged": 199,
-    "new": 0,
-    "requests": 9,
-    "sec": 11.3,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "eventhouse_search": {
-    "listed": 30,
-    "merged": 30,
-    "new": 0,
-    "requests": 20,
-    "sec": 19.8,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "events_kr": {
-    "listed": 200,
-    "merged": 0,
-    "new": 0,
-    "requests": 10,
-    "sec": 10.5,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "gangnam": {
-    "status": "off"
-   },
-   "gonggongevent": {
-    "listed": 60,
-    "merged": 12,
-    "new": 0,
-    "requests": 3,
-    "sec": 3.8,
-    "skipped": 48,
-    "status": "ok"
-   },
-   "korissue": {
-    "listed": 306,
-    "merged": 298,
-    "new": 0,
-    "requests": 5,
-    "sec": 5.4,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "korissue_orgs": {
-    "listed": 0,
-    "merged": 0,
-    "new": 0,
-    "requests": 0,
-    "sec": 0.0,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "mohw": {
-    "listed": 12,
-    "merged": 0,
-    "new": 0,
-    "requests": 1,
-    "sec": 3.1,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "mrblog": {
-    "listed": 29,
-    "merged": 22,
-    "new": 0,
-    "requests": 1,
-    "sec": 2.0,
-    "skipped": 7,
-    "status": "ok"
-   },
-   "naver": {
-    "status": "wait"
-   },
-   "reviewnote": {
-    "listed": 87,
-    "merged": 76,
-    "new": 4,
-    "requests": 1,
-    "sec": 0.6,
-    "skipped": 7,
-    "status": "ok"
-   },
-   "sbs": {
-    "listed": 13,
-    "merged": 5,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.4,
-    "skipped": 8,
-    "status": "ok"
-   },
-   "telegram": {
-    "status": "wait"
-   },
-   "touredu": {
-    "listed": 2,
-    "merged": 0,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.4,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "wevity": {
-    "status": "wait"
-   },
-   "youtube": {
-    "reason": "YT_API_KEY 없음",
-    "status": "unconfigured"
-   },
-   "yuvent": {
-    "listed": 60,
-    "merged": 14,
-    "new": 2,
-    "requests": 3,
-    "sec": 5.3,
-    "skipped": 44,
-    "status": "ok"
-   }
-  },
-  "total": 5143,
-  "verify": {
-   "checked": 6,
-   "due": 6,
-   "failed": 0,
-   "no_request": 1,
-   "rendered": 4,
-   "requests": 5,
-   "stale_ended": 0
-  },
-  "viaLeft": 358
- },
- {
   "active": 2970,
   "added": 1,
   "archive": {
@@ -55859,5 +55641,288 @@
    "stale_ended": 5
   },
   "viaLeft": 598
+ },
+ {
+  "active": 5177,
+  "added": 4,
+  "archive": {
+   "alias_pruned": 0,
+   "archived": 0,
+   "files": 0,
+   "shortlinks_pruned": 0,
+   "verify_pruned": 57
+  },
+  "at": "2026-12-05T12:54:26+09:00",
+  "broken": 0,
+  "dates": 0,
+  "elec": 65,
+  "form": {
+   "direct": 0,
+   "eh_checked": 1,
+   "eh_found": 0,
+   "page_err": 0,
+   "page_found": 0,
+   "pages": 0,
+   "short_ok": 158
+  },
+  "formDedupe": 25,
+  "info": {
+   "capped": 2,
+   "excluded": 140,
+   "restored": 0
+  },
+  "links": {
+   "checked": 60,
+   "dead": 0,
+   "error": 12,
+   "ok": 39,
+   "skip": 97
+  },
+  "merged": 2881,
+  "notices": {
+   "due": 699,
+   "failed": 5,
+   "fetched": 79,
+   "hosts": 16,
+   "ok": 69,
+   "pruned": 0,
+   "sec": 121.1,
+   "skipped_budget": 620
+  },
+  "originals": 0,
+  "prizeFill": {
+   "left": 1822,
+   "page": 4,
+   "page_err": 8,
+   "pages": 30,
+   "text": 0,
+   "title": 0,
+   "truncated": {
+    "checked": 0,
+    "err": 0,
+    "restored": 0
+   }
+  },
+  "proof": 469,
+  "pruned": 0,
+  "quality": {
+   "excluded": 0,
+   "flagged": 175,
+   "merged": 0
+  },
+  "rejected": 0,
+  "requests": 302,
+  "restricted": {
+   "restricted": 1840,
+   "review": 63
+  },
+  "sec": 1729.7,
+  "seeded": 0,
+  "shifted": {
+   "ended": 0,
+   "realigned": 0
+  },
+  "sources": {
+   "busan": {
+    "listed": 1,
+    "merged": 1,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.8,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "contestkorea": {
+    "listed": 45,
+    "merged": 0,
+    "new": 0,
+    "requests": 5,
+    "sec": 9.4,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "danawa": {
+    "listed": 0,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.9,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "ddalkak": {
+    "listed": 194,
+    "merged": 192,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.5,
+    "skipped": 2,
+    "status": "ok"
+   },
+   "eventhouse": {
+    "listed": 400,
+    "merged": 255,
+    "new": 1,
+    "requests": 10,
+    "sec": 11.4,
+    "skipped": 2,
+    "status": "ok"
+   },
+   "eventhouse_search": {
+    "listed": 30,
+    "merged": 28,
+    "new": 0,
+    "requests": 21,
+    "sec": 20.9,
+    "skipped": 2,
+    "status": "ok"
+   },
+   "events_kr": {
+    "listed": 200,
+    "merged": 0,
+    "new": 0,
+    "requests": 10,
+    "sec": 10.2,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "gangnam": {
+    "status": "off"
+   },
+   "gonggongevent": {
+    "listed": 60,
+    "merged": 14,
+    "new": 0,
+    "requests": 3,
+    "sec": 3.7,
+    "skipped": 46,
+    "status": "ok"
+   },
+   "korissue": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
+    "status": "error",
+    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
+   },
+   "korissue_orgs": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1685&keyword=%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EB%B6%81%EC%8A%A4",
+    "status": "error",
+    "trace": "word={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1685&keyword=%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EB%B6%81%EC%8A%A4\n"
+   },
+   "mohw": {
+    "listed": 12,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 2.5,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "mrblog": {
+    "listed": 30,
+    "merged": 25,
+    "new": 1,
+    "requests": 1,
+    "sec": 1.8,
+    "skipped": 4,
+    "status": "ok"
+   },
+   "naver": {
+    "listed": 1776,
+    "merged": 1774,
+    "new": 2,
+    "quota": {
+     "calls": 723,
+     "date": "2026-12-05",
+     "held": 0,
+     "limit": 20000
+    },
+    "requests": 155,
+    "sec": 39.1,
+    "skipped": 11493,
+    "status": "ok"
+   },
+   "reviewnote": {
+    "listed": 80,
+    "merged": 80,
+    "new": 0,
+    "requests": 1,
+    "sec": 0.6,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "rss_feeds": {
+    "listed": 0,
+    "merged": 0,
+    "new": 0,
+    "requests": 0,
+    "sec": 0.0,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "sbs": {
+    "listed": 17,
+    "merged": 7,
+    "new": 0,
+    "requests": 1,
+    "sec": 0.7,
+    "skipped": 10,
+    "status": "ok"
+   },
+   "telegram": {
+    "reason": "수집할 공개 채널 목록이 비어 있음",
+    "status": "unconfigured"
+   },
+   "touredu": {
+    "listed": 2,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.7,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "wevity": {
+    "listed": 1,
+    "merged": 0,
+    "new": 0,
+    "requests": 2,
+    "sec": 4.0,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "youtube": {
+    "reason": "YT_API_KEY 없음",
+    "status": "unconfigured"
+   },
+   "yuvent": {
+    "listed": 60,
+    "merged": 5,
+    "new": 0,
+    "requests": 3,
+    "sec": 4.6,
+    "skipped": 55,
+    "status": "ok"
+   },
+   "zzalzzal": {
+    "listed": 565,
+    "merged": 500,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.9,
+    "skipped": 64,
+    "status": "ok"
+   }
+  },
+  "total": 6621,
+  "verify": {
+   "checked": 138,
+   "due": 1176,
+   "failed": 0,
+   "no_request": 53,
+   "rendered": 3,
+   "requests": 120,
+   "stale_ended": 0
+  },
+  "viaLeft": 599
  }
 ]
