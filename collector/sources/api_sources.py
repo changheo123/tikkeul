@@ -214,15 +214,16 @@ def naver(f, state, cfg):
                 if decision != "keep":
                     skipped[link] = "마감된 행사" if decision == "ended" else "요약에 경품·날짜 없음"
                     continue
+                # 경품명 없는 글은 저장하지 않아도, 같은 검색의 뒤 페이지에 폼이 있을 수 있다.
+                if is_open:
+                    ongoing = True
                 plat = ("insta" if "instagram.com" in link else "x" if re.search(r"//(?:www\.)?(?:x|twitter)\.com/", link)
                         else "yt" if "youtube.com" in link else "naver" if kind != "webkr" else "web")
                 ev, why = build_event(src="nv", sid=link, title=title, url=link,
                                       org=it.get("bloggername") or it.get("cafename"), body=desc, plat_hint=plat)
                 if not ev or roundup.reject_incoming(ev):
-                    skipped[link] = "정보성 글" if ev else why
+                    skipped[link] = roundup.REASON if ev else why
                     continue
-                if is_open:
-                    ongoing = True
                 listed += 1
                 kept += 1
                 ev["tags"].append("원문 미확인")

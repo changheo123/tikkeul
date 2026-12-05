@@ -1,12 +1,15 @@
-# 네이버 검색으로 들어온 정보성 글. 경품도 없고 직통 응모도 없으면 이벤트가 아니다.
-# 이미 들어 온 글도 매 실행 다시 판정한다. 구글폼·네이버폼이 있으면 빼지 않는다.
+# 네이버 검색(src nv)만으로 들어온 글. 실제 경품명이 없고, 블로그·카페 글 자체가 아닌
+# 직통 응모(폼·인스타·X·유튜브·공식 페이지)도 없으면 이벤트가 아니다.
+# 다른 출처가 sources·via에 있으면 유지한다. 이미 들어 온 글도 매 실행 다시 판정한다.
 import re
 
 from . import forms
 from .common import deadline_passed, now_kst
 from .enrich import prize_items
 
-REASON = "정보성 글"
+REASON = "경품·직통 응모 없음"
+# 이전 판정 사유. 폼이 생기면 이것도 되돌린다.
+REASONS = {REASON, "정보성 글"}
 # 블로그·카페 글 자체는 응모 주소가 아니다
 _BLOG = re.compile(r"(?:blog|post)\.naver\.com|cafe\.naver\.com|tistory\.com|brunch\.co\.kr", re.I)
 _IG = re.compile(r"instagram\.com/(?:p|reel|tv)/[\w\-]+", re.I)
@@ -61,9 +64,30 @@ def has_direct_entry(e):
     return bool(url.startswith("http") and not _BLOG.search(url))
 
 
-def is_informational(e):
-    """네이버 검색 글이고, 경품·직통 응모가 없으며, 제목이 정보성이다."""
-    if e.get("src") != "nv" or not informational_title(e.get("title")):
+def via_sources(alias):
+    """별칭(다른 출처 id → 대표 id)에서 대표 이벤트별 출처 코드."""
+    out = {}
+    for aid, oid in (alias or {}).items():
+        src = str(aid).split("-", 1)[0]
+        if src:
+            out.setdefault(oid, set()).add(src)
+    return out
+
+
+def other_source(e, via=None):
+    """네이버 검색 말고 다른 출처가 이 이벤트를 확인했다."""
+    for row in e.get("sources") or []:
+        if row.get("src") and row.get("src") != "nv":
+            return True
+    if via and (set(via.get(e.get("id"), ())) - {"nv"}):
+        return True
+    return False
+
+
+def is_informational(e, via=None):
+    """네이버 검색 글이고, 실제 경품명도 직통 응모도 없고, 다른 출처도 없다.
+    card가 제목으로 채워진 것은 경품명이 아니다. prize·prizeAll만 본다."""
+    if e.get("src") != "nv" or other_source(e, via):
         return False
     if prize_items(e) or has_form(e) or has_direct_entry(e):
         return False
@@ -105,23 +129,24 @@ def _cap(e):
     return True
 
 
-def exclude_informational(db, today, now=None):
-    """매 실행. 정보성 글은 제외하고, 조건이 사라지면(폼이 생기면) 되돌린다.
-    폼이 있어 남기는 글도 검증 등급 A·B는 내린다."""
+def exclude_informational(db, today, now=None, alias=None):
+    """매 실행. 경품·직통 응모·다른 출처가 없는 네이버 검색 글은 제외한다.
+    조건이 생기면 되돌린다. 총정리처럼 정보성 제목인 글은 남아도 등급 A·B를 주지 않는다."""
     now = now or now_kst()
+    via = via_sources(alias)
     res = {"excluded": 0, "restored": 0, "capped": 0}
     for e in db["events"].values():
         st = e.get("status")
         if st in ("rejected", "removed", "merged"):
             continue
-        drop = is_informational(e)
+        drop = is_informational(e, via)
         if drop and st in ("active", "ended"):
             e["status"] = "excluded"
             e["excluded"] = REASON
             e["updatedAt"] = now.isoformat(timespec="seconds")
             res["excluded"] += 1
             continue
-        if st == "excluded" and e.get("excluded") == REASON and not drop:
+        if st == "excluded" and e.get("excluded") in REASONS and not drop:
             e["status"] = "ended" if deadline_passed(e.get("end"), e.get("endTime"), today, now) else "active"
             e.pop("excluded", None)
             e["updatedAt"] = now.isoformat(timespec="seconds")

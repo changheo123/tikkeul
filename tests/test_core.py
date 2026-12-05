@@ -229,7 +229,7 @@ def test_naver_api(monkeypatch):
             assert kw["params"]["display"] == 100 and kw["params"]["start"] == 1
             assert kw["params"]["sort"] == "date" and kw["params"]["format"] == "json"
             assert 1 <= kw["params"]["display"] <= 100 and kw["params"]["sort"] in ("sim", "date")
-            return _Resp({"items": [{"title": "<b>에어팟</b> 증정 &amp; 이벤트", "description": "경품 추첨 응모 2099.11.01 ~ 2099.11.30", "link": "https://blog.naver.com/a/1", "bloggername": "브랜드", "cafename": "카페"}]})
+            return _Resp({"items": [{"title": "<b>에어팟</b> 증정 &amp; 이벤트", "description": "경품: 에어팟 추첨 2099.11.01 ~ 2099.11.30", "link": "https://blog.naver.com/a/1", "bloggername": "브랜드", "cafename": "카페"}]})
 
     st = {}
     r = S.naver(F(), st, {"queries": ["q1"], "sns_queries": ["q2"], "types": ["blog", "cafearticle", "webkr"]})
@@ -333,8 +333,8 @@ def test_naver_pages_only_while_open_and_keeps_form(monkeypatch):
             return _Resp({"items": [item(100, "경품 추첨 2000.01.01 ~ 2000.01.02")]})
 
     r = S.naver(F(), {}, {"queries": ["q"], "types": ["blog"]})
-    assert starts == [1, 101]  # 첫 페이지에 진행 중 글이 있어 한 장만 더 보고, 지난 글에서 멈춘다
-    assert len(r["events"]) == 100 and all(e["end"] == "2099-12-31" for e in r["events"])
+    assert starts == [1, 101]  # 진행 중 날짜가 있으면 경품명이 없어도 한 장만 더 본다
+    assert r["events"] == []  # 경품명도 직통 응모도 없는 블로그 글은 저장하지 않는다
 
     starts.clear()
 

@@ -1,4 +1,4 @@
-# 네이버 검색 정보성 글은 이벤트가 아니고, 검증 등급 A·B도 받지 않는다
+# 네이버 검색만으로 들어온 글은 경품명과 직통 응모가 없으면 이벤트가 아니다
 from collector import roundup, verify
 from collector.sources import api_sources as S
 
@@ -24,7 +24,7 @@ def test_drop_nv_roundup_without_prize_or_direct_link():
     db = {"events": {"nv-1": _ev(verification_grade="A", entry_url="https://www.instagram.com/p/DgWz0Whzplp/")}}
     res = roundup.exclude_informational(db, "2026-12-05")
     e = db["events"]["nv-1"]
-    assert res["excluded"] == 1 and e["status"] == "excluded" and e["excluded"] == "정보성 글"
+    assert res["excluded"] == 1 and e["status"] == "excluded" and e["excluded"] == roundup.REASON
     # 검증이 붙인 인스타 주소는 이 글의 직통 응모가 아니다
     assert e["entry_url"] == "https://www.instagram.com/p/DgWz0Whzplp/"
 
@@ -61,6 +61,25 @@ def test_restore_when_a_form_appears_later():
     e["form_url"] = "https://form.naver.com/response/KAE44iVO1pG"
     assert roundup.exclude_informational(db, "2026-12-05")["restored"] == 1
     assert e["status"] == "active" and "excluded" not in e
+
+
+def test_drop_single_event_title_without_prize_or_direct_link():
+    e = _ev(title="전주 하계올림픽 응원 퀴즈 이벤트", url="https://cafe.naver.com/engmstudy/1")
+    res = roundup.exclude_informational({"events": {"nv-1": e}}, "2026-12-05")
+    assert res["excluded"] == 1 and e["status"] == "excluded"
+
+
+def test_keep_when_another_source_or_alias_confirmed():
+    titled = dict(title="전주 하계올림픽 응원 퀴즈 이벤트", url="https://blog.naver.com/a/1")
+    by_source = _ev(id="nv-1", sources=[
+        {"src": "nv", "url": "https://blog.naver.com/a/1"},
+        {"src": "dk", "url": "https://ddalkak.work/events/1"},
+    ], **titled)
+    by_alias = _ev(id="nv-2", **titled)
+    db = {"events": {"nv-1": by_source, "nv-2": by_alias}}
+    res = roundup.exclude_informational(db, "2026-12-05", alias={"yv-abc": "nv-2"})
+    assert res["excluded"] == 0
+    assert by_source["status"] == "active" and by_alias["status"] == "active"
 
 
 def test_paid_exclusion_is_not_restored():
@@ -110,6 +129,7 @@ def test_naver_search_drops_roundup_and_keeps_form(monkeypatch):
 
     items = [
         {"title": "2027 수능 수험생 할인 총정리", "description": "경품 추첨 2099.12.01 ~ 2099.12.31", "link": "https://blog.naver.com/a/1"},
+        {"title": "동두천미디어센터 앵커 댓글 이벤트", "description": "경품 추첨 2099.12.01 ~ 2099.12.31", "link": "https://cafe.naver.com/a/3"},
         {"title": "커피 증정 이벤트", "description": "참여 https://form.naver.com/response/KAE44iVO1pG 2099.12.01 ~ 2099.12.31", "link": "https://blog.naver.com/a/2"},
     ]
 
@@ -121,4 +141,5 @@ def test_naver_search_drops_roundup_and_keeps_form(monkeypatch):
     titles = [e["title"] for e in r["events"]]
     assert titles == ["커피 증정 이벤트"]
     assert r["events"][0]["form_url"] == "https://form.naver.com/response/KAE44iVO1pG"
-    assert r["skipped"]["https://blog.naver.com/a/1"] == "정보성 글"
+    assert r["skipped"]["https://blog.naver.com/a/1"] == roundup.REASON
+    assert r["skipped"]["https://cafe.naver.com/a/3"] == roundup.REASON
