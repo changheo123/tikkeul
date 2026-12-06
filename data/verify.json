@@ -714,20 +714,6 @@
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
-  "dk-2041bd8dc6": {
-   "candidate_url": "https://form.naver.com/response/HwyvI7314Fo",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-04",
-   "link_evidence": "event_text",
-   "original_url": null,
-   "verification_code": "form_login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
-   "verification_status": "needs_review"
-  },
   "dk-20f8f2551d": {
    "candidate_url": "https://form.naver.com/response/6f6gFOGSHuS",
    "destination_checked": false,
@@ -18830,6 +18816,20 @@
    "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified"
   },
+  "nv-430b75b17c": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-06",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "closed",
+   "verification_evidence_url": "https://form.naver.com/response/29ZnAsGPaK9",
+   "verification_grade": "C",
+   "verification_reason": "응답이 마감된 폼",
+   "verification_status": "unverified"
+  },
   "nv-4367c92c5b": {
    "candidate_url": null,
    "destination_checked": false,
@@ -23296,6 +23296,20 @@
    "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
    "verification_status": "unverified"
   },
+  "nv-89b47a0745": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/NVqWRYrYfi",
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "official_notice",
+   "original_url": "https://comfortable-life.tistory.com/184",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://comfortable-life.tistory.com/184",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
   "nv-8a1b6ca5e9": {
    "candidate_url": "https://cafe.naver.com/jichukarea/3048",
    "destination_checked": false,
@@ -23575,6 +23589,20 @@
    "verification_grade": "C",
    "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
    "verification_status": "unverified"
+  },
+  "nv-8d52292500": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
   },
   "nv-8d65ee3421": {
    "candidate_url": "https://saif.or.kr/conference/286",
@@ -26586,6 +26614,20 @@
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
+  "nv-c4e3993eb9": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://smore.im/form/pKljJbrvX3",
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "official_notice",
+   "original_url": "https://comfortable-life.tistory.com/182",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://comfortable-life.tistory.com/182",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
   "nv-c4e707ff33": {
    "candidate_url": null,
    "destination_checked": true,
@@ -27761,6 +27803,20 @@
    "verification_grade": "A",
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
+  },
+  "nv-d7f03601db": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdbvjAaDsI1xY5BDUKgWAiG3C75II-Bz62gBfwyKJrU25895g/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdbvjAaDsI1xY5BDUKgWAiG3C75II-Bz62gBfwyKJrU25895g/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
   },
   "nv-d7fb6d52bb": {
    "candidate_url": null,
@@ -117519,6 +117575,10 @@
   "https://form.naver.com/response/27eCviQ4Fne": {
    "at": "2026-12-06",
    "status": "login"
+  },
+  "https://form.naver.com/response/29ZnAsGPaK9": {
+   "at": "2026-12-06",
+   "status": "closed"
   },
   "https://form.naver.com/response/2XnW9Yzgd5M": {
    "at": "2026-11-23",
