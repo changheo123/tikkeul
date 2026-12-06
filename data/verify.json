@@ -15722,6 +15722,20 @@
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
   },
+  "nv-16683f4398": {
+   "candidate_url": "https://form.naver.com/response/ETPPi1aUSyo",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://form.naver.com/response/ETPPi1aUSyo",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
   "nv-167b1dec73": {
    "candidate_url": null,
    "destination_checked": false,
@@ -18885,6 +18899,20 @@
    "verification_grade": "A",
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
+  },
+  "nv-476622ba14": {
+   "candidate_url": "https://form.naver.com/response/C9vjCBlphSI",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
   },
   "nv-477c9e0e18": {
    "candidate_url": null,
@@ -25186,6 +25214,20 @@
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
+  "nv-aebdab22be": {
+   "candidate_url": "https://form.naver.com/response/6yORMcGspo6",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/6yORMcGspo6",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-af5e3b5a2c": {
    "candidate_url": "https://form.naver.com/response/GBOoOqF8GDa",
    "destination_checked": false,
@@ -29007,6 +29049,20 @@
    "verification_grade": "C",
    "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified"
+  },
+  "nv-f13837725d": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdb0meSsborTMzRTPshTcA2yBnu0H81jTNNf2KZ2jcWhuo1ng/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-06",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdb0meSsborTMzRTPshTcA2yBnu0H81jTNNf2KZ2jcWhuo1ng/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
   },
   "nv-f167bd11ff": {
    "candidate_url": null,
@@ -116991,6 +117047,10 @@
   },
   "https://form.naver.com/response/C7c1fsF2fU9": {
    "at": "2026-11-18",
+   "status": "login"
+  },
+  "https://form.naver.com/response/C9vjCBlphSI": {
+   "at": "2026-12-06",
    "status": "login"
   },
   "https://form.naver.com/response/CAAEx8GeADd": {
