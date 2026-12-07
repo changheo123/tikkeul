@@ -4816,6 +4816,20 @@
    "verification_reason": "모음 사이트의 응모 링크가 로그인 전용이라 원문을 확인하지 못함",
    "verification_status": "unverified"
   },
+  "eh-4a51ded706": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "unknown",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "aggregator_login",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "모음 사이트의 응모 링크가 로그인 전용이라 원문을 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "eh-4a80f1557e": {
    "candidate_url": null,
    "destination_checked": false,
@@ -5438,6 +5452,20 @@
    "entry_type": "unknown",
    "entry_url": null,
    "last_checked_at": "2026-12-04",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "aggregator_login",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "모음 사이트의 응모 링크가 로그인 전용이라 원문을 확인하지 못함",
+   "verification_status": "unverified"
+  },
+  "eh-5b50fb934c": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "unknown",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -11508,6 +11536,20 @@
    "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
+  "ek-0588f59014": {
+   "candidate_url": "http://pf.kakao.com/_wmxcSX",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "partial",
+   "verification_evidence_url": "https://pf.kakao.com/_wmxcSX",
+   "verification_grade": "B",
+   "verification_reason": "페이지가 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "ek-05a8ea5382": {
    "candidate_url": "https://youtube.com/live/JJrASbA42xc",
    "destination_checked": false,
@@ -11647,6 +11689,20 @@
    "verification_grade": "C",
    "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
    "verification_status": "unverified"
+  },
+  "ek-8da4dabfae": {
+   "candidate_url": "https://www.youtube.com/live/rwVW2w7QMDg?si=-hVdDXQsHFo-SvAW",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
   },
   "ek-9a3d612737": {
    "candidate_url": null,
