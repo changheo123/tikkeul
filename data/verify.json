@@ -1274,20 +1274,6 @@
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
-  "dk-a2bc6e5f70": {
-   "candidate_url": "https://form.naver.com/response/JB5OYteVDms",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-07",
-   "link_evidence": "event_text",
-   "original_url": null,
-   "verification_code": "form_login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
-   "verification_status": "needs_review"
-  },
   "dk-a5e03f9b10": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
    "destination_checked": false,
@@ -3590,6 +3576,20 @@
    "entry_type": "unknown",
    "entry_url": null,
    "last_checked_at": "2026-12-03",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "aggregator_login",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "모음 사이트의 응모 링크가 로그인 전용이라 원문을 확인하지 못함",
+   "verification_status": "unverified"
+  },
+  "eh-2e240a0545": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "unknown",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -11788,6 +11788,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "ek-c415505dca": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "website",
+   "entry_url": "https://dayu.kr/events/insta-follow",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://dayu.kr/events/insta-follow",
+   "verification_code": "official_page",
+   "verification_evidence_url": "https://dayu.kr/events/insta-follow",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
+   "verification_status": "verified"
+  },
   "ek-cb4dd52770": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSeZpxeYgaLbZarJJXaLqIHQTmo3WzjAtsNJ6gpwglrCvdr6LA/viewform",
    "destination_checked": false,
@@ -12852,6 +12866,34 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-ff660cc0bc": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1157334",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mo-1c13da1e88": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/8R5YRapccrJ",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380726",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380726",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
   "mo-3a3eb52a31": {
    "candidate_url": null,
    "destination_checked": true,
@@ -12876,6 +12918,20 @@
    "original_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380668",
    "verification_code": "official_sns",
    "verification_evidence_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380668",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 게시물로 직접 연결 (게시물 내용은 약관·robots상 확인 불가)",
+   "verification_status": "verified"
+  },
+  "mo-707008352e": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": "https://www.instagram.com/p/DghH0D0jwSA/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380727",
+   "verification_code": "official_sns",
+   "verification_evidence_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380727",
    "verification_grade": "A",
    "verification_reason": "공식 공지에서 게시물로 직접 연결 (게시물 내용은 약관·robots상 확인 불가)",
    "verification_status": "verified"
@@ -31150,6 +31206,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-0fbbb97bf8": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581270",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-0fe2fea10a": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1580452",
    "destination_checked": false,
@@ -31835,6 +31905,20 @@
    "verification_grade": "B",
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
+  },
+  "rn-16e2b2b490": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1580962",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-171ff7ff6d": {
    "candidate_url": null,
@@ -32760,6 +32844,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-230e249c75": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581200",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-2315fa6d00": {
    "candidate_url": null,
    "destination_checked": false,
@@ -32942,6 +33040,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-24d840cde5": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581454",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-24e59c8820": {
    "candidate_url": null,
    "destination_checked": false,
@@ -33123,6 +33235,20 @@
    "verification_grade": "B",
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
+  },
+  "rn-286d488547": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1580881",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-28c87cb2b1": {
    "candidate_url": null,
@@ -33698,6 +33824,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-2fd10e0bd9": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581220",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-2fe422612a": {
    "candidate_url": null,
    "destination_checked": false,
@@ -34012,6 +34152,20 @@
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-06",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "rn-3293f8d6f4": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581563",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -34608,6 +34762,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-387bf616fc": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581126",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-389ace9a6a": {
    "candidate_url": null,
    "destination_checked": false,
@@ -34722,6 +34890,20 @@
   },
   "rn-39abe18b89": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1564897",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "rn-39b28a67b4": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1551632",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
@@ -34982,6 +35164,20 @@
    "original_url": null,
    "verification_code": "mismatch",
    "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1577097",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
+  "rn-3c9f47c7ea": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581451",
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
@@ -35490,6 +35686,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-4181973b98": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1580838",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-419060a08e": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1554096",
    "destination_checked": false,
@@ -35909,6 +36119,20 @@
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
+  },
+  "rn-45a38e6050": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581161",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
   },
   "rn-45aab6065b": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1567614",
@@ -39032,6 +39256,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-6ac69b0dbd": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1580846",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-6af72da1bc": {
    "candidate_url": null,
    "destination_checked": false,
@@ -40460,6 +40698,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-7ac6c82281": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581600",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-7b43ea8bb2": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1578505",
    "destination_checked": false,
@@ -40778,6 +41030,20 @@
    "original_url": null,
    "verification_code": "mismatch",
    "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1566527",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
+  "rn-8018f4b24d": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1590441",
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
@@ -41268,6 +41534,20 @@
    "original_url": null,
    "verification_code": "mismatch",
    "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1580360",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
+  "rn-853d0f9a15": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1580981",
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
@@ -41958,6 +42238,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-8c1c9778f5": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581517",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-8c41103e5e": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1568740",
    "destination_checked": false,
@@ -41985,6 +42279,20 @@
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
+  },
+  "rn-8c55d1bf50": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581067",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
   },
   "rn-8c9ab2e02e": {
    "candidate_url": null,
@@ -42896,6 +43204,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-9679e10a34": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581019",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-9684d24a8e": {
    "candidate_url": null,
    "destination_checked": false,
@@ -43455,6 +43777,20 @@
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
+  },
+  "rn-9bcb6b7137": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1580779",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
   },
   "rn-9bf774863e": {
    "candidate_url": null,
@@ -44575,6 +44911,20 @@
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
+  },
+  "rn-aa9105f717": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581302",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
   },
   "rn-aac5d56b2d": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1570540",
@@ -46368,6 +46718,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-bfe36b72e3": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1566514",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-c030137840": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1570263",
    "destination_checked": false,
@@ -47292,6 +47656,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-cb7e56c0b4": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581072",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-cb8ce31370": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1577311",
    "destination_checked": false,
@@ -48090,6 +48468,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-d4130467d3": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581619",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-d49150fb7e": {
    "candidate_url": null,
    "destination_checked": false,
@@ -48425,6 +48817,20 @@
    "verification_grade": "B",
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
+  },
+  "rn-d86fe2e119": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581588",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-d913679d75": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1556297",
@@ -48902,6 +49308,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-dd5db96c73": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581659",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
+  },
   "rn-dd89bec2fd": {
    "candidate_url": null,
    "destination_checked": false,
@@ -48960,6 +49380,20 @@
   },
   "rn-de0d0d1821": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1588657",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "rn-de5dcde834": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581312",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
@@ -49840,6 +50274,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-e7762eabd9": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1580875",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-e81b9a7407": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1587583",
    "destination_checked": false,
@@ -49965,6 +50413,20 @@
    "verification_grade": "B",
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
+  },
+  "rn-e8f919ded6": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581101",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-e9905f9a0a": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1584431",
@@ -50876,6 +51338,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-f477f660fe": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1589768",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-f481c96cbe": {
    "candidate_url": null,
    "destination_checked": false,
@@ -51366,6 +51842,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-fb5c7fbd8b": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581256",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-fb7d66ebdc": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1584315",
    "destination_checked": false,
@@ -51393,6 +51883,20 @@
    "verification_grade": "C",
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
+  },
+  "rn-fbd4d369c1": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581225",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
   },
   "rn-fbecae6c7f": {
    "candidate_url": null,
@@ -55272,6 +55776,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-7673bb4a98": {
+   "candidate_url": "https://www.youtube.com/watch?v=fauBEKx430c",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-775e58eafb": {
    "candidate_url": "https://www.youtube.com/watch?v=ZdGpEs1aV8I",
    "destination_checked": false,
@@ -56266,6 +56784,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-9ccbfdcbce": {
+   "candidate_url": "https://www.youtube.com/watch?v=P7eIQYi4v9g",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-9d112786b7": {
    "candidate_url": "https://www.youtube.com/watch?v=dfWaWjpZPNA",
    "destination_checked": false,
@@ -56398,6 +56930,20 @@
    "entry_type": "youtube",
    "entry_url": null,
    "last_checked_at": "2026-12-05",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-a4210e3525": {
+   "candidate_url": "https://www.youtube.com/watch?v=zA09SjGgu8c",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -58086,6 +58632,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-e3e819615f": {
+   "candidate_url": "https://www.youtube.com/watch?v=1MYKx9LO9BA",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-e5181527fa": {
    "candidate_url": "https://www.youtube.com/watch?v=PgxToaz5O4E",
    "destination_checked": false,
@@ -59136,6 +59696,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-094fe0174d": {
+   "candidate_url": "https://www.instagram.com/p/DgovMdnCMjt/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-098f548a64": {
    "candidate_url": "https://www.instagram.com/p/DgcLr0DJRRx/",
    "destination_checked": false,
@@ -59528,6 +60102,20 @@
    "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
    "verification_status": "unverified"
   },
+  "zz-10ef807644": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "website",
+   "entry_url": "https://form.naver.com/response/Fuq7mOzFGpo",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://form.naver.com/response/Fuq7mOzFGpo",
+   "verification_code": "official_page",
+   "verification_evidence_url": "https://form.naver.com/response/Fuq7mOzFGpo",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
+   "verification_status": "verified"
+  },
   "zz-118974801f": {
    "candidate_url": "https://www.instagram.com/p/Dgcm1jAy5tb/",
    "destination_checked": false,
@@ -59668,6 +60256,34 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-16819fb648": {
+   "candidate_url": "https://www.instagram.com/p/DgoPBuMHzWS/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-16d8d80cab": {
+   "candidate_url": "https://form.naver.com/response/22WvoQk3zt6",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://form.naver.com/response/22WvoQk3zt6",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
   "zz-17ac489d9d": {
    "candidate_url": "https://www.instagram.com/p/Dgb12dyIHNh/",
    "destination_checked": false,
@@ -59730,6 +60346,20 @@
    "entry_type": "instagram",
    "entry_url": null,
    "last_checked_at": "2026-12-06",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-1acdc09fdf": {
+   "candidate_url": "https://www.instagram.com/p/Dgoadv6C667/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -59884,6 +60514,20 @@
    "entry_type": "instagram",
    "entry_url": null,
    "last_checked_at": "2026-12-06",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-1efbff8501": {
+   "candidate_url": "https://www.instagram.com/p/DgotpNtmjhK/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -60200,6 +60844,34 @@
    "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
    "verification_status": "verified"
   },
+  "zz-26f35a5dec": {
+   "candidate_url": "https://www.instagram.com/p/DgoOb-jPvaw/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-27172d9696": {
+   "candidate_url": "https://www.instagram.com/p/Dgolb2ws3zV/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-2725faeba9": {
    "candidate_url": "https://www.instagram.com/p/DgcE2Z3Eg_7/",
    "destination_checked": false,
@@ -60438,6 +61110,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-2d4c8dba5a": {
+   "candidate_url": "https://www.instagram.com/p/DgoVMrCPdel/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-2d67bb4faa": {
    "candidate_url": "https://www.instagram.com/p/DghcLzwEUUg/",
    "destination_checked": false,
@@ -60520,6 +61206,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-30cb2f0117": {
+   "candidate_url": "https://form.naver.com/response/wSFdkV7Sna",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
   "zz-3114aee32f": {
@@ -60647,6 +61347,20 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "zz-32c6e111ce": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "unknown",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "no_original",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
+   "verification_status": "unverified"
   },
   "zz-32ccc3d6c5": {
    "candidate_url": "https://www.instagram.com/p/DgfJYdKu1d2/",
@@ -61068,6 +61782,34 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-3d59a502df": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "unknown",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "no_original",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
+   "verification_status": "unverified"
+  },
+  "zz-3d677287df": {
+   "candidate_url": "https://www.instagram.com/p/Dgoqq8wm4Hf/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-3d9c389910": {
    "candidate_url": "https://www.instagram.com/p/DggQpnFGKla/",
    "destination_checked": false,
@@ -61208,8 +61950,36 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-3fd89d2cbb": {
+   "candidate_url": "https://www.instagram.com/p/DgoLwkpBSLZ/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-40420ecdd1": {
    "candidate_url": "https://www.instagram.com/p/DgJuppkFJuO/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-407ec203ea": {
+   "candidate_url": "https://www.instagram.com/p/DgoF8V6kVcv/",
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
@@ -61262,6 +62032,20 @@
    "verification_evidence_url": "https://form.naver.com/response/9NhZvifduUk",
    "verification_grade": "B",
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
+  "zz-427052380a": {
+   "candidate_url": "https://www.instagram.com/p/DgolvoJkxjW/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
   "zz-427effe22e": {
@@ -61516,6 +62300,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-49fe880cdd": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdQsv6d9dNvU-VexVFSGiOFOBjZbZNhQ22_qOSyT078tm_MyA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdQsv6d9dNvU-VexVFSGiOFOBjZbZNhQ22_qOSyT078tm_MyA/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
   "zz-4a97829fc7": {
    "candidate_url": "https://form.naver.com/response/pRKZnfnvof",
    "destination_checked": false,
@@ -61642,6 +62440,20 @@
    "verification_reason": "페이지가 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
+  "zz-4e42fd9ea2": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "website",
+   "entry_url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7802&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7802&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
+   "verification_code": "official_page",
+   "verification_evidence_url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7802&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
+   "verification_status": "verified"
+  },
   "zz-4eb2262beb": {
    "candidate_url": "https://www.instagram.com/p/Dgbr95kkg_H/",
    "destination_checked": false,
@@ -61686,6 +62498,34 @@
   },
   "zz-4eedd8fc38": {
    "candidate_url": "https://www.instagram.com/reel/DgTcg1Wt_oS/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-4ef8a0707b": {
+   "candidate_url": "https://www.instagram.com/p/DgoTl7qhLTw/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-4f8dba59db": {
+   "candidate_url": "https://www.instagram.com/p/DgoqjwUGmwM/",
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
@@ -61810,6 +62650,34 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-51bafcbb14": {
+   "candidate_url": "https://pickcon.kr/crew/?from=contestkorea",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "partial_match",
+   "original_url": "https://pickcon.kr/crew/?from=contestkorea",
+   "verification_code": "no_entry_cue",
+   "verification_evidence_url": "https://pickcon.kr/crew/?from=contestkorea",
+   "verification_grade": "B",
+   "verification_reason": "공지는 확인했지만 참여 방법을 찾지 못함",
+   "verification_status": "needs_review"
+  },
+  "zz-52036f55cd": {
+   "candidate_url": "https://www.instagram.com/p/DgoTmigNDmg/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-5211b3d56d": {
    "candidate_url": null,
    "destination_checked": false,
@@ -61866,6 +62734,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-535829c613": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "list_page",
+   "verification_evidence_url": "https://ktcloud.kpii.or.kr",
+   "verification_grade": "C",
+   "verification_reason": "게시판 목록이나 사이트 첫 화면이라 이 이벤트의 응모 페이지가 아님",
+   "verification_status": "unverified"
+  },
   "zz-537ea1afed": {
    "candidate_url": "https://form.naver.com/response/6G3IbP4Ct2U",
    "destination_checked": false,
@@ -61882,6 +62764,20 @@
   },
   "zz-5473440895": {
    "candidate_url": "https://www.instagram.com/p/DgOb3ttqp7r/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-55aaf10879": {
+   "candidate_url": "https://www.instagram.com/p/DgoRyogD5wM/",
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
@@ -62046,6 +62942,20 @@
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeXWdordXmtpQTUeSmbDGSmTGHCoKkiEH-f3I3jjJujBcMItA/viewform",
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "zz-5a3d8ecb5d": {
+   "candidate_url": "https://www.instagram.com/p/DgoRWyuMsQg/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
   "zz-5a5bb1764f": {
@@ -62230,6 +63140,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-5e594c7c2f": {
+   "candidate_url": "https://www.instagram.com/p/DgohWm7kTM2/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-5e798e1f43": {
    "candidate_url": "https://www.instagram.com/p/DgJf9-gD6u6/",
    "destination_checked": false,
@@ -62286,6 +63210,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "zz-618aa18014": {
+   "candidate_url": "https://www.instagram.com/p/DgoMqNVo-3Y/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-62392d4014": {
    "candidate_url": null,
    "destination_checked": false,
@@ -62302,6 +63240,20 @@
   },
   "zz-6239552578": {
    "candidate_url": "https://www.instagram.com/p/DgWnYYWj0Pc/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-623ac36f9a": {
+   "candidate_url": "https://www.instagram.com/p/DgovERxBRys/",
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
@@ -62397,6 +63349,20 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "zz-642718a4ae": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "website",
+   "entry_url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916&searchQustnrSttusCode=&search_sj_cn=&search_orgNm=&search_code=&search_txt=&qustnr_bgnde=&qustnr_endde=&date_range=&orderBy=&miv_pageNo=1",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916&searchQustnrSttusCode=&search_sj_cn=&search_orgNm=&search_code=&search_txt=&qustnr_bgnde=&qustnr_endde=&date_range=&orderBy=&miv_pageNo=1",
+   "verification_code": "official_page",
+   "verification_evidence_url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916&searchQustnrSttusCode=&search_sj_cn=&search_orgNm=&search_code=&search_txt=&qustnr_bgnde=&qustnr_endde=&date_range=&orderBy=&miv_pageNo=1",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
+   "verification_status": "verified"
   },
   "zz-644354ae93": {
    "candidate_url": "https://www.instagram.com/p/DgUjWrBE5tE/",
@@ -62566,6 +63532,20 @@
    "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
+  "zz-6e3b6bc1e6": {
+   "candidate_url": "https://form.naver.com/response/BFJcwyi3BmW",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://form.naver.com/response/BFJcwyi3BmW",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
   "zz-6eb2a23daf": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSczEP8c984_nqODUJkkqVCNVf5S9bKMh41pmmP0yvoHr6ATug/viewform",
    "destination_checked": false,
@@ -62578,6 +63558,20 @@
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSczEP8c984_nqODUJkkqVCNVf5S9bKMh41pmmP0yvoHr6ATug/viewform",
    "verification_grade": "B",
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
+  "zz-6eca460384": {
+   "candidate_url": "https://www.instagram.com/p/DgnISQVkzOf/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
   "zz-6ee0fdd225": {
@@ -62621,6 +63615,20 @@
    "verification_grade": "C",
    "verification_reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함",
    "verification_status": "unverified"
+  },
+  "zz-6f5a180f62": {
+   "candidate_url": "https://www.instagram.com/reel/DgoTB8GlEVM/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
   },
   "zz-6f62e7ede3": {
    "candidate_url": "https://www.instagram.com/p/DghAs8ClMJ6/",
@@ -63196,6 +64204,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-7e2c6a731e": {
+   "candidate_url": "https://518.org/base/board/read?boardManagementNo=1&boardNo=48460&menuLevel=2&menuNo=9",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "zz-7e2df72434": {
    "candidate_url": null,
    "destination_checked": false,
@@ -63388,6 +64410,20 @@
    "original_url": null,
    "verification_code": "form_self",
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeufIXaMbVeSgNuMBM98j4q_TYKPs3HYXB4OeMxQnDew9nOaQ/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
+  "zz-855a705500": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSc0vH4XcOyF8JdC2asq3y2p7dL7KJz7xx1He5kfhYGYqU_luQ/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSc0vH4XcOyF8JdC2asq3y2p7dL7KJz7xx1He5kfhYGYqU_luQ/viewform",
    "verification_grade": "B",
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
@@ -63924,6 +64960,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-997bcc4cc3": {
+   "candidate_url": "https://www.instagram.com/p/DgoMwB1jRyc/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-997dbfb507": {
    "candidate_url": "https://form.naver.com/response/GvoTTye5bnB",
    "destination_checked": false,
@@ -64190,6 +65240,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-9fafbb041f": {
+   "candidate_url": "https://www.instagram.com/p/Dgopanhzvfo/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-9fb34581e4": {
    "candidate_url": "https://www.instagram.com/p/DgZm61XI1s9/",
    "destination_checked": false,
@@ -64216,6 +65280,20 @@
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSd1SxG4wavstaXX0TDX54RHgpeOkiAM-2ZwShEdFrhyJILC3w/viewform",
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "zz-a09ec261fa": {
+   "candidate_url": "https://www.instagram.com/p/DgoW-gxkVgc/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
   "zz-a0c8c5ccc4": {
@@ -64258,6 +65336,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "zz-a2ec0566f4": {
+   "candidate_url": "https://www.instagram.com/p/Dgoq13CP3C4/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
   "zz-a3308f8685": {
@@ -64456,6 +65548,34 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-a7606dd24a": {
+   "candidate_url": "https://www.instagram.com/p/DgoMvRPmw6D/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-a79b3b6252": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "unknown",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "no_original",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
+   "verification_status": "unverified"
+  },
   "zz-a79bf54d4b": {
    "candidate_url": "https://www.instagram.com/p/DgbbusrEkHW/",
    "destination_checked": false,
@@ -64540,6 +65660,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-aa2d7d9a08": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScevxlFbGmD5wbPUIImie0FyshdVpSd3l62adUOTVBWg8xjJw/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
   "zz-aa49160648": {
    "candidate_url": null,
    "destination_checked": true,
@@ -64596,6 +65730,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-ac4aa67643": {
+   "candidate_url": "https://www.instagram.com/p/DgoZzfiEz68/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-ac7938de6e": {
    "candidate_url": "https://www.instagram.com/p/DgeOKWFErVu",
    "destination_checked": false,
@@ -64622,6 +65770,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "zz-acbe4a09e0": {
+   "candidate_url": "https://form.naver.com/response/3msrzEXK5cW",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://form.naver.com/response/3msrzEXK5cW",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
   "zz-ad3968b67f": {
@@ -64764,6 +65926,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-b35eded2d5": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": "https://www.instagram.com/p/DgoVSV2GbLu/",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7807&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
+   "verification_code": "official_sns",
+   "verification_evidence_url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7807&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 게시물로 직접 연결 (게시물 내용은 약관·robots상 확인 불가)",
+   "verification_status": "verified"
+  },
   "zz-b3928b744b": {
    "candidate_url": "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=e70c356e-968c-4864-b91f-408104de35fa",
    "destination_checked": false,
@@ -64904,6 +66080,20 @@
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
+  "zz-b79f713ccc": {
+   "candidate_url": "https://form.naver.com/response/CpJdSPPzXES",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://form.naver.com/response/CpJdSPPzXES",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
   "zz-b7b97e122e": {
    "candidate_url": null,
    "destination_checked": false,
@@ -64931,6 +66121,20 @@
    "verification_grade": "C",
    "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
    "verification_status": "unverified"
+  },
+  "zz-b8513e588c": {
+   "candidate_url": "https://www.instagram.com/p/DgooUTRPsk7/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
   },
   "zz-b8ad35db2c": {
    "candidate_url": "https://www.instagram.com/p/DgYwcVTE1Kb/",
@@ -65044,6 +66248,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-bc8ef100ed": {
+   "candidate_url": "https://www.instagram.com/p/DgobGnWpYfV/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-bccc4153be": {
    "candidate_url": "https://www.instagram.com/p/DgeHSNUiNMi",
    "destination_checked": false,
@@ -65072,6 +66290,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-bd2cb1b7e7": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "unknown",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "no_original",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
+   "verification_status": "unverified"
+  },
   "zz-bdde98c2fd": {
    "candidate_url": "https://www.instagram.com/p/DgbXSewNYsH/",
    "destination_checked": false,
@@ -65099,6 +66331,20 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "zz-bfa6485c9f": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "list_page",
+   "verification_evidence_url": "https://event.45000.co.kr/",
+   "verification_grade": "C",
+   "verification_reason": "게시판 목록이나 사이트 첫 화면이라 이 이벤트의 응모 페이지가 아님",
+   "verification_status": "unverified"
   },
   "zz-c02eac6eee": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
@@ -65842,6 +67088,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-d9fcbda21d": {
+   "candidate_url": "https://www.instagram.com/p/DgoMc-4Dx_B/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-dadc7593e5": {
    "candidate_url": "https://www.instagram.com/p/DgWP2Hpn-qv/",
    "destination_checked": false,
@@ -65882,6 +67142,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "zz-dce739028b": {
+   "candidate_url": "https://mvoting.seoul.go.kr/99948",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "error",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "페이지 접속 오류 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
   "zz-dd06a1e97a": {
@@ -66108,6 +67382,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-e22b08a2d1": {
+   "candidate_url": "https://www.instagram.com/p/DgoMuNJD2sC/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-e2442837a5": {
    "candidate_url": "https://www.instagram.com/p/Dgln8LiCZ_j/",
    "destination_checked": false,
@@ -66262,6 +67550,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-e52e500eb9": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "blog",
+   "entry_url": "https://blog.naver.com/theimagine2030/224505793787",
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/theimagine2030/224505793787",
+   "verification_code": "official_page",
+   "verification_evidence_url": "https://blog.naver.com/theimagine2030/224505793787",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
+   "verification_status": "verified"
+  },
   "zz-e5c5dc6cf2": {
    "candidate_url": "https://www.instagram.com/p/DgbYTRuk6Hl/",
    "destination_checked": false,
@@ -66394,6 +67696,34 @@
    "entry_type": "instagram",
    "entry_url": null,
    "last_checked_at": "2026-12-06",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-e9b6620b98": {
+   "candidate_url": "https://www.instagram.com/p/Dgoac7OhSqZ/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "zz-ea3030f835": {
+   "candidate_url": "https://www.instagram.com/p/DgoXKjnE-TC/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -66850,6 +68180,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "zz-f641ab77bd": {
+   "candidate_url": "https://www.instagram.com/p/Dgox0YdErzI/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "zz-f674b2667f": {
    "candidate_url": "https://www.instagram.com/reel/Dgj6x2whMK7/",
    "destination_checked": false,
@@ -67059,6 +68403,20 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "zz-ffce872ac4": {
+   "candidate_url": "https://www.instagram.com/p/DgokuMHEXSf/",
+   "destination_checked": false,
+   "entry_type": "instagram",
+   "entry_url": null,
+   "last_checked_at": "2026-12-07",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
   }
  },
  "history": {
@@ -67244,6 +68602,15 @@
     "new": null,
     "old": "https://form.naver.com/response/51C3svHefgJ",
     "reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)"
+   }
+  ],
+  "dk-b670360624": [
+   {
+    "at": "2026-12-06",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7803&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
+    "reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)"
    }
   ],
   "dk-b978714a35": [
@@ -76908,6 +78275,15 @@
     "reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)"
    }
   ],
+  "nv-43ac0582a6": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://forms.gle/gGq2z16rkhrZ9jqF9",
+    "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
   "nv-4a70e357f8": [
    {
     "at": "2026-12-05",
@@ -76986,6 +78362,13 @@
     "field": "entry_url",
     "new": null,
     "old": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+    "reason": "폼 내용이 이벤트와 일치하지 않음"
+   },
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://forms.gle/ERBUH37ThyA2m7hAA",
     "reason": "폼 내용이 이벤트와 일치하지 않음"
    }
   ],
@@ -103220,6 +104603,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-094fe0174d": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgovMdnCMjt/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-096dc156c3": [
    {
     "at": "2026-12-01",
@@ -103631,6 +105023,15 @@
     "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
    }
   ],
+  "zz-10ef807644": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": "https://form.naver.com/response/Fuq7mOzFGpo",
+    "old": "https://m.site.naver.com/2mnE3",
+    "reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인"
+   }
+  ],
   "zz-116d83e833": [
    {
     "at": "2026-12-01",
@@ -103807,6 +105208,24 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-16819fb648": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoPBuMHzWS/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-16d8d80cab": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://naver.me/FoXLm49g",
+    "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
   "zz-173093cfbc": [
    {
     "at": "2026-12-01",
@@ -103867,6 +105286,15 @@
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/reel/DgPM5w7M_IS/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-1acdc09fdf": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/Dgoadv6C667/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -104000,6 +105428,15 @@
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/p/Dgepm_xHzhH/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-1efbff8501": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgotpNtmjhK/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -104283,6 +105720,24 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-26f35a5dec": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoOb-jPvaw/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-27172d9696": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/Dgolb2ws3zV/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-2725faeba9": [
    {
     "at": "2026-12-04",
@@ -104530,6 +105985,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-2d4c8dba5a": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoVMrCPdel/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-2d67bb4faa": [
    {
     "at": "2026-12-05",
@@ -104630,6 +106094,15 @@
     "new": null,
     "old": "https://www.instagram.com/reel/DgJ1iz0qtL6/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-30cb2f0117": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://naver.me/xnOJbCDu",
+    "reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)"
    }
   ],
   "zz-30eb0b576f": [
@@ -104777,6 +106250,15 @@
     "new": null,
     "old": "https://www.instagram.com/reel/DghRJaVM-ci/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-32c6e111ce": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612070008",
+    "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
    }
   ],
   "zz-32ccc3d6c5": [
@@ -105194,6 +106676,24 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-3d59a502df": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202612060009",
+    "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
+   }
+  ],
+  "zz-3d677287df": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/Dgoqq8wm4Hf/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-3d8f2864ee": [
    {
     "at": "2026-12-01",
@@ -105327,6 +106827,15 @@
     "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
    }
   ],
+  "zz-3fd89d2cbb": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoLwkpBSLZ/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-3fe507f14f": [
    {
     "at": "2026-12-01",
@@ -105358,6 +106867,15 @@
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/p/DgJuppkFJuO/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-407ec203ea": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoF8V6kVcv/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -105422,6 +106940,15 @@
     "new": null,
     "old": "https://naver.me/xsZLRfsX",
     "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
+  "zz-427052380a": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgolvoJkxjW/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-427effe22e": [
@@ -105643,6 +107170,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-49fe880cdd": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://forms.gle/8qqCNGJqQDyuLqKF9",
+    "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
   "zz-4a29e164dc": [
    {
     "at": "2026-12-01",
@@ -105787,12 +107323,30 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-4ef8a0707b": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoTl7qhLTw/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-4f3654bed6": [
    {
     "at": "2026-12-01",
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/p/DgMVzGAvJdP/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-4f8dba59db": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoqjwUGmwM/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -105886,12 +107440,30 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-51bafcbb14": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://pickcon.kr/crew/?from=contestkorea",
+    "reason": "공지는 확인했지만 참여 방법을 찾지 못함"
+   }
+  ],
   "zz-51c0fe32b8": [
    {
     "at": "2026-12-01",
     "field": "entry_url",
     "new": null,
     "old": "https://x.com/BREAKERS_korea/status/2126142895073972508",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-52036f55cd": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoTmigNDmg/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -105947,6 +107519,15 @@
     "new": null,
     "old": "https://www.instagram.com/p/Dge6yUsIbHy/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-535829c613": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://ktcloud.kpii.or.kr",
+    "reason": "게시판 목록이나 사이트 첫 화면이라 이 이벤트의 응모 페이지가 아님"
    }
   ],
   "zz-537ea1afed": [
@@ -106030,6 +107611,15 @@
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/p/DgKDQ8bk-b6/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-55aaf10879": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoRyogD5wM/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -106148,6 +107738,15 @@
     "new": null,
     "old": "https://www.sowonnamu.co.kr/posts/13/594?parentId=55&menuId=56",
     "reason": "폼 내용이 이벤트와 일부 일치"
+   }
+  ],
+  "zz-5a3d8ecb5d": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoRWyuMsQg/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-5a5bb1764f": [
@@ -106283,6 +107882,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-5e594c7c2f": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgohWm7kTM2/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-5e798e1f43": [
    {
     "at": "2026-12-01",
@@ -106355,6 +107963,15 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "zz-618aa18014": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoMqNVo-3Y/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-61d43ce43c": [
    {
     "at": "2026-12-01",
@@ -106379,6 +107996,15 @@
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/p/DgWnYYWj0Pc/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-623ac36f9a": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgovERxBRys/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -106452,6 +108078,15 @@
     "new": null,
     "old": "https://www.instagram.com/p/DgYpF5XDR19/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-642718a4ae": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916&searchQustnrSttusCode=&search_sj_cn=&search_orgNm=&search_code=&search_txt=&qustnr_bgnde=&qustnr_endde=&date_range=&orderBy=&miv_pageNo=1",
+    "old": "https://url.kr/zkme5g",
+    "reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인"
    }
   ],
   "zz-644354ae93": [
@@ -106699,6 +108334,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-6e3b6bc1e6": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://naver.me/FdqaG3j8",
+    "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
   "zz-6eb2a23daf": [
    {
     "at": "2026-12-05",
@@ -106706,6 +108350,15 @@
     "new": null,
     "old": "https://forms.gle/RtkZeZ9YYn7qhBYK7",
     "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
+  "zz-6eca460384": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgnISQVkzOf/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-6ee0fdd225": [
@@ -106758,6 +108411,15 @@
     "new": null,
     "old": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7787&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
     "reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함"
+   }
+  ],
+  "zz-6f5a180f62": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/reel/DgoTB8GlEVM/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-6f62e7ede3": [
@@ -107297,6 +108959,15 @@
     "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
    }
   ],
+  "zz-7e2c6a731e": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://518.org/base/board/read?boardManagementNo=1&boardNo=48460&menuLevel=2&menuNo=9",
+    "reason": "접근이 제한된 페이지 (이벤트 글에 적힌 주소)"
+   }
+  ],
   "zz-7e2df72434": [
    {
     "at": "2026-12-03",
@@ -107461,6 +109132,15 @@
     "field": "entry_type",
     "new": "form",
     "old": "instagram",
+    "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
+  "zz-855a705500": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612070023",
     "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
    }
   ],
@@ -108034,6 +109714,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-997bcc4cc3": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoMwB1jRyc/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-997dbfb507": [
    {
     "at": "2026-12-03",
@@ -108233,6 +109922,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-9fafbb041f": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/Dgopanhzvfo/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-9fb34581e4": [
    {
     "at": "2026-12-02",
@@ -108258,6 +109956,15 @@
     "new": null,
     "old": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040210001&str_no=202611230031",
     "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
+   }
+  ],
+  "zz-a09ec261fa": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoW-gxkVgc/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-a0c8c5ccc4": [
@@ -108308,6 +110015,15 @@
     "new": "form",
     "old": "instagram",
     "reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)"
+   }
+  ],
+  "zz-a2ec0566f4": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/Dgoq13CP3C4/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-a3308f8685": [
@@ -108484,6 +110200,24 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-a7606dd24a": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoMvRPmw6D/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-a79b3b6252": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612040021",
+    "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
+   }
+  ],
   "zz-a79bf54d4b": [
    {
     "at": "2026-12-02",
@@ -108574,6 +110308,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-aa2d7d9a08": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://forms.gle/iLTzHbgVUzi7RDQu8",
+    "reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)"
+   }
+  ],
   "zz-aa4194aee5": [
    {
     "at": "2026-12-01",
@@ -108635,6 +110378,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-ac4aa67643": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoZzfiEz68/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-ac7938de6e": [
    {
     "at": "2026-12-03",
@@ -108681,6 +110433,15 @@
     "new": "form",
     "old": "instagram",
     "reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)"
+   }
+  ],
+  "zz-acbe4a09e0": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://naver.me/FpwbgIFd",
+    "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
    }
   ],
   "zz-ad3968b67f": [
@@ -108796,6 +110557,15 @@
     "new": null,
     "old": "https://www.instagram.com/p/DgcPD2Niejd/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-b35eded2d5": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": "https://www.instagram.com/p/DgoVSV2GbLu/",
+    "old": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7807&page=1&seritemidx=&artistidx=&serboardsort=&search=0&searchstr=",
+    "reason": "공식 공지에서 게시물로 직접 연결 (게시물 내용은 약관·robots상 확인 불가)"
    }
   ],
   "zz-b3928b744b": [
@@ -108929,6 +110699,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-b79f713ccc": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://naver.me/5IfGgG8q",
+    "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
   "zz-b7b97e122e": [
    {
     "at": "2026-12-01",
@@ -108945,6 +110724,15 @@
     "new": null,
     "old": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611270039",
     "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
+   }
+  ],
+  "zz-b8513e588c": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgooUTRPsk7/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-b8ad35db2c": [
@@ -109037,6 +110825,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-bc8ef100ed": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgobGnWpYfV/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-bccc4153be": [
    {
     "at": "2026-12-03",
@@ -109062,6 +110859,15 @@
     "new": null,
     "old": "https://www.instagram.com/p/DgL3_OmH6-S/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-bd2cb1b7e7": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040210001&str_no=202612070027",
+    "reason": "모음 글에서 주최 원문을 하나로 특정하지 못함"
    }
   ],
   "zz-bdde98c2fd": [
@@ -109107,6 +110913,15 @@
     "new": null,
     "old": "https://www.instagram.com/p/DgetJWmEy0c/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-bfa6485c9f": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://event.45000.co.kr/",
+    "reason": "게시판 목록이나 사이트 첫 화면이라 이 이벤트의 응모 페이지가 아님"
    }
   ],
   "zz-c02eac6eee": [
@@ -109910,6 +111725,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-d9fcbda21d": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoMc-4Dx_B/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-da34f8f6ac": [
    {
     "at": "2026-12-01",
@@ -109969,6 +111793,15 @@
     "new": null,
     "old": "https://x.com/by4m_studio/status/2125485435350876241",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-dce739028b": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://mvoting.seoul.go.kr/99948",
+    "reason": "페이지 접속 오류 (이벤트 글에 적힌 주소)"
    }
   ],
   "zz-dd06a1e97a": [
@@ -110199,6 +112032,15 @@
     "new": null,
     "old": "https://www.instagram.com/p/DgKKUzURfX7/",
     "reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함"
+   }
+  ],
+  "zz-e22b08a2d1": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoMuNJD2sC/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
   "zz-e2442837a5": [
@@ -110453,6 +112295,24 @@
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/p/DgWgf8Ai8Ek/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-e9b6620b98": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/Dgoac7OhSqZ/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-ea3030f835": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgoXKjnE-TC/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
@@ -110839,6 +112699,15 @@
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ],
+  "zz-f641ab77bd": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/Dgox0YdErzI/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
   "zz-f674b2667f": [
    {
     "at": "2026-12-06",
@@ -111096,6 +112965,15 @@
     "field": "entry_url",
     "new": null,
     "old": "https://www.instagram.com/p/DgZguP6D6KG/",
+    "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
+   }
+  ],
+  "zz-ffce872ac4": [
+   {
+    "at": "2026-12-07",
+    "field": "entry_url",
+    "new": null,
+    "old": "https://www.instagram.com/p/DgokuMHEXSf/",
     "reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음"
    }
   ]
@@ -113573,6 +115451,10 @@
    "at": "2026-12-06",
    "status": "error"
   },
+  "https://518.org/base/board/read?boardManagementNo=1&boardNo=48460&menuLevel=2&menuNo=9": {
+   "at": "2026-12-07",
+   "status": "forbidden"
+  },
   "https://aitestbed.kr/ai-event": {
    "at": "2026-12-05",
    "status": "error"
@@ -114159,6 +116041,10 @@
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSce7sXn84DglTpkpWRtAtPH7lcM3QpLKuVsYsTOuynLuEfazA/viewform": {
    "at": "2026-11-09",
+   "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScevxlFbGmD5wbPUIImie0FyshdVpSd3l62adUOTVBWg8xjJw/viewform": {
+   "at": "2026-12-07",
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScfGycLfBcQwdqOMd_YyuYDPd-N8ZY0-i0oUG-PsMHBZ5ORSQ/viewform": {
@@ -117345,6 +119231,10 @@
    "at": "2026-12-01",
    "status": "login"
   },
+  "https://form.naver.com/response/wSFdkV7Sna": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
   "https://gifthada.kr/": {
    "at": "2026-12-01",
    "status": "forbidden"
@@ -117448,6 +119338,10 @@
   "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383": {
    "at": "2026-12-01",
    "status": "robots"
+  },
+  "https://mvoting.seoul.go.kr/99948": {
+   "at": "2026-12-07",
+   "status": "error"
   },
   "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=99381": {
    "at": "2026-11-25",
@@ -121527,6 +123421,10 @@
   },
   "https://www.mrblog.net/campaigns/1157331": {
    "at": "2026-12-04",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1157334": {
+   "at": "2026-12-07",
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1157362": {
@@ -128489,6 +130387,10 @@
    "at": "2026-11-20",
    "status": "login"
   },
+  "https://www.reviewnote.co.kr/campaigns/1551632": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
   "https://www.reviewnote.co.kr/campaigns/1551642": {
    "at": "2026-11-27",
    "status": "login"
@@ -134337,7 +136239,23 @@
    "at": "2026-12-07",
    "status": "login"
   },
+  "https://www.reviewnote.co.kr/campaigns/1580779": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
   "https://www.reviewnote.co.kr/campaigns/1580780": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1580838": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1580875": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581019": {
    "at": "2026-12-07",
    "status": "login"
   },
@@ -134345,8 +136263,52 @@
    "at": "2026-12-02",
    "status": "login"
   },
+  "https://www.reviewnote.co.kr/campaigns/1581067": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581126": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581161": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581220": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581225": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
   "https://www.reviewnote.co.kr/campaigns/1581244": {
    "at": "2026-12-02",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581256": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581270": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581302": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581312": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581454": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1581563": {
+   "at": "2026-12-07",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1582149": {
@@ -134970,6 +136932,10 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1589507": {
+   "at": "2026-12-07",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1589768": {
    "at": "2026-12-07",
    "status": "login"
   },
