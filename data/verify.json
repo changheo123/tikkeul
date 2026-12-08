@@ -1330,20 +1330,6 @@
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
-  "dk-c085f22fe1": {
-   "candidate_url": "https://form.naver.com/response/3XsDNzAHpAe",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-07",
-   "link_evidence": "event_text",
-   "original_url": null,
-   "verification_code": "form_login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
-   "verification_status": "needs_review"
-  },
   "dk-c2a4934afd": {
    "candidate_url": "https://form.naver.com/response/J1XXCbSo2eK",
    "destination_checked": false,
@@ -22246,6 +22232,20 @@
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
   },
+  "nv-7253943d7d": {
+   "candidate_url": "https://form.naver.com/response/GwU6sGLussh",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-08",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/GwU6sGLussh",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-7261665441": {
    "candidate_url": null,
    "destination_checked": false,
@@ -30127,6 +30127,20 @@
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
+  },
+  "nv-e4bc80b12a": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSdQmKxXeNm7l7BLZ1sVaZLqQJtB6cfci9HdTPW5wOWj5QjbFg/viewform",
+   "last_checked_at": "2026-12-08",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/somdayinmay/224509106383",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/somdayinmay/224509106383",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
   },
   "nv-e4d938ae52": {
    "candidate_url": null,
