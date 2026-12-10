@@ -1223,13 +1223,13 @@
    "destination_checked": false,
    "entry_type": "form",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "form_content",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "event_text",
    "original_url": null,
-   "verification_code": "form_self",
-   "verification_evidence_url": "https://form.naver.com/response/9HliN4OPqzM",
+   "verification_code": "form_login",
+   "verification_evidence_url": null,
    "verification_grade": "B",
-   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
   "dk-8709a4796c": {
@@ -1601,13 +1601,13 @@
    "destination_checked": false,
    "entry_type": "form",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "event_text",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "form_content",
    "original_url": null,
-   "verification_code": "form_login",
-   "verification_evidence_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://form.naver.com/response/895a3ZiylFa",
    "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
   "dk-d22a475013": {
@@ -1643,13 +1643,13 @@
    "destination_checked": false,
    "entry_type": "form",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "form_content",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "event_text",
    "original_url": null,
-   "verification_code": "form_self",
-   "verification_evidence_url": "https://form.naver.com/response/HbpFA1CLWnR",
+   "verification_code": "form_login",
+   "verification_evidence_url": null,
    "verification_grade": "B",
-   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
   "dk-dd66c03491": {
@@ -1763,6 +1763,20 @@
    "verification_grade": "B",
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
+  },
+  "dk-f704e9e55b": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "other",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "sns_profile",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "특정 게시물이 아닌 계정 주소라 이벤트와의 연결을 확인하지 못함",
+   "verification_status": "unverified"
   },
   "dk-f9e9123754": {
    "candidate_url": "https://form.naver.com/response/1RB3s9kH72A",
@@ -4079,7 +4093,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -4443,7 +4457,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -5297,7 +5311,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -5381,7 +5395,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -9161,7 +9175,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -9931,7 +9945,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -11219,7 +11233,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "aggregator_login",
@@ -12997,7 +13011,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -13356,6 +13370,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "mb-0b84569971": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158843",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-16a537937c": {
    "candidate_url": "https://www.mrblog.net/campaigns/1158854",
    "destination_checked": false,
@@ -13384,12 +13412,82 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-1c9e9fd6f3": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159431",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-35487f3d3a": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158872",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-354fbe6843": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159093",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-415a36d8f7": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159155",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-09",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-4168d06d36": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159006",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-44aed92b86": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158954",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -13426,12 +13524,110 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-583b58693e": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159030",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-5d82ab82de": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159098",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-5dddf1bacf": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159032",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-5f68b5ac90": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158892",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-6694c66138": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158855",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-6c80583aa6": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158869",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-752124cb39": {
    "candidate_url": "https://www.mrblog.net/campaigns/1158946",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-10",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-767c82485e": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158878",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -13454,12 +13650,40 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-82f6c97330": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159013",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-84e99ecd11": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159928",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-10",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-8a5d52e62c": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158841",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -13510,6 +13734,62 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-a03b26e1ef": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159003",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-a1cfe56ccd": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159993",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-a3dcd42e51": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158865",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-ad7a22440a": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158963",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-ae84bb5cc5": {
    "candidate_url": "https://www.mrblog.net/campaigns/1158911",
    "destination_checked": false,
@@ -13538,12 +13818,96 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-af57f1e1bd": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158939",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-b708628941": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158833",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-bf7ae4672d": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158919",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-c1e4546fab": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159164",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-09",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-c5553b8106": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158952",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-c6bee8eb5e": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159717",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-cd923a3b6c": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158836",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -13566,6 +13930,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-d0215cf2df": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158850",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-d02fa2d3fd": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159294",
    "destination_checked": false,
@@ -13580,12 +13958,54 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-e4ade52165": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158834",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-e66f436b9d": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159509",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-10",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-e80915933b": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158848",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-f33414c854": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159028",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -14817,7 +15237,7 @@
    "destination_checked": false,
    "entry_type": "form",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "event_text",
    "original_url": null,
    "verification_code": "form_login",
@@ -33339,7 +33759,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -33395,7 +33815,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -33479,7 +33899,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -33759,7 +34179,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -33787,7 +34207,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -33983,7 +34403,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -34123,7 +34543,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -34207,7 +34627,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -34305,7 +34725,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -34627,7 +35047,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -34669,7 +35089,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -34837,7 +35257,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -35201,7 +35621,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -35355,7 +35775,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -36615,7 +37035,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -36699,7 +37119,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -37343,7 +37763,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -37357,7 +37777,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -38099,7 +38519,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -38351,7 +38771,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -38365,7 +38785,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -38491,7 +38911,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -38585,18 +39005,18 @@
    "verification_status": "unverified"
   },
   "rn-38e677df92": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573266",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573266",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-38e71bf601": {
    "candidate_url": null,
@@ -38823,18 +39243,18 @@
    "verification_status": "unverified"
   },
   "rn-3a822e874d": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581029",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581029",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-3aa4588773": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1586549",
@@ -38851,18 +39271,18 @@
    "verification_status": "needs_review"
   },
   "rn-3adedb484b": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574313",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574313",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-3aecf8e22a": {
    "candidate_url": null,
@@ -39117,18 +39537,18 @@
    "verification_status": "needs_review"
   },
   "rn-3e1fdeefe3": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1579949",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1579949",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-3e5073a3ba": {
    "candidate_url": null,
@@ -39159,32 +39579,32 @@
    "verification_status": "needs_review"
   },
   "rn-3e717979d0": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1562359",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1562359",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-3e741fa1b4": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1572737",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1572737",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-3eaad36daa": {
    "candidate_url": null,
@@ -39327,18 +39747,18 @@
    "verification_status": "needs_review"
   },
   "rn-3fe25d974c": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573231",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573231",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-4022c6d5ca": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1576045",
@@ -39551,18 +39971,18 @@
    "verification_status": "needs_review"
   },
   "rn-419060a08e": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1554096",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1554096",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-41ac5a16e8": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1588168",
@@ -39663,18 +40083,18 @@
    "verification_status": "needs_review"
   },
   "rn-42a0c510d8": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573817",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573817",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-42fa2e66d8": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1585428",
@@ -39803,18 +40223,18 @@
    "verification_status": "needs_review"
   },
   "rn-448edd9d49": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1572894",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1572894",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-452b8778c1": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581784",
@@ -39831,18 +40251,18 @@
    "verification_status": "needs_review"
   },
   "rn-454f464a47": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1572874",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1572874",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-45572460e9": {
    "candidate_url": null,
@@ -40269,7 +40689,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -40433,18 +40853,18 @@
    "verification_status": "unverified"
   },
   "rn-4bd6d5c586": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1572910",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1572910",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-4bf9b41b43": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1593361",
@@ -40563,7 +40983,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -40647,7 +41067,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -40783,18 +41203,18 @@
    "verification_status": "unverified"
   },
   "rn-505a1f1bf3": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574762",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574762",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-5065b3d1b4": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1577392",
@@ -40899,7 +41319,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -41039,7 +41459,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -41403,7 +41823,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -41879,7 +42299,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -42015,18 +42435,18 @@
    "verification_status": "needs_review"
   },
   "rn-5e52dd4d64": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575620",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575620",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-5e8b84efd6": {
    "candidate_url": null,
@@ -42061,7 +42481,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -42201,7 +42621,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -42393,18 +42813,18 @@
    "verification_status": "needs_review"
   },
   "rn-6327146603": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1568580",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1568580",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-6371868aea": {
    "candidate_url": null,
@@ -42869,18 +43289,18 @@
    "verification_status": "needs_review"
   },
   "rn-699629937d": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573099",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573099",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-6a222a29ad": {
    "candidate_url": null,
@@ -42943,7 +43363,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -43419,7 +43839,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -43573,7 +43993,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -43779,18 +44199,18 @@
    "verification_status": "needs_review"
   },
   "rn-737fb3cf50": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574485",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574485",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-739281f466": {
    "candidate_url": null,
@@ -43839,7 +44259,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -43933,18 +44353,18 @@
    "verification_status": "needs_review"
   },
   "rn-74c0de2a31": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573086",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573086",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-74cc13f92d": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575884",
@@ -44199,18 +44619,18 @@
    "verification_status": "unverified"
   },
   "rn-77482cf492": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1570624",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1570624",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-777c54ac97": {
    "candidate_url": null,
@@ -44357,7 +44777,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -44441,7 +44861,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -44493,18 +44913,18 @@
    "verification_status": "unverified"
   },
   "rn-7a403c65b2": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573093",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573093",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-7a4bf94b43": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1586127",
@@ -44525,7 +44945,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -44539,7 +44959,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -44703,18 +45123,18 @@
    "verification_status": "needs_review"
   },
   "rn-7cb0ddbbd2": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575705",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575705",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-7cc0a3ed22": {
    "candidate_url": null,
@@ -44735,7 +45155,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -44749,7 +45169,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -44829,25 +45249,25 @@
    "verification_status": "unverified"
   },
   "rn-7e0e6aec65": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574264",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574264",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-7e10fbc570": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1571374",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -44941,18 +45361,18 @@
    "verification_status": "needs_review"
   },
   "rn-7f8aefab29": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1568573",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1568573",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-7f8bb6a1d0": {
    "candidate_url": null,
@@ -45081,18 +45501,18 @@
    "verification_status": "needs_review"
   },
   "rn-8148964a23": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575136",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575136",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-814f251fae": {
    "candidate_url": null,
@@ -45109,18 +45529,18 @@
    "verification_status": "unverified"
   },
   "rn-8167ec58b9": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575564",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575564",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-8168e99e5a": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1569970",
@@ -45137,18 +45557,18 @@
    "verification_status": "needs_review"
   },
   "rn-81af7490fb": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573723",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573723",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-81b6e74d15": {
    "candidate_url": null,
@@ -45473,18 +45893,18 @@
    "verification_status": "needs_review"
   },
   "rn-84950f3f89": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573090",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573090",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-84e3427c01": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1587082",
@@ -45505,7 +45925,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -45739,18 +46159,18 @@
    "verification_status": "unverified"
   },
   "rn-876f458d15": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1545613",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1545613",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-87b1128677": {
    "candidate_url": null,
@@ -46009,7 +46429,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -46037,7 +46457,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -46075,18 +46495,18 @@
    "verification_status": "unverified"
   },
   "rn-8bcd4323fd": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575742",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575742",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-8be1594ca4": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1586832",
@@ -46369,18 +46789,18 @@
    "verification_status": "unverified"
   },
   "rn-8eb4d508fa": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575840",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575840",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-8ec5e5afb3": {
    "candidate_url": null,
@@ -46789,18 +47209,18 @@
    "verification_status": "needs_review"
   },
   "rn-9498d65f11": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573137",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573137",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-94ab4994b5": {
    "candidate_url": null,
@@ -46929,18 +47349,18 @@
    "verification_status": "needs_review"
   },
   "rn-95a4fd7a56": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573401",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573401",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-95a85d367e": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1580646",
@@ -46989,7 +47409,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -47125,18 +47545,18 @@
    "verification_status": "needs_review"
   },
   "rn-97b2792f77": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573996",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573996",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-981fa4cae5": {
    "candidate_url": null,
@@ -47321,18 +47741,18 @@
    "verification_status": "unverified"
   },
   "rn-9a6dca9d82": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573198",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573198",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-9a70ecb513": {
    "candidate_url": null,
@@ -47461,18 +47881,18 @@
    "verification_status": "unverified"
   },
   "rn-9b676c3310": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573096",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573096",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-9b7952484d": {
    "candidate_url": null,
@@ -47965,18 +48385,18 @@
    "verification_status": "unverified"
   },
   "rn-a1e9304cad": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574052",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574052",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-a1f5fd77a6": {
    "candidate_url": null,
@@ -47993,18 +48413,18 @@
    "verification_status": "unverified"
   },
   "rn-a1f99063a6": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1569175",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1569175",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-a254ee0404": {
    "candidate_url": null,
@@ -48263,7 +48683,7 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -48455,18 +48875,18 @@
    "verification_status": "needs_review"
   },
   "rn-a6a47ec689": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573531",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573531",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-a6d9f36c68": {
    "candidate_url": null,
@@ -48735,18 +49155,18 @@
    "verification_status": "unverified"
   },
   "rn-a9fd42b9be": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574855",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574855",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-aa42f2b9ad": {
    "candidate_url": null,
@@ -48931,18 +49351,18 @@
    "verification_status": "needs_review"
   },
   "rn-ac919fb659": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574536",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574536",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-acdd3a9278": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1589371",
@@ -49295,18 +49715,18 @@
    "verification_status": "unverified"
   },
   "rn-b0e912788c": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574066",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574066",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-b124cf2120": {
    "candidate_url": null,
@@ -49477,18 +49897,18 @@
    "verification_status": "needs_review"
   },
   "rn-b315519a58": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573444",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573444",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-b35996f89c": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1560037",
@@ -49575,18 +49995,18 @@
    "verification_status": "unverified"
   },
   "rn-b451a6153b": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573660",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573660",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-b477b7dc59": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1587364",
@@ -49981,18 +50401,18 @@
    "verification_status": "unverified"
   },
   "rn-b7e2ce8e3e": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575932",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575932",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-b8037763d2": {
    "candidate_url": null,
@@ -50429,18 +50849,18 @@
    "verification_status": "needs_review"
   },
   "rn-bea75c4717": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574897",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574897",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-bebfcab3d7": {
    "candidate_url": null,
@@ -50667,18 +51087,18 @@
    "verification_status": "needs_review"
   },
   "rn-c10047513d": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575028",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575028",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-c114f9c841": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1580052",
@@ -50821,18 +51241,18 @@
    "verification_status": "needs_review"
   },
   "rn-c1eb17fd44": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573254",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573254",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-c2333f1386": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1584070",
@@ -51115,18 +51535,18 @@
    "verification_status": "unverified"
   },
   "rn-c6ca98345d": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1570979",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1570979",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-c6cbf4ea27": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1588644",
@@ -51703,18 +52123,18 @@
    "verification_status": "unverified"
   },
   "rn-ccdc909190": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575344",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575344",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-cd16c70c03": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1579753",
@@ -52781,18 +53201,18 @@
    "verification_status": "unverified"
   },
   "rn-d85feac5a0": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575999",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575999",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-d86fe2e119": {
    "candidate_url": null,
@@ -52907,18 +53327,18 @@
    "verification_status": "needs_review"
   },
   "rn-da6c89a164": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1549340",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1549340",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-da7ff0c3c8": {
    "candidate_url": null,
@@ -52935,18 +53355,18 @@
    "verification_status": "unverified"
   },
   "rn-dac6c1363d": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1581244",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1581244",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-dafe458d1b": {
    "candidate_url": null,
@@ -53047,32 +53467,32 @@
    "verification_status": "unverified"
   },
   "rn-db9a186269": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573380",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573380",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-dbb6793e6d": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573130",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573130",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-dc4886b30e": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1586542",
@@ -53117,32 +53537,32 @@
    "verification_status": "needs_review"
   },
   "rn-dc8ca15771": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573156",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573156",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-dcab186c2b": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1573098",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573098",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-dcb3185d57": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1584154",
@@ -53901,18 +54321,18 @@
    "verification_status": "needs_review"
   },
   "rn-e3d61d8c09": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1579940",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1579940",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-e40e7ba062": {
    "candidate_url": null,
@@ -54097,18 +54517,18 @@
    "verification_status": "needs_review"
   },
   "rn-e4dde98236": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1575220",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1575220",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-e521c8ee65": {
    "candidate_url": null,
@@ -54125,18 +54545,18 @@
    "verification_status": "unverified"
   },
   "rn-e5bc9ceed0": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1579970",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1579970",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-e5f0b548af": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1593408",
@@ -54293,18 +54713,18 @@
    "verification_status": "unverified"
   },
   "rn-e8723f54f7": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574753",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574753",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-e876cc21fd": {
    "candidate_url": null,
@@ -54409,13 +54829,13 @@
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "partial_match",
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
+   "verification_code": "partial",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1573064",
    "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_reason": "페이지가 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "rn-ea446b832f": {
@@ -54461,18 +54881,18 @@
    "verification_status": "unverified"
   },
   "rn-eac0e18278": {
-   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1574607",
+   "candidate_url": null,
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
-   "link_evidence": "source_row",
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
    "original_url": null,
-   "verification_code": "login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
-   "verification_status": "needs_review"
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://www.reviewnote.co.kr/campaigns/1574607",
+   "verification_grade": "C",
+   "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
+   "verification_status": "unverified"
   },
   "rn-eae4c7d9d4": {
    "candidate_url": null,
@@ -56775,7 +57195,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -56915,7 +57335,7 @@
    "destination_checked": false,
    "entry_type": "form",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "event_text",
    "original_url": null,
    "verification_code": "form_forbidden",
@@ -57442,6 +57862,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-23c366949c": {
+   "candidate_url": "https://www.youtube.com/watch?v=GDIDCoPTXKY",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-23dacd00e5": {
    "candidate_url": null,
    "destination_checked": false,
@@ -57559,7 +57993,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -57741,7 +58175,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -58973,7 +59407,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -59276,6 +59710,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-5e1922abea": {
+   "candidate_url": "https://www.youtube.com/watch?v=rK0uHQLBxTU",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-5e1c17051e": {
    "candidate_url": "https://www.youtube.com/watch?v=VdA9RGXdw3U",
    "destination_checked": false,
@@ -59393,7 +59841,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -59645,7 +60093,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -60079,7 +60527,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -61479,7 +61927,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -61668,6 +62116,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-b6b0b348af": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSeK2OmbvHLAHqTREcPs5txdFyL0SqTadRuSlwb8JTpKxLXypw/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSeK2OmbvHLAHqTREcPs5txdFyL0SqTadRuSlwb8JTpKxLXypw/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "yv-b6f847e5ad": {
@@ -62062,6 +62524,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-c0f3c724bb": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSfK8hz8RxrxVlFbFn9suMwAK7NEp1GTEWMqguf89s2d9ms7bw/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
   "yv-c1ec74a258": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdS9MHzeUGlXlheFrdq-gE_nFtd6hbp-EFomLs5OZNhc_Mj-Q/viewform",
    "destination_checked": false,
@@ -62417,7 +62893,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -62725,7 +63201,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -63103,7 +63579,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -63789,7 +64265,7 @@
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -65497,7 +65973,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -65861,7 +66337,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -66183,7 +66659,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -67191,7 +67667,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "no_original",
@@ -67807,7 +68283,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -68311,7 +68787,7 @@
    "destination_checked": false,
    "entry_type": "unknown",
    "entry_url": null,
-   "last_checked_at": "2026-12-04",
+   "last_checked_at": "2026-12-11",
    "link_evidence": null,
    "original_url": null,
    "verification_code": "no_original",
@@ -68675,7 +69151,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -69319,7 +69795,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -69655,7 +70131,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -70285,7 +70761,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -70509,7 +70985,7 @@
    "destination_checked": false,
    "entry_type": "instagram",
    "entry_url": null,
-   "last_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -93026,6 +93502,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-38e677df92": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573266",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-38ea8283c8": [
    {
     "at": "2026-11-30",
@@ -93302,6 +93794,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-3a822e874d": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1581029",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-3aac099593": [
    {
     "at": "2026-12-09",
@@ -93376,6 +93884,22 @@
    },
    {
     "at": "2026-12-02",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-3adedb484b": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574313",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -93907,6 +94431,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-3e1fdeefe3": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1579949",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-3e26ce380b": [
    {
     "at": "2026-11-30",
@@ -93914,6 +94454,38 @@
     "new": "B",
     "old": "C",
     "reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)"
+   }
+  ],
+  "rn-3e717979d0": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1562359",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-3e741fa1b4": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1572737",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
   "rn-3e7e922a4d": [
@@ -94105,6 +94677,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-3fe25d974c": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573231",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-400424658c": [
    {
     "at": "2026-11-25",
@@ -94242,6 +94830,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-419060a08e": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1554096",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-41bb3f6c4c": [
    {
     "at": "2026-11-25",
@@ -94357,6 +94961,22 @@
    },
    {
     "at": "2026-11-20",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-42a0c510d8": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573817",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -94598,6 +95218,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-448edd9d49": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1572894",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-44b5fe4bc7": [
    {
     "at": "2026-12-01",
@@ -94630,6 +95266,22 @@
     "new": "B",
     "old": "C",
     "reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)"
+   }
+  ],
+  "rn-454f464a47": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1572874",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
   "rn-456259e3e6": [
@@ -95535,6 +96187,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-4bd6d5c586": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1572910",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-4bfae5757a": [
    {
     "at": "2026-11-20",
@@ -96119,6 +96787,22 @@
    },
    {
     "at": "2026-12-02",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-505a1f1bf3": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574762",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -97847,6 +98531,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-5e52dd4d64": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575620",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-5e7611789d": [
    {
     "at": "2026-11-21",
@@ -98301,6 +99001,22 @@
     "new": "B",
     "old": "C",
     "reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)"
+   }
+  ],
+  "rn-6327146603": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1568580",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
   "rn-63539b6f11": [
@@ -98856,6 +99572,22 @@
    },
    {
     "at": "2026-11-21",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-699629937d": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573099",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -99931,6 +100663,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-737fb3cf50": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574485",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-7387e4e837": [
    {
     "at": "2026-11-25",
@@ -100078,6 +100826,22 @@
    },
    {
     "at": "2026-12-03",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-74c0de2a31": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573086",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -100372,6 +101136,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-77482cf492": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1570624",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-77cca57c7f": [
    {
     "at": "2026-12-03",
@@ -100633,6 +101413,22 @@
    },
    {
     "at": "2026-11-24",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-7a403c65b2": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573093",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -100970,6 +101766,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-7cb0ddbbd2": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575705",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-7cd31b1f5a": [
    {
     "at": "2026-11-27",
@@ -101183,6 +101995,22 @@
    },
    {
     "at": "2026-11-19",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-7e0e6aec65": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574264",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -101424,6 +102252,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-7f8aefab29": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1568573",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-7f8d3725dc": [
    {
     "at": "2026-12-06",
@@ -101618,6 +102462,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-8148964a23": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575136",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-814b676611": [
    {
     "at": "2026-12-02",
@@ -101659,6 +102519,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-8167ec58b9": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575564",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-819a18361e": [
    {
     "at": "2026-11-24",
@@ -101666,6 +102542,22 @@
     "new": "B",
     "old": "C",
     "reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)"
+   }
+  ],
+  "rn-81af7490fb": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573723",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
   "rn-81b74a8318": [
@@ -102115,6 +103007,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-84950f3f89": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573090",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-849ae5e87f": [
    {
     "at": "2026-12-02",
@@ -102376,6 +103284,22 @@
    },
    {
     "at": "2026-11-26",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-876f458d15": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1545613",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -103053,6 +103977,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-8bcd4323fd": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575742",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-8bf58e85ec": [
    {
     "at": "2026-12-09",
@@ -103458,6 +104398,22 @@
    },
    {
     "at": "2026-11-23",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-8eb4d508fa": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575840",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -104259,6 +105215,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-9498d65f11": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573137",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-94b4c0bd7a": [
    {
     "at": "2026-12-02",
@@ -104319,6 +105291,22 @@
    },
    {
     "at": "2026-11-26",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-95a4fd7a56": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573401",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -104488,6 +105476,22 @@
    },
    {
     "at": "2026-11-24",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-97b2792f77": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573996",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -104763,6 +105767,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-9a6dca9d82": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573198",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-9a7ad5f2b5": [
    {
     "at": "2026-12-10",
@@ -104869,6 +105889,22 @@
    },
    {
     "at": "2026-11-29",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-9b676c3310": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573096",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -105521,6 +106557,38 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-a1e9304cad": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574052",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-a1f99063a6": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1569175",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-a215ffbf4f": [
    {
     "at": "2026-11-26",
@@ -105917,6 +106985,22 @@
    },
    {
     "at": "2026-11-30",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-a6a47ec689": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573531",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -106329,6 +107413,22 @@
     "reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)"
    }
   ],
+  "rn-a9fd42b9be": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574855",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-aa08c8777b": [
    {
     "at": "2026-11-16",
@@ -106679,6 +107779,22 @@
    },
    {
     "at": "2026-11-27",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-ac919fb659": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574536",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -107118,6 +108234,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-b0e912788c": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574066",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-b112d2d64e": [
    {
     "at": "2026-11-29",
@@ -107394,6 +108526,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-b315519a58": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573444",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-b319e2a97c": [
    {
     "at": "2026-11-27",
@@ -107477,6 +108625,22 @@
    },
    {
     "at": "2026-11-19",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-b451a6153b": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573660",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -107831,6 +108995,22 @@
    },
    {
     "at": "2026-12-06",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-b7e2ce8e3e": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575932",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -108460,6 +109640,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-bea75c4717": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574897",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-befd630c37": [
    {
     "at": "2026-11-25",
@@ -108677,6 +109873,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-c10047513d": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575028",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-c1036f1d7c": [
    {
     "at": "2026-11-30",
@@ -108801,6 +110013,22 @@
    },
    {
     "at": "2026-11-24",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-c1eb17fd44": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573254",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -109271,6 +110499,22 @@
    },
    {
     "at": "2026-11-29",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-c6ca98345d": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1570979",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -109853,6 +111097,22 @@
    },
    {
     "at": "2026-12-02",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-ccdc909190": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575344",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -111164,6 +112424,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-d85feac5a0": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575999",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-d880c2c0e6": [
    {
     "at": "2026-12-02",
@@ -111436,6 +112712,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-da6c89a164": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1549340",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-da7ff0c3c8": [
    {
     "at": "2026-12-10",
@@ -111500,6 +112792,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-dac6c1363d": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1581244",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-db1594d441": [
    {
     "at": "2026-11-26",
@@ -111557,6 +112865,38 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-db9a186269": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573380",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-dbb6793e6d": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573130",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-dbe10d975e": [
    {
     "at": "2026-12-09",
@@ -111567,6 +112907,38 @@
    },
    {
     "at": "2026-12-09",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-dc8ca15771": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573156",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-dcab186c2b": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1573098",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -112176,6 +113548,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-e3d61d8c09": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1579940",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-e404c376b8": [
    {
     "at": "2026-12-09",
@@ -112361,6 +113749,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-e4dde98236": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1575220",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-e4f1719cd3": [
    {
     "at": "2026-11-29",
@@ -112460,6 +113864,22 @@
    },
    {
     "at": "2026-11-25",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-e5bc9ceed0": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1579970",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -112754,6 +114174,22 @@
     "reason": "페이지와 이벤트의 일치를 확인하지 못함"
    }
   ],
+  "rn-e8723f54f7": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574753",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
   "rn-e881a93de6": [
    {
     "at": "2026-11-27",
@@ -113036,6 +114472,22 @@
    },
    {
     "at": "2026-11-21",
+    "field": "verification_grade",
+    "new": "C",
+    "old": "B",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   }
+  ],
+  "rn-eac0e18278": [
+   {
+    "at": "2026-12-11",
+    "field": "candidate_url",
+    "new": null,
+    "old": "https://www.reviewnote.co.kr/campaigns/1574607",
+    "reason": "페이지와 이벤트의 일치를 확인하지 못함"
+   },
+   {
+    "at": "2026-12-11",
     "field": "verification_grade",
     "new": "C",
     "old": "B",
@@ -131380,6 +132832,10 @@
    "at": "2026-12-05",
    "status": "login"
   },
+  "https://form.naver.com/response/9HliN4OPqzM": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://form.naver.com/response/9U7gQiVoRtZ": {
    "at": "2026-11-24",
    "status": "login"
@@ -131870,6 +133326,10 @@
   },
   "https://form.naver.com/response/HaOOHwY6AVE": {
    "at": "2026-12-06",
+   "status": "login"
+  },
+  "https://form.naver.com/response/HbpFA1CLWnR": {
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://form.naver.com/response/HeVie44l0ll": {
@@ -136996,11 +138456,63 @@
    "at": "2026-12-10",
    "status": "login"
   },
+  "https://www.mrblog.net/campaigns/1158833": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158834": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158836": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158841": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158843": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://www.mrblog.net/campaigns/1158844": {
    "at": "2026-12-08",
    "status": "login"
   },
+  "https://www.mrblog.net/campaigns/1158848": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158850": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://www.mrblog.net/campaigns/1158854": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158855": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158865": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158869": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158872": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158878": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158892": {
    "at": "2026-12-11",
    "status": "login"
   },
@@ -137012,12 +138524,56 @@
    "at": "2026-12-08",
    "status": "login"
   },
+  "https://www.mrblog.net/campaigns/1158919": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://www.mrblog.net/campaigns/1158935": {
    "at": "2026-12-10",
    "status": "login"
   },
+  "https://www.mrblog.net/campaigns/1158939": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://www.mrblog.net/campaigns/1158946": {
    "at": "2026-12-10",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158952": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158954": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1158963": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159003": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159006": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159013": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159028": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159030": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159032": {
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1159037": {
@@ -137026,6 +138582,14 @@
   },
   "https://www.mrblog.net/campaigns/1159040": {
    "at": "2026-12-10",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159093": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159098": {
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1159147": {
@@ -137060,8 +138624,16 @@
    "at": "2026-12-10",
    "status": "login"
   },
+  "https://www.mrblog.net/campaigns/1159431": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://www.mrblog.net/campaigns/1159509": {
    "at": "2026-12-10",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159717": {
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1159889": {
@@ -137070,6 +138642,10 @@
   },
   "https://www.mrblog.net/campaigns/1159928": {
    "at": "2026-12-10",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159993": {
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.mule.co.kr/bbs/info/base?v=v&idx=69631507": {
@@ -146881,7 +148457,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1563354": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1563376": {
@@ -147709,7 +149285,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1568106": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1568123": {
@@ -148341,7 +149917,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1570773": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1570792": {
@@ -148557,7 +150133,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1572271": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1572281": {
@@ -148621,7 +150197,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1572870": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1572874": {
@@ -148633,7 +150209,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1572901": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1572910": {
@@ -148661,7 +150237,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573087": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573090": {
@@ -148697,11 +150273,11 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573118": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573129": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573130": {
@@ -148725,7 +150301,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573145": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573151": {
@@ -148825,7 +150401,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573800": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1573817": {
@@ -148873,7 +150449,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1574218": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1574264": {
@@ -148893,7 +150469,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1574377": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1574464": {
@@ -149013,7 +150589,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575084": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575136": {
@@ -149041,7 +150617,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575354": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575430": {
@@ -149065,7 +150641,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575712": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575742": {
@@ -149101,7 +150677,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575852": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575853": {
@@ -149145,7 +150721,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575994": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1575999": {
@@ -149773,7 +151349,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1579945": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1579949": {
@@ -149781,11 +151357,11 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1579951": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1579963": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1579967": {
@@ -150073,7 +151649,7 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1580759": {
-   "at": "2026-12-02",
+   "at": "2026-12-11",
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1580769": {
