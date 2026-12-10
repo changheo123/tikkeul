@@ -578,6 +578,8 @@
   "nv-6502716273": "nv-0143356e70",
   "nv-653bb56bc6": "nv-12112e3075",
   "nv-657262caa0": "nv-0143356e70",
+  "nv-65a6afa30e": "eh-36d8ef1139",
+  "nv-65dcf7bde1": "nv-4272128978",
   "nv-66708b59fc": "nv-15dc3d3423",
   "nv-669b1180a2": "dk-722eb4d18f",
   "nv-66afb4d317": "nv-43510ebf6b",
@@ -820,6 +822,7 @@
   "nv-abd5854a22": "ck-489046eacf",
   "nv-abe755e1dd": "dk-6834c2b41d",
   "nv-abf3c80284": "nv-79f85bf70d",
+  "nv-ac31a2c59f": "dk-3d07bde46e",
   "nv-ac49564b26": "nv-0143356e70",
   "nv-ac62b77a9a": "nv-0143356e70",
   "nv-ac634d3772": "nv-9e5213f32b",
@@ -920,6 +923,7 @@
   "nv-c161d65c56": "nv-0143356e70",
   "nv-c16b2c4e9f": "dk-b670360624",
   "nv-c1b373f78f": "nv-2b045b4096",
+  "nv-c224e52601": "eh-870306e2a3",
   "nv-c27bfa1c32": "nv-ac41b42cd0",
   "nv-c27f655cf7": "dk-60110973cd",
   "nv-c2dd7fee61": "nv-00dc8c6ee9",
@@ -1073,6 +1077,7 @@
   "nv-ebf42d5cec": "nv-b65e0b854f",
   "nv-ec2ec335b2": "nv-45f00b65e8",
   "nv-ec7bd15299": "nv-0143356e70",
+  "nv-eced65fe3c": "nv-3210087411",
   "nv-ed19987284": "nv-1fcfdb2ed9",
   "nv-ed2b74de2b": "nv-1ed02c55e5",
   "nv-ed6729a4e5": "nv-28b73bb860",
@@ -1116,6 +1121,7 @@
   "nv-f5a2914be9": "nv-0143356e70",
   "nv-f5e4c890e2": "nv-0143356e70",
   "nv-f602ee52f5": "nv-998acf8291",
+  "nv-f666f12f53": "nv-2f9c082af3",
   "nv-f6cb80384e": "nv-02822c5ca5",
   "nv-f6e6d4fab8": "dk-3d07bde46e",
   "nv-f71749c357": "nv-17648ed0da",
@@ -1517,7 +1523,9 @@
    "13376": "ck-489046eacf",
    "13377": "ck-2c642589f0",
    "13379": "ck-1963ae0906",
-   "13382": "ck-89c80edd4b"
+   "13382": "ck-89c80edd4b",
+   "13388": "ck-45c8b65866",
+   "13390": "ck-09e08f8376"
   }
  },
  "ddalkakPages": {
@@ -5241,23 +5249,23 @@
   "contestkorea": 0,
   "danawa": 0,
   "ddalkak": 0,
-  "eventhouse": 4,
-  "eventhouse_search": 4,
+  "eventhouse": 5,
+  "eventhouse_search": 5,
   "events_kr": 0,
   "gangnam": 1,
   "gonggongevent": 0,
-  "korissue": 167,
-  "korissue_orgs": 167,
+  "korissue": 168,
+  "korissue_orgs": 168,
   "mohw": 0,
   "mrblog": 0,
   "naver": 0,
-  "reviewnote": 4,
+  "reviewnote": 5,
   "rss_feeds": 0,
   "sbs": 0,
   "touredu": 0,
   "wevity": 0,
   "yuvent": 0,
-  "zzalzzal": 56
+  "zzalzzal": 57
  },
  "korissue": {
   "parents": {
@@ -10648,49 +10656,49 @@
   }
  },
  "lastOk": {
-  "busan": "2026-12-10T13:46:03+09:00",
-  "contestkorea": "2026-12-10T12:50:03+09:00",
-  "danawa": "2026-12-10T12:50:03+09:00",
-  "ddalkak": "2026-12-10T11:52:40+09:00",
+  "busan": "2026-12-10T15:43:19+09:00",
+  "contestkorea": "2026-12-10T15:43:19+09:00",
+  "danawa": "2026-12-10T15:43:19+09:00",
+  "ddalkak": "2026-12-10T15:43:19+09:00",
   "eventhouse": "2026-12-10T10:01:10+09:00",
   "eventhouse_search": "2026-12-10T08:11:34+09:00",
-  "events_kr": "2026-12-10T13:46:03+09:00",
-  "gonggongevent": "2026-12-10T11:52:40+09:00",
+  "events_kr": "2026-12-10T15:43:19+09:00",
+  "gonggongevent": "2026-12-10T15:43:19+09:00",
   "korissue": "2026-12-03T15:28:52+09:00",
   "korissue_orgs": "2026-12-03T15:28:52+09:00",
-  "mohw": "2026-12-10T13:46:03+09:00",
-  "mrblog": "2026-12-10T11:52:40+09:00",
-  "naver": "2026-12-10T12:50:03+09:00",
+  "mohw": "2026-12-10T15:43:19+09:00",
+  "mrblog": "2026-12-10T15:43:19+09:00",
+  "naver": "2026-12-10T15:43:19+09:00",
   "reviewnote": "2026-12-10T08:11:34+09:00",
   "rss_feeds": "2026-12-10T11:52:40+09:00",
-  "sbs": "2026-12-10T11:52:40+09:00",
-  "touredu": "2026-12-10T11:52:40+09:00",
+  "sbs": "2026-12-10T15:43:19+09:00",
+  "touredu": "2026-12-10T15:43:19+09:00",
   "wevity": "2026-12-10T11:52:40+09:00",
-  "yuvent": "2026-12-10T11:52:40+09:00",
+  "yuvent": "2026-12-10T15:43:19+09:00",
   "zzalzzal": "2026-12-08T08:01:05+09:00"
  },
  "lastRun": {
-  "busan": "2026-12-10T13:46:03+09:00",
-  "contestkorea": "2026-12-10T12:50:03+09:00",
-  "danawa": "2026-12-10T12:50:03+09:00",
-  "ddalkak": "2026-12-10T11:52:40+09:00",
+  "busan": "2026-12-10T15:43:19+09:00",
+  "contestkorea": "2026-12-10T15:43:19+09:00",
+  "danawa": "2026-12-10T15:43:19+09:00",
+  "ddalkak": "2026-12-10T15:43:19+09:00",
   "eventhouse": "2026-12-10T10:01:10+09:00",
   "eventhouse_search": "2026-12-10T08:11:34+09:00",
-  "events_kr": "2026-12-10T13:46:03+09:00",
-  "gonggongevent": "2026-12-10T11:52:40+09:00",
+  "events_kr": "2026-12-10T15:43:19+09:00",
+  "gonggongevent": "2026-12-10T15:43:19+09:00",
   "korissue": "2026-12-03T15:28:52+09:00",
   "korissue_orgs": "2026-12-03T15:28:52+09:00",
-  "mohw": "2026-12-10T13:46:03+09:00",
-  "mrblog": "2026-12-10T11:52:40+09:00",
-  "naver": "2026-12-10T12:50:03+09:00",
+  "mohw": "2026-12-10T15:43:19+09:00",
+  "mrblog": "2026-12-10T15:43:19+09:00",
+  "naver": "2026-12-10T15:43:19+09:00",
   "reviewnote": "2026-12-10T08:11:34+09:00",
   "rss_feeds": "2026-12-10T11:52:40+09:00",
-  "sbs": "2026-12-10T11:52:40+09:00",
-  "telegram": "2026-12-10T12:50:03+09:00",
-  "touredu": "2026-12-10T11:52:40+09:00",
+  "sbs": "2026-12-10T15:43:19+09:00",
+  "telegram": "2026-12-10T15:43:19+09:00",
+  "touredu": "2026-12-10T15:43:19+09:00",
   "wevity": "2026-12-10T11:52:40+09:00",
-  "youtube": "2026-12-10T11:52:40+09:00",
-  "yuvent": "2026-12-10T11:52:40+09:00",
+  "youtube": "2026-12-10T15:43:19+09:00",
+  "yuvent": "2026-12-10T15:43:19+09:00",
   "zzalzzal": "2026-12-08T08:01:05+09:00"
  },
  "lastSkipped": {
@@ -10745,8 +10753,8 @@
   "korissue_orgs": {},
   "mohw": {},
   "mrblog": {
-   "1158363": "유료 조건: 구매",
-   "1158743": "유료 조건: 결제"
+   "1159434": "유료 조건: 결제,페이백",
+   "1159435": "유료 조건: 결제,페이백"
   },
   "naver": {
    "https://blog.naver.com/bk_bubu/224505782365": "마감된 행사",
@@ -10800,36 +10808,36 @@
   "touredu": {},
   "wevity": {},
   "yuvent": {
-   "cmxg84jn70phw01ywc0nu3bbs": "유료 조건: 구매",
-   "cmxg87tol0pue01yw18isw9nj": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxg8ci9c0qe401ywsnafdvos": "유료 조건: 입금",
-   "cmxg8fe2r0qpz01yw71r81wm0": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxg8ficb0qq001ywurwgvu9q": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxg8uagm0seq01ywbfxr45l7": "경품·마감·폼 없음",
-   "cmxg8zccy0szl01ywadd5oj4j": "유료 조건: 구매",
-   "cmxg93ax40teu01ywsqvxfqg9": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxg96djj0trh01ywfrgxo4fy": "경품·마감·폼 없음",
-   "cmxg98wpe0u1401ywviregm6u": "이벤트 신호 없음",
-   "cmxg9c1ib0ubj01ywhorgoeax": "경품·마감·폼 없음",
-   "cmxg9k6dv0uf001yw6kdl8uaj": "유료 조건: 구매",
-   "cmxganrzs00uy01ztmfip4ree": "이벤트 신호 없음",
-   "cmxgar1kr01ai01ztkzcddl9l": "이벤트 신호 없음",
-   "cmxgatgjo01n701ztt5vje45h": "경품·마감·폼 없음",
-   "cmxgax7dn026g01ztz9xaejt1": "경품·마감·폼 없음",
-   "cmxgb9xzk041c01zti66p1sdo": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxgba1td041d01ztkm4f5x11": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxgbeecd04oq01ztgktyhqya": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxgbf9qp04rt01ztw8wilo2f": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxgbg45v04up01ztcxra2tcm": "경품·마감·폼 없음",
-   "cmxgj210f053d01ztu23ch86g": "경품·마감·폼 없음",
-   "cmxgj7vxl05wb01ztm2rrqkyh": "경품·마감·폼 없음",
-   "cmxgj8tm8060m01ztzrte187j": "이벤트 신호 없음",
-   "cmxgjjrj307mn01ztz8xc3tkf": "경품·마감·폼 없음",
-   "cmxgjksxd07rx01zt5tq6dt6v": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxgjmk6b080o01ztwugfr8fp": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxgjsli308w501ztcgu1ylxj": "유료 조건: 구매",
-   "cmxgju52k093701ztl9b2a41i": "기간·경품·참여 방법 모두 확인 안 됨",
-   "cmxgrmkpq000c0102v1jifwwt": "유료 조건: 유료"
+   "cmxh0728h0a4n01ztpt31i2ue": "경품·마감·폼 없음",
+   "cmxh08dcu0aab01zts3jfcfkl": "경품·마감·폼 없음",
+   "cmxh09jmr0afp01ztkefmx5wk": "유료 조건: 멤버십 가입",
+   "cmxh0ah4g0al101zttog2ttq1": "경품·마감·폼 없음",
+   "cmxh0ezla0bb301ztfdlwqqkd": "유료 조건: 구매",
+   "cmxh0gd750bi901zt701busec": "경품·마감·폼 없음",
+   "cmxh0gg100bia01ztwtpsar0m": "경품·마감·폼 없음",
+   "cmxh0hm8f0boa01ztdwvbg3ku": "경품·마감·폼 없음",
+   "cmxh0i1sq0bqa01ztanizimvq": "이벤트 신호 없음",
+   "cmxh0kbhw0c3a01ztp3jzrhog": "유료 조건: 결제",
+   "cmxh0m23i0ccs01zt7uhliz0o": "경품·마감·폼 없음",
+   "cmxh0n1ry0chv01ztpxaixl08": "경품·마감·폼 없음",
+   "cmxh0nqi30cli01ztr7z6d0o3": "경품·마감·폼 없음",
+   "cmxh0pnnb0cwy01zts3iogcnb": "유료 조건: 결제,구매,멤버십 가입",
+   "cmxh0rsqt0d8x01ztwknit8zv": "기간·경품·참여 방법 모두 확인 안 됨",
+   "cmxh0scds0dbk01ztikop3ney": "경품·마감·폼 없음",
+   "cmxh0spvr0dd401ztbgfy2zil": "기간·경품·참여 방법 모두 확인 안 됨",
+   "cmxh0t9vh0dft01zthabt84tp": "경품·마감·폼 없음",
+   "cmxh0uqcl0dog01ztz6nwb1bt": "유료 조건: 구매,입금,주문시",
+   "cmxh0ws8z0dzy01zttr86fagm": "경품·마감·폼 없음",
+   "cmxh0x9b00e2c01zt90zzm72n": "경품·마감·폼 없음",
+   "cmxh0xu070e5101zttlh0wid2": "이벤트 신호 없음",
+   "cmxh0y8fd0e6m01zti9pf15e0": "기간·경품·참여 방법 모두 확인 안 됨",
+   "cmxh0yola0e8s01zte9k0y9zb": "기간·경품·참여 방법 모두 확인 안 됨",
+   "cmxh10h500eiw01ztukasixf9": "경품·마감·폼 없음",
+   "cmxh12o570ew101zt2hmhz3eq": "경품·마감·폼 없음",
+   "cmxh14mxm0f6101ztvr0aiiro": "유료 조건: 구매",
+   "cmxh1a7fa0f6l01zt6izq0m8t": "경품·마감·폼 없음",
+   "cmxh1aew50f6o01ztc3dpbzxz": "경품·마감·폼 없음",
+   "cmxh1al2c0f6q01zt2udp3ixl": "경품·마감·폼 없음"
   },
   "zzalzzal": {
    "evt-1796278033234-h6be8": "마감",
@@ -10903,7 +10911,7 @@
   }
  },
  "naver": {
-  "calls": 1634,
+  "calls": 1911,
   "date": "2026-12-10"
  },
  "shortlinks": {
@@ -11668,6 +11676,12 @@
    "final": null,
    "status": "error",
    "to": "https://forms.gle/3gMp"
+  },
+  "https://forms.gle/3ioEgWevByBQMVG6A": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScuILShnCI1IKaY5cK6RMQuJTOePiM2u0ROhSV4wxr_0Bgpig/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScuILShnCI1IKaY5cK6RMQuJTOePiM2u0ROhSV4wxr_0Bgpig/viewform?usp=send_form"
   },
   "https://forms.gle/3jPWdUTFKmNKL5xu5": {
    "at": "2026-12-05",
@@ -12755,6 +12769,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfGPqMiBXwEVs0Fty0S5-cXCgkJ9uupsma5gq2i9zA_kV9WAg/viewform?usp=send_form"
   },
+  "https://forms.gle/DBEmVYoi2VfmAGMZ8": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSe_QrJG0J5pEvXDaSSQDDEZ8V6OqkE3juE7Vb6A5QB8ja16gA/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSe_QrJG0J5pEvXDaSSQDDEZ8V6OqkE3juE7Vb6A5QB8ja16gA/viewform?usp=send_form"
+  },
   "https://forms.gle/DDNyJBQ4GcUBfB296": {
    "at": "2026-12-08",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSdoW32uhKr7SrUBCt0cHchQRLu50_NBNmfX_pI05flJXm07VA/viewform",
@@ -13469,6 +13489,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSentF0mMdPW81l3--4EEHZsX6BQvuknkMGJYSZSrVW8xX1CkA/viewform?usp=send_form"
   },
+  "https://forms.gle/KgQYqwbwtFTBpvY88": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSdB5gZLYQBq5p33eBkxufdMA7hpFlUZc2IbKtSl06-sHI4SVQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSdB5gZLYQBq5p33eBkxufdMA7hpFlUZc2IbKtSl06-sHI4SVQ/viewform?usp=send_form"
+  },
   "https://forms.gle/KsT8uvX7gWwBv2UKA": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSds8H19gXXbfHOBVH4N2NoFY8DiXJ6TMHn6WuHPNBMNR6yv8w/viewform",
@@ -13624,6 +13650,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLScktH0D6p5XqII-YaMYx9NSnXgjVqJLa-jitesqG9cL43ukPg/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLScktH0D6p5XqII-YaMYx9NSnXgjVqJLa-jitesqG9cL43ukPg/viewform?usp=send_form"
+  },
+  "https://forms.gle/MaJkFw7vaqAZsV2V6": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSeIN5OGCYV6yLn-BITYkjeNh5W2r7wXH1ZBNNtLkRRrXk7KtA/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSeIN5OGCYV6yLn-BITYkjeNh5W2r7wXH1ZBNNtLkRRrXk7KtA/viewform?usp=send_form"
   },
   "https://forms.gle/MfVsk4TjaPBqtrPeA": {
    "at": "2026-12-03",
@@ -14645,6 +14677,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSf8x0QAcP4zw8mVms9pL0J7XrL9XwMvrVsVYZTscMVBtP8nbQ/viewform?usp=send_form"
   },
+  "https://forms.gle/WABCneVTkGqHq1AE9": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA/viewform?usp=send_form"
+  },
   "https://forms.gle/WBBmPRQ4itRebVYL6": {
    "at": "2026-12-07",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSftxbTgfmQq3lORePx867QiuPTIp0N3m0Byo4iKs1-kyPvRQQ/viewform",
@@ -15485,6 +15523,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSc5xs95h1IoEklI4dsCXm8lU1FXY-RsfvjzFlKOHB8dzZbG4A/viewform?usp=send_form"
   },
+  "https://forms.gle/dNmhhY8KiLTLQHgf9": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfW68qKeBVT9GUPtG4vaxfDVs1MfwZhJshG-gwgnuLXrVoy-Q/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfW68qKeBVT9GUPtG4vaxfDVs1MfwZhJshG-gwgnuLXrVoy-Q/viewform?usp=send_form"
+  },
   "https://forms.gle/dQYDPX1pKH2WUyKs5": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSeM-x96NQ6iBbA8A260qQEzsUZ9pDtg8BN1JXwdayR_Hsp4_Q/viewform",
@@ -15562,6 +15606,12 @@
    "final": null,
    "status": "error",
    "to": "https://forms.gle/di8zFAayCbC1"
+  },
+  "https://forms.gle/dpgVgseDmjrsZdsQA": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSe5o6i9rBfnn5CBZ3uxbCpWrFA9_LpD8fKxWrpVwRn2c5acVg/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSe5o6i9rBfnn5CBZ3uxbCpWrFA9_LpD8fKxWrpVwRn2c5acVg/viewform?usp=send_form"
   },
   "https://forms.gle/dtVeuGQv2opUviAs6": {
    "at": "2026-12-05",
@@ -16168,6 +16218,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSdw6t33PbroOcf3sag4DkBXozvmjSATK47QEx-_WlqKsxwl5w/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSdw6t33PbroOcf3sag4DkBXozvmjSATK47QEx-_WlqKsxwl5w/viewform?usp=send_form"
+  },
+  "https://forms.gle/itcrj3upXDYgh5PH7": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScoVH893mzopRSAQdtx7BcRli3rNRXTifuaIw3nJ3R-K20C0w/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScoVH893mzopRSAQdtx7BcRli3rNRXTifuaIw3nJ3R-K20C0w/viewform?usp=send_form"
   },
   "https://forms.gle/j5qktoYatsC8pWcp7": {
    "at": "2026-12-03",
@@ -16870,6 +16926,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSfz94VpQqPySEaCWVOSdp0HBRi8MpssjUQAY6FLGFHKEBJHaQ/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfz94VpQqPySEaCWVOSdp0HBRi8MpssjUQAY6FLGFHKEBJHaQ/viewform?usp=send_form"
+  },
+  "https://forms.gle/q7399PDVAKc5PD7v6": {
+   "at": "2026-12-10",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform?usp=send_form"
   },
   "https://forms.gle/q7DFXTM1mEWCz4PX7": {
    "at": "2026-11-25",
@@ -18281,6 +18343,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/HcWrzc0QvZr"
   },
+  "https://naver.me/5RrSFi9u": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://m.place.naver.com/place/1390187232"
+  },
   "https://naver.me/5UVl52dh": {
    "at": "2026-12-01",
    "final": "https://form.naver.com/response/uE62DtuXsl",
@@ -18334,6 +18402,12 @@
    "final": null,
    "status": "error",
    "to": "https://naver.me/5ajldZ3t"
+  },
+  "https://naver.me/5bCYMTr9": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1003885254783712?channelProductNo=13636214922"
   },
   "https://naver.me/5bClaLgw": {
    "at": "2026-12-06",
@@ -18461,6 +18535,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/DXHxPAu5F90"
   },
+  "https://naver.me/5ulEkEVN": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1026309580005312?channelProductNo=13822786104"
+  },
   "https://naver.me/5ulJ5ajN": {
    "at": "2026-11-24",
    "final": "https://form.naver.com/response/G6CDfXx6jDP",
@@ -18496,6 +18576,12 @@
    "final": "https://form.naver.com/response/2zzSyRrDYMX",
    "status": "form",
    "to": "https://form.naver.com/response/2zzSyRrDYMX"
+  },
+  "https://naver.me/5wrqe5me": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1026172513090976?channelProductNo=13822775262"
   },
   "https://naver.me/5wrz9ycX": {
    "at": "2026-12-03",
@@ -18755,6 +18841,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/L296vtzARf3"
   },
+  "https://naver.me/FXnB9sQA": {
+   "at": "2026-12-10",
+   "final": "https://form.naver.com/response/86yvjFbUAhA",
+   "status": "form",
+   "to": "https://form.naver.com/response/86yvjFbUAhA"
+  },
   "https://naver.me/FXnfknSz": {
    "at": "2026-12-05",
    "final": "https://form.naver.com/response/CCL5XKHeOX8",
@@ -18869,6 +18961,18 @@
    "status": "form",
    "to": "https://form.naver.com/response/7hlHqummmvw"
   },
+  "https://naver.me/Fkagn9H0": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1003885529182912?channelProductNo=13636214925"
+  },
+  "https://naver.me/FlBKkKrE": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1026309621530336?channelProductNo=13822785092"
+  },
   "https://naver.me/FlcNmYeP": {
    "at": "2026-11-16",
    "final": null,
@@ -18970,6 +19074,12 @@
    "final": "https://form.naver.com/response/CQf77oA0Rqo",
    "status": "form",
    "to": "https://form.naver.com/response/CQf77oA0Rqo"
+  },
+  "https://naver.me/FwGoiwMX": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1026172749807008?channelProductNo=13822775728"
   },
   "https://naver.me/FwGqJJI9": {
    "at": "2026-11-11",
@@ -19079,6 +19189,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/1i8a8g2etfq"
   },
+  "https://naver.me/GFshO3I4": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1003885678703456?channelProductNo=13636214923"
+  },
   "https://naver.me/GGGZg8gV": {
    "at": "2026-11-13",
    "final": "https://form.naver.com/response/7kOHlW23YkO",
@@ -19102,6 +19218,12 @@
    "final": "https://form.naver.com/response/AIM807jGjdH",
    "status": "form",
    "to": "https://form.naver.com/response/AIM807jGjdH"
+  },
+  "https://naver.me/GJZyi3Hv": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1026172782153088?channelProductNo=13822772742"
   },
   "https://naver.me/GKI095Sb": {
    "at": "2026-11-22",
@@ -19259,6 +19381,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/8WGNOzhwJyP"
   },
+  "https://naver.me/GhwgBpu1": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1003885410485504?channelProductNo=13636214920"
+  },
   "https://naver.me/Gi0S4y8T": {
    "at": "2026-11-27",
    "final": "https://form.naver.com/response/5Ao7Yny4SjH",
@@ -19390,6 +19518,12 @@
    "final": null,
    "status": "not_form",
    "to": "https://brand.naver.com/preflow/products/13856058314"
+  },
+  "https://naver.me/GvWw1GUQ": {
+   "at": "2026-12-10",
+   "final": "https://form.naver.com/response/HGtoDTl3wNO",
+   "status": "form",
+   "to": "https://form.naver.com/response/HGtoDTl3wNO"
   },
   "https://naver.me/Gwfhbrba": {
    "at": "2026-12-03",
@@ -19601,6 +19735,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/1lerzYcKRwR"
   },
+  "https://naver.me/xNpwZdgG": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1026173174124224?channelProductNo=13636214924"
+  },
   "https://naver.me/xON03tM9": {
    "at": "2026-12-01",
    "final": "https://form.naver.com/response/3aroP6HFQ58",
@@ -19721,6 +19861,12 @@
    "status": "form",
    "to": "https://form.naver.com/response/E0uBSE1wYGI"
   },
+  "https://naver.me/xhP3E63g": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1003885437453056?channelProductNo=13636214921"
+  },
   "https://naver.me/xhPp6ZQZ": {
    "at": "2026-12-02",
    "final": "https://form.naver.com/response/1I1QjQVzdER",
@@ -19745,11 +19891,23 @@
    "status": "not_form",
    "to": "https://app.shopping.naver.com/bridge?dst=navershopping%3A%2F%2Fopen%3Furl%3Dhttps%253A%252F%252Fm.brand.naver.com%252Fstanley_korea%252Fproducts%252F13680102383%253Fsite_preference%253Ddevice%2526NaP"
   },
+  "https://naver.me/xjYsymI9": {
+   "at": "2026-12-10",
+   "final": null,
+   "status": "not_form",
+   "to": "https://brandconnect.naver.com/affiliates/1026309373620064?channelProductNo=13822786692"
+  },
   "https://naver.me/xk9gpq1h": {
    "at": "2026-11-21",
    "final": "https://form.naver.com/response/7pIGBMsnk5X",
    "status": "form",
    "to": "https://form.naver.com/response/7pIGBMsnk5X"
+  },
+  "https://naver.me/xm03hqsx": {
+   "at": "2026-12-10",
+   "final": "https://form.naver.com/response/ByFwuHp0O9q",
+   "status": "form",
+   "to": "https://form.naver.com/response/ByFwuHp0O9q"
   },
   "https://naver.me/xm06PKbP": {
    "at": "2026-11-20",
