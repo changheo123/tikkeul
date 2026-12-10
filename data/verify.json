@@ -13426,6 +13426,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "mb-23570b4946": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159254",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "mb-35487f3d3a": {
    "candidate_url": "https://www.mrblog.net/campaigns/1158872",
    "destination_checked": false,
@@ -13554,6 +13568,20 @@
   },
   "mb-5dddf1bacf": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159032",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-5e1a96b037": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1158975",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
@@ -13736,6 +13764,20 @@
   },
   "mb-a03b26e1ef": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159003",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-a0b1fc4d18": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1159031",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
@@ -13950,6 +13992,20 @@
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-10",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-dd7562b690": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1160103",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -26204,6 +26260,20 @@
    "original_url": null,
    "verification_code": "form_partial",
    "verification_evidence_url": "https://smore.im/form/6iFu48xpf8",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "nv-92ea883e19": {
+   "candidate_url": "https://form.naver.com/response/Ef6w8vKFCBf",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-11",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/Ef6w8vKFCBf",
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
@@ -138705,6 +138775,10 @@
    "at": "2026-12-11",
    "status": "login"
   },
+  "https://www.mrblog.net/campaigns/1158975": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://www.mrblog.net/campaigns/1159003": {
    "at": "2026-12-11",
    "status": "login"
@@ -138722,6 +138796,10 @@
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1159030": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1159031": {
    "at": "2026-12-11",
    "status": "login"
   },
@@ -138761,6 +138839,10 @@
    "at": "2026-12-09",
    "status": "login"
   },
+  "https://www.mrblog.net/campaigns/1159254": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
   "https://www.mrblog.net/campaigns/1159294": {
    "at": "2026-12-10",
    "status": "login"
@@ -138798,6 +138880,10 @@
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1159993": {
+   "at": "2026-12-11",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1160103": {
    "at": "2026-12-11",
    "status": "login"
   },
