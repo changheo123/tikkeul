@@ -25270,6 +25270,20 @@
    "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
+  "nv-8349a30290": {
+   "candidate_url": "https://form.naver.com/response/EZunXeBViyZ",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-13",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/EZunXeBViyZ",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-834acef69a": {
    "candidate_url": "https://form.naver.com/response/IRrJIRV5XgV",
    "destination_checked": false,
@@ -34272,6 +34286,20 @@
    "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
    "verification_status": "unverified"
   },
+  "nv-faaf1292d7": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "blog",
+   "entry_url": null,
+   "last_checked_at": "2026-12-13",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "info_roundup",
+   "verification_evidence_url": "https://blog.naver.com/robot_338/224514734837",
+   "verification_grade": "C",
+   "verification_reason": "연 페이지가 정보성 모음 글이라 응모 링크로 확정하지 않음",
+   "verification_status": "unverified"
+  },
   "nv-faebec5fd3": {
    "candidate_url": null,
    "destination_checked": false,
@@ -34411,6 +34439,20 @@
    "verification_grade": "A",
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
+  },
+  "nv-fc4e8ed9e9": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdxznoVSw1LNyr7HYel6GzfFWnh3XqjO5KW2h7AfN9Z080rxg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-13",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdxznoVSw1LNyr7HYel6GzfFWnh3XqjO5KW2h7AfN9Z080rxg/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
   },
   "nv-fce50d416f": {
    "candidate_url": null,
