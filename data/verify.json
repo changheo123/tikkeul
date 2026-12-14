@@ -13804,6 +13804,20 @@
    "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified"
   },
+  "nv-31a78495c8": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/JMURcX8Cx59",
+   "last_checked_at": "2026-12-15",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/yongsanfmc/224516573271",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/yongsanfmc/224516573271",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
   "nv-31bcc57c00": {
    "candidate_url": null,
    "destination_checked": true,
@@ -19809,6 +19823,20 @@
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
+  },
+  "nv-749cf46b3b": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-15",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "info_roundup",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "정보성 모음 글이라 응모 링크로 확정하지 않음",
+   "verification_status": "unverified"
   },
   "nv-74daa8f497": {
    "candidate_url": null,
@@ -28012,6 +28040,20 @@
    "verification_evidence_url": "https://wvsungnam.or.kr/sub04_10/143879",
    "verification_grade": "C",
    "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
+   "verification_status": "unverified"
+  },
+  "nv-d93de50ce7": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-15",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/n_plus_wallet/224516547999",
+   "verification_code": "multiple_forms",
+   "verification_evidence_url": "https://blog.naver.com/n_plus_wallet/224516547999",
+   "verification_grade": "C",
+   "verification_reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함",
    "verification_status": "unverified"
   },
   "nv-d951bb9f53": {
@@ -127757,6 +127799,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSdYSGE-jlLZp5A1se3wU4JsYOka0VYHVvR4w17A1Lz-EXWQjw/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSdYSGE-jlLZp5A1se3wU4JsYOka0VYHVvR4w17A1Lz-EXWQjw/viewform?usp=send_form"
+  },
+  "https://forms.gle/SUYaGLNx97i1nQwBA": {
+   "at": "2026-12-15",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw/viewform?usp=send_form"
   },
   "https://forms.gle/SUhKBxTLPVX29wKz8": {
    "at": "2026-12-05",
