@@ -8106,6 +8106,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "ek-15a17abee2": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-15",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
   "ek-1a1162ec85": {
    "candidate_url": null,
    "destination_checked": false,
@@ -132533,6 +132547,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLScl": {
    "at": "2026-12-12",
    "status": "not_found"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA/viewform": {
+   "at": "2026-12-15",
+   "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScl7AJK3an29Mfd5njjotGnvLDLNHJzpob6I7A0OelXHRBJ9A/viewform": {
    "at": "2026-12-06",
