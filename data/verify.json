@@ -8232,6 +8232,20 @@
    "verification_reason": "모음 글에서 주최 원문을 하나로 특정하지 못함",
    "verification_status": "unverified"
   },
+  "ek-a1773d62a6": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScL5cTSY1UDj24pjSQHRjGP-KRHGVjZ8x-eGSF0sR8m5MvS2A/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-15",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
   "ek-a609bb8ab0": {
    "candidate_url": null,
    "destination_checked": false,
@@ -9378,6 +9392,20 @@
    "verification_evidence_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380703",
    "verification_grade": "A",
    "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
+   "verification_status": "verified"
+  },
+  "mo-efb01d7f27": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": "https://youtu.be/auYjzOKlK0k?si=oF_YcNkhMl5hDAuF",
+   "last_checked_at": "2026-12-15",
+   "link_evidence": "official_notice",
+   "original_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380761",
+   "verification_code": "official_sns",
+   "verification_evidence_url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380761",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 게시물로 직접 연결 (게시물 내용은 약관·robots상 확인 불가)",
    "verification_status": "verified"
   },
   "mo-f36f1baf11": {
@@ -130791,6 +130819,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLScKp2tKduuzIjLjEFf9HcSb3IaC49V6lQX4bMF0DLiYHjp2gQ/viewform": {
    "at": "2026-12-05",
    "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScL5cTSY1UDj24pjSQHRjGP-KRHGVjZ8x-eGSF0sR8m5MvS2A/viewform": {
+   "at": "2026-12-15",
+   "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScLLkGizUXe_hTfSJbaxG69mmGtBKVW-W34TtOlPHc8hVMaRA/viewform": {
    "at": "2026-12-12",
