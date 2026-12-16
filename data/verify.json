@@ -1946,20 +1946,6 @@
    "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
-  "dk-ed04604db8": {
-   "candidate_url": "https://form.naver.com/response/DlenPM4Kr9i",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-15",
-   "link_evidence": "partial_match",
-   "original_url": null,
-   "verification_code": "form_partial",
-   "verification_evidence_url": "https://form.naver.com/response/DlenPM4Kr9i",
-   "verification_grade": "B",
-   "verification_reason": "폼 내용이 이벤트와 일부 일치",
-   "verification_status": "needs_review"
-  },
   "dk-ee232d34a6": {
    "candidate_url": "https://form.naver.com/response/9nvvdlJboFW",
    "destination_checked": false,
@@ -9926,6 +9912,20 @@
    "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
    "verification_status": "unverified"
   },
+  "nv-0ac34ec8a5": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://form.naver.com/response/uph5qoENBAI5VZxpGsW-mw",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
+  },
   "nv-0ae9632e74": {
    "candidate_url": null,
    "destination_checked": false,
@@ -13929,6 +13929,20 @@
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
+  },
+  "nv-353b16690e": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSf4BraSGIt9nzd6LIVL02wrRQ5xncgFyMZw76TOp9EfcX4VLw/viewform",
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/eco-tour/224519249260",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/eco-tour/224519249260",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified"
   },
   "nv-354a737b55": {
    "candidate_url": null,
@@ -23030,6 +23044,20 @@
    "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified"
   },
+  "nv-965926ff37": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA/viewform",
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/cbsnation/224519261090",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/cbsnation/224519261090",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified"
+  },
   "nv-966ae0cef2": {
    "candidate_url": null,
    "destination_checked": false,
@@ -29560,6 +29588,20 @@
    "entry_type": "form",
    "entry_url": null,
    "last_checked_at": "2026-12-15",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
+  "nv-e7ea4e0987": {
+   "candidate_url": "https://form.naver.com/response/A8HJemhHZ8B",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
    "link_evidence": "event_text",
    "original_url": null,
    "verification_code": "form_login",
@@ -133220,6 +133262,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform?usp=send_form"
   },
+  "https://forms.gle/TyoWWnLe5Uwt8GiH9": {
+   "at": "2026-12-16",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSf4BraSGIt9nzd6LIVL02wrRQ5xncgFyMZw76TOp9EfcX4VLw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSf4BraSGIt9nzd6LIVL02wrRQ5xncgFyMZw76TOp9EfcX4VLw/viewform?usp=send_form"
+  },
   "https://forms.gle/U7sAC9YzxsEp2znq6": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSex6h3QvRVuL1diyqUucaPf3yNmHHOnQZ3hLWsrAW_CoNi8DQ/viewform",
@@ -134569,6 +134617,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSeIpv6pfQHctPSh-EvjQr_rShX6SVY41c8kZ1YShU5qYphqlA/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSeIpv6pfQHctPSh-EvjQr_rShX6SVY41c8kZ1YShU5qYphqlA/viewform?usp=send_form"
+  },
+  "https://forms.gle/xo7Vy3aEQ4ndHyCi7": {
+   "at": "2026-12-16",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA/viewform?usp=send_form"
   },
   "https://forms.gle/xuduYqgUFg8B2SwE8": {
    "at": "2026-12-05",
@@ -136876,6 +136930,10 @@
    "at": "2026-12-11",
    "status": "closed"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA/viewform": {
+   "at": "2026-12-16",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSdfSIrJP4SM2Qcm5cXn5EIzqHxrJethnZ9ipxAFhqraxJ5sMw/viewform": {
    "at": "2026-12-05",
    "status": "closed"
@@ -138151,6 +138209,10 @@
   "https://docs.google.com/forms/d/e/1FAIpQLSf48awnjC4d4Zdwrs-0CvSGGS9nQkJRerC3AaDenwaUGCj4Tg/viewform": {
    "at": "2026-12-05",
    "status": "closed"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLSf4BraSGIt9nzd6LIVL02wrRQ5xncgFyMZw76TOp9EfcX4VLw/viewform": {
+   "at": "2026-12-16",
+   "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLSf4PsbUxAFhzgKl3-4wQ-Jy6eP3Exl9NDqI0WudZNPzNY4nuQ/viewform": {
    "at": "2026-12-07",
@@ -139719,6 +139781,10 @@
   "https://form.naver.com/response/A8BaJ0ZZlk4": {
    "at": "2026-12-14",
    "status": "closed"
+  },
+  "https://form.naver.com/response/A8HJemhHZ8B": {
+   "at": "2026-12-16",
+   "status": "login"
   },
   "https://form.naver.com/response/ADUXvpqGbQh": {
    "at": "2026-12-08",
