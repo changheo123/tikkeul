@@ -9,204 +9,6 @@
    "shortlinks_pruned": 0,
    "verify_pruned": 0
   },
-  "at": "2026-12-04T03:34:28+09:00",
-  "broken": 0,
-  "dates": 0,
-  "elec": 55,
-  "form": {
-   "direct": 0,
-   "eh_checked": 0,
-   "eh_found": 0,
-   "page_err": 0,
-   "page_found": 0,
-   "pages": 0,
-   "short_ok": 0
-  },
-  "formDedupe": 0,
-  "links": {
-   "checked": 60,
-   "dead": 0,
-   "error": 0,
-   "ok": 60,
-   "skip": 0
-  },
-  "merged": 706,
-  "notices": {
-   "due": 0,
-   "failed": 0,
-   "fetched": 0,
-   "ok": 0,
-   "pruned": 0,
-   "sec": 0.0,
-   "skipped_budget": 0
-  },
-  "originals": 0,
-  "prizeFill": {
-   "left": 401,
-   "page": 0,
-   "page_err": 0,
-   "pages": 0,
-   "text": 0,
-   "title": 0,
-   "truncated": {
-    "checked": 0,
-    "err": 0,
-    "restored": 0
-   }
-  },
-  "proof": 568,
-  "pruned": 0,
-  "quality": {
-   "excluded": 0,
-   "flagged": 94,
-   "merged": 0
-  },
-  "rejected": 0,
-  "requests": 106,
-  "restricted": {
-   "restricted": 2870,
-   "review": 34
-  },
-  "sec": 118.2,
-  "seeded": 0,
-  "shifted": {
-   "ended": 0,
-   "realigned": 0
-  },
-  "sources": {
-   "busan": {
-    "listed": 2,
-    "merged": 2,
-    "new": 0,
-    "requests": 1,
-    "sec": 2.1,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "contestkorea": {
-    "listed": 44,
-    "merged": 0,
-    "new": 0,
-    "requests": 5,
-    "sec": 9.4,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "danawa": {
-    "listed": 0,
-    "merged": 0,
-    "new": 0,
-    "requests": 1,
-    "sec": 1.9,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "ddalkak": {
-    "status": "wait"
-   },
-   "eventhouse": {
-    "listed": 1040,
-    "merged": 704,
-    "new": 0,
-    "requests": 26,
-    "sec": 27.0,
-    "skipped": 5,
-    "status": "ok"
-   },
-   "eventhouse_search": {
-    "status": "wait"
-   },
-   "events_kr": {
-    "listed": 200,
-    "merged": 0,
-    "new": 0,
-    "requests": 10,
-    "sec": 10.2,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "gangnam": {
-    "status": "off"
-   },
-   "gonggongevent": {
-    "status": "wait"
-   },
-   "korissue": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
-    "status": "error",
-    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
-   },
-   "korissue_orgs": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=7256&keyword=%EA%B7%BC%EB%A1%9C%EB%B3%B5%EC%A7%80%EA%B3%B5%EB%8B%A8",
-    "status": "error",
-    "trace": "word={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=7256&keyword=%EA%B7%BC%EB%A1%9C%EB%B3%B5%EC%A7%80%EA%B3%B5%EB%8B%A8\n"
-   },
-   "mohw": {
-    "listed": 12,
-    "merged": 0,
-    "new": 0,
-    "requests": 1,
-    "sec": 2.4,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "mrblog": {
-    "status": "wait"
-   },
-   "naver": {
-    "reason": "NAVER_CLIENT_ID/SECRET 없음",
-    "status": "unconfigured"
-   },
-   "reviewnote": {
-    "status": "wait"
-   },
-   "rss_feeds": {
-    "status": "wait"
-   },
-   "sbs": {
-    "status": "wait"
-   },
-   "telegram": {
-    "reason": "수집할 공개 채널 목록이 비어 있음",
-    "status": "unconfigured"
-   },
-   "touredu": {
-    "status": "wait"
-   },
-   "wevity": {
-    "status": "wait"
-   },
-   "youtube": {
-    "status": "wait"
-   },
-   "yuvent": {
-    "status": "wait"
-   },
-   "zzalzzal": {
-    "status": "wait"
-   }
-  },
-  "total": 6179,
-  "verify": {
-   "checked": 0,
-   "due": 0,
-   "failed": 0,
-   "no_request": 0,
-   "rendered": 0,
-   "requests": 0
-  },
-  "viaLeft": 521
- },
- {
-  "active": 3563,
-  "added": 0,
-  "archive": {
-   "alias_pruned": 0,
-   "archived": 0,
-   "files": 0,
-   "shortlinks_pruned": 0,
-   "verify_pruned": 0
-  },
   "at": "2026-12-04T04:28:35+09:00",
   "broken": 0,
   "dates": 0,
@@ -62487,6 +62289,200 @@
    "no_request": 2,
    "rendered": 25,
    "requests": 73,
+   "stale_ended": 0
+  },
+  "viaLeft": 364
+ },
+ {
+  "active": 4912,
+  "added": 33,
+  "archive": {
+   "alias_pruned": 0,
+   "archived": 0,
+   "files": 0,
+   "shortlinks_pruned": 0,
+   "verify_pruned": 0
+  },
+  "at": "2026-12-16T14:05:08+09:00",
+  "broken": 0,
+  "dates": 0,
+  "elec": 57,
+  "form": {
+   "direct": 4,
+   "eh_checked": 0,
+   "eh_found": 0,
+   "page_err": 0,
+   "page_found": 0,
+   "pages": 0,
+   "short_ok": 10
+  },
+  "formDedupe": 21,
+  "info": {
+   "capped": 0,
+   "excluded": 0,
+   "restored": 0
+  },
+  "links": {
+   "checked": 60,
+   "dead": 0,
+   "error": 1,
+   "ok": 59,
+   "skip": 14
+  },
+  "merged": 1960,
+  "notices": {
+   "due": 5,
+   "failed": 1,
+   "fetched": 5,
+   "hosts": 2,
+   "ok": 4,
+   "pruned": 0,
+   "sec": 17.5,
+   "skipped_budget": 0
+  },
+  "originals": 0,
+  "prizeFill": {
+   "left": 2047,
+   "page": 0,
+   "page_err": 1,
+   "pages": 1,
+   "text": 0,
+   "title": 1,
+   "truncated": {
+    "checked": 0,
+    "err": 0,
+    "restored": 0
+   }
+  },
+  "proof": 453,
+  "pruned": 0,
+  "quality": {
+   "excluded": 0,
+   "flagged": 180,
+   "merged": 0
+  },
+  "rejected": 0,
+  "requests": 352,
+  "restricted": {
+   "restricted": 1924,
+   "review": 69
+  },
+  "sec": 326.4,
+  "seeded": 0,
+  "shifted": {
+   "ended": 0,
+   "realigned": 0
+  },
+  "sources": {
+   "busan": {
+    "status": "wait"
+   },
+   "contestkorea": {
+    "listed": 25,
+    "merged": 0,
+    "new": 0,
+    "requests": 4,
+    "sec": 8.1,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "danawa": {
+    "listed": 0,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.3,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "ddalkak": {
+    "status": "wait"
+   },
+   "eventhouse": {
+    "status": "wait"
+   },
+   "eventhouse_search": {
+    "status": "wait"
+   },
+   "events_kr": {
+    "status": "wait"
+   },
+   "gangnam": {
+    "status": "off"
+   },
+   "gonggongevent": {
+    "status": "wait"
+   },
+   "korissue": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
+    "status": "error",
+    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
+   },
+   "korissue_orgs": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1297&keyword=%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9E%90%EC%9E%AC%EB%8B%A8",
+    "status": "error",
+    "trace": "word={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1297&keyword=%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9E%90%EC%9E%AC%EB%8B%A8\n"
+   },
+   "mohw": {
+    "status": "wait"
+   },
+   "mrblog": {
+    "status": "wait"
+   },
+   "naver": {
+    "listed": 1993,
+    "merged": 1960,
+    "new": 33,
+    "quota": {
+     "calls": 1661,
+     "date": "2026-12-16",
+     "held": 0,
+     "limit": 20000
+    },
+    "requests": 282,
+    "sec": 77.3,
+    "skipped": 22121,
+    "status": "ok"
+   },
+   "reviewnote": {
+    "status": "wait"
+   },
+   "rss_feeds": {
+    "status": "wait"
+   },
+   "sbs": {
+    "status": "wait"
+   },
+   "telegram": {
+    "reason": "수집할 공개 채널 목록이 비어 있음",
+    "status": "unconfigured"
+   },
+   "touredu": {
+    "status": "wait"
+   },
+   "wevity": {
+    "status": "wait"
+   },
+   "youtube": {
+    "status": "wait"
+   },
+   "yuvent": {
+    "status": "wait"
+   },
+   "zzalzzal": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://zzalzzalboard.xyz/api/events",
+    "status": "error",
+    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/tikkeul/tikkeul/collector/pipeline.py\", line 570, in main\n    r = fn(f, state, sc)\n        ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/extra.py\", line 158, in zzalzzal\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://zzalzzalboard.xyz/api/events\n"
+   }
+  },
+  "total": 7314,
+  "verify": {
+   "checked": 12,
+   "due": 12,
+   "failed": 0,
+   "no_request": 2,
+   "rendered": 0,
+   "requests": 14,
    "stale_ended": 0
   },
   "viaLeft": 364
