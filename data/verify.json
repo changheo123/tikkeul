@@ -532,20 +532,6 @@
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
-  "dk-20f8f2551d": {
-   "candidate_url": "https://form.naver.com/response/6f6gFOGSHuS",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-15",
-   "link_evidence": "partial_match",
-   "original_url": null,
-   "verification_code": "form_partial",
-   "verification_evidence_url": "https://form.naver.com/response/6f6gFOGSHuS",
-   "verification_grade": "B",
-   "verification_reason": "폼 내용이 이벤트와 일부 일치",
-   "verification_status": "needs_review"
-  },
   "dk-2442d9aee1": {
    "candidate_url": "https://form.naver.com/response/2WbLtvqk7P7",
    "destination_checked": false,
@@ -992,20 +978,6 @@
    "verification_evidence_url": "https://form.naver.com/response/5NtdiPctgTo",
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
-   "verification_status": "needs_review"
-  },
-  "dk-4839ee1d27": {
-   "candidate_url": "https://form.naver.com/response/5KJcWLUo9M2",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-15",
-   "link_evidence": "form_content",
-   "original_url": null,
-   "verification_code": "form_self",
-   "verification_evidence_url": "https://form.naver.com/response/5KJcWLUo9M2",
-   "verification_grade": "B",
-   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
   "dk-49f9b5583b": {
@@ -1526,6 +1498,20 @@
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
+  "dk-9386a4f596": {
+   "candidate_url": "https://form.naver.com/response/FfwrcEo28VW",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "form_content",
+   "original_url": null,
+   "verification_code": "form_self",
+   "verification_evidence_url": "https://form.naver.com/response/FfwrcEo28VW",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
+   "verification_status": "needs_review"
+  },
   "dk-985cf577a2": {
    "candidate_url": "https://form.naver.com/response/A662LftjRzu",
    "destination_checked": false,
@@ -1834,20 +1820,6 @@
    "verification_reason": "폼 내용은 이벤트와 일치하지만 공식 공지의 직접 연결은 확인하지 못함",
    "verification_status": "needs_review"
   },
-  "dk-d5fe23a7e5": {
-   "candidate_url": "https://form.naver.com/response/LZD7Besf8Ar",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-15",
-   "link_evidence": "event_text",
-   "original_url": null,
-   "verification_code": "form_login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
-   "verification_status": "needs_review"
-  },
   "dk-d74ce5e98f": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA/viewform",
    "destination_checked": false,
@@ -2056,20 +2028,6 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
-   "verification_status": "needs_review"
-  },
-  "dk-f59a015391": {
-   "candidate_url": "https://form.naver.com/response/DqT8NnlTCMy",
-   "destination_checked": false,
-   "entry_type": "form",
-   "entry_url": null,
-   "last_checked_at": "2026-12-16",
-   "link_evidence": "event_text",
-   "original_url": null,
-   "verification_code": "form_login",
-   "verification_evidence_url": null,
-   "verification_grade": "B",
-   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
    "verification_status": "needs_review"
   },
   "dk-f6bdd98ad5": {
@@ -7828,6 +7786,20 @@
   },
   "mb-21eee0bbdf": {
    "candidate_url": "https://www.mrblog.net/campaigns/1159987",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "mb-23b027da4f": {
+   "candidate_url": "https://www.mrblog.net/campaigns/1161423",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
@@ -18535,6 +18507,20 @@
    "verification_grade": "A",
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
+  },
+  "nv-6687f958d6": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": null,
+   "original_url": "https://blog.naver.com/historia315/224519424255",
+   "verification_code": "multiple_forms",
+   "verification_evidence_url": "https://blog.naver.com/historia315/224519424255",
+   "verification_grade": "C",
+   "verification_reason": "공지에 응모 폼이 여러 개라 하나로 특정하지 못함",
+   "verification_status": "unverified"
   },
   "nv-66b654e76c": {
    "candidate_url": null,
@@ -31276,6 +31262,20 @@
    "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified"
   },
+  "nv-ffe454fbd6": {
+   "candidate_url": "https://form.naver.com/response/93VwNrsR5CR",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/93VwNrsR5CR",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-ffe7affb10": {
    "candidate_url": "https://form.naver.com/response/8xNQPUR2j6K",
    "destination_checked": false,
@@ -38906,6 +38906,20 @@
    "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
    "verification_status": "needs_review"
   },
+  "rn-4bf1732f6f": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1603225",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-4bf9b41b43": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1593361",
    "destination_checked": false,
@@ -43014,6 +43028,20 @@
    "entry_type": "website",
    "entry_url": null,
    "last_checked_at": "2026-12-15",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "rn-753280cf66": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1603205",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "login",
@@ -50246,6 +50274,20 @@
    "verification_reason": "페이지와 이벤트의 일치를 확인하지 못함",
    "verification_status": "unverified"
   },
+  "rn-bc9c32a045": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1606503",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
   "rn-bcac066590": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1593985",
    "destination_checked": false,
@@ -51018,6 +51060,20 @@
   },
   "rn-c432c7b0c8": {
    "candidate_url": "https://www.reviewnote.co.kr/campaigns/1600299",
+   "destination_checked": false,
+   "entry_type": "website",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "login",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 페이지 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review"
+  },
+  "rn-c446d6df91": {
+   "candidate_url": "https://www.reviewnote.co.kr/campaigns/1603164",
    "destination_checked": false,
    "entry_type": "website",
    "entry_url": null,
@@ -57638,6 +57694,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-1467b463df": {
+   "candidate_url": "https://www.youtube.com/watch?v=zkE5DiLDypo",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-1493795bcc": {
    "candidate_url": null,
    "destination_checked": false,
@@ -58366,6 +58436,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-249f6a6da3": {
+   "candidate_url": "https://www.youtube.com/watch?v=UtPRdlXTzbA",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-24b465223f": {
    "candidate_url": "https://www.youtube.com/watch?v=pklbw5lE2JA",
    "destination_checked": false,
@@ -58456,6 +58540,20 @@
    "entry_type": "youtube",
    "entry_url": null,
    "last_checked_at": "2026-12-15",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-27f3248f39": {
+   "candidate_url": "https://www.youtube.com/watch?v=iJYcCO4Rahs",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -58590,6 +58688,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-2b836974ae": {
+   "candidate_url": "https://www.youtube.com/watch?v=Jbv1eAkFvrY",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-2bd10f463b": {
    "candidate_url": "https://www.youtube.com/watch?v=WJIuaukioOc",
    "destination_checked": false,
@@ -58652,6 +58764,20 @@
    "entry_type": "youtube",
    "entry_url": null,
    "last_checked_at": "2026-12-14",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-2c8cc3ee8a": {
+   "candidate_url": "https://www.youtube.com/watch?v=mWVtqh42LsU",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -58798,6 +58924,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-319638b384": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScyGjuhOFfq-6SLtglNey0rj7Nvj8EfWp6oSh2NKdgKlSKwQQ/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScyGjuhOFfq-6SLtglNey0rj7Nvj8EfWp6oSh2NKdgKlSKwQQ/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "yv-31c2a86596": {
@@ -59360,6 +59500,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-452a469268": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSe-AU_MyirXRl8AOmT4aLGhOUrDHMBPYzcmX7tcKD7Mpkhccg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
   "yv-455eda3820": {
    "candidate_url": "https://www.youtube.com/watch?v=UO4vrX03IKU",
    "destination_checked": false,
@@ -59500,6 +59654,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-4922a49bfb": {
+   "candidate_url": "https://www.youtube.com/watch?v=8-BuQClASOQ",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-49460a9eab": {
    "candidate_url": "https://www.youtube.com/watch?v=i1KXQ6YcZIk",
    "destination_checked": false,
@@ -59554,6 +59722,20 @@
    "verification_evidence_url": null,
    "verification_grade": "B",
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-4b33e8fd2d": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSd5pa6fiaX2TzNLUjnZ5yNCE62OdyLXL8yKVBqMC1_nspCixA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSd5pa6fiaX2TzNLUjnZ5yNCE62OdyLXL8yKVBqMC1_nspCixA/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
   },
   "yv-4b6016d06d": {
@@ -59654,6 +59836,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-4d47392ba9": {
+   "candidate_url": "https://www.youtube.com/watch?v=wDjyeAKFGxU",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-4e1d5d3e05": {
    "candidate_url": "https://www.youtube.com/watch?v=JVXEDqgwys8",
    "destination_checked": false,
@@ -59670,6 +59866,20 @@
   },
   "yv-4f5b888cc1": {
    "candidate_url": "https://www.youtube.com/watch?v=W6xLem1886U",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-4faa71f367": {
+   "candidate_url": "https://www.youtube.com/watch?v=wWg11_yRB6U",
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
@@ -60102,6 +60312,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-551015092c": {
+   "candidate_url": "https://www.youtube.com/watch?v=OAO2BCRgrU4",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-554a215a04": {
    "candidate_url": "https://www.youtube.com/watch?v=pmJsVTjJRA4",
    "destination_checked": false,
@@ -60410,6 +60634,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-5e6891202a": {
+   "candidate_url": "https://www.youtube.com/watch?v=LdmFIUQnIl0",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-5ff925e20d": {
    "candidate_url": "https://www.youtube.com/watch?v=xiqhVUNgcvs",
    "destination_checked": false,
@@ -60528,6 +60766,20 @@
    "entry_type": "youtube",
    "entry_url": null,
    "last_checked_at": "2026-12-14",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-626826e4bb": {
+   "candidate_url": "https://www.youtube.com/watch?v=1-_yXnwfdDQ",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -60780,6 +61032,20 @@
    "entry_type": "youtube",
    "entry_url": null,
    "last_checked_at": "2026-12-15",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-6b4bf27a27": {
+   "candidate_url": "https://www.youtube.com/watch?v=J0_5bO7Mgho",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -61280,6 +61546,20 @@
   },
   "yv-789f18543a": {
    "candidate_url": "https://www.youtube.com/watch?v=u8qqwjpECWM",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-78c2f110a5": {
+   "candidate_url": "https://www.youtube.com/watch?v=5V4CGTIDxYw",
    "destination_checked": false,
    "entry_type": "youtube",
    "entry_url": null,
@@ -62524,6 +62804,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-9b24156914": {
+   "candidate_url": "https://www.youtube.com/watch?v=R-BhdxjREl4",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-9d112786b7": {
    "candidate_url": "https://www.youtube.com/watch?v=dfWaWjpZPNA",
    "destination_checked": false,
@@ -62894,6 +63188,20 @@
    "entry_type": "youtube",
    "entry_url": null,
    "last_checked_at": "2026-12-14",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
+  "yv-abc7bbba14": {
+   "candidate_url": "https://www.youtube.com/watch?v=D2thRIZjTqI",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
    "link_evidence": "source_row",
    "original_url": null,
    "verification_code": "sns_no_fetch",
@@ -63966,6 +64274,20 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
+  "yv-c79767d8c4": {
+   "candidate_url": "https://www.youtube.com/watch?v=UVjLVosvP4E",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
+   "verification_status": "needs_review"
+  },
   "yv-c7e0db0fc3": {
    "candidate_url": "https://www.youtube.com/watch?v=exU4lQpruf0",
    "destination_checked": false,
@@ -64034,6 +64356,20 @@
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdMtXltd0g9dpU_FjJW36dVjfuQg9jz9ws7WfkdjtD_nQrQUw/viewform",
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
+  "yv-c945fc206f": {
+   "candidate_url": "https://www.youtube.com/watch?v=9hDplAizvUk",
+   "destination_checked": false,
+   "entry_type": "youtube",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "source_row",
+   "original_url": null,
+   "verification_code": "sns_no_fetch",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review"
   },
   "yv-caad5da1f3": {
@@ -137254,6 +137590,10 @@
    "at": "2026-12-08",
    "status": "forbidden"
   },
+  "https://docs.google.com/forms/d/e/1FAIpQLSe-AU_MyirXRl8AOmT4aLGhOUrDHMBPYzcmX7tcKD7Mpkhccg/viewform": {
+   "at": "2026-12-16",
+   "status": "forbidden"
+  },
   "https://docs.google.com/forms/d/e/1FAIpQLSe-MgZfsXUhQau-p7WOi6jjk_8FXh4PWShNs_P2JI17_DrM1A/viewform": {
    "at": "2026-12-06",
    "status": "closed"
@@ -146403,6 +146743,10 @@
    "status": "login"
   },
   "https://www.mrblog.net/campaigns/1161082": {
+   "at": "2026-12-16",
+   "status": "login"
+  },
+  "https://www.mrblog.net/campaigns/1161423": {
    "at": "2026-12-16",
    "status": "login"
   },
@@ -163842,6 +164186,18 @@
    "at": "2026-12-15",
    "status": "login"
   },
+  "https://www.reviewnote.co.kr/campaigns/1603164": {
+   "at": "2026-12-16",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1603205": {
+   "at": "2026-12-16",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1603225": {
+   "at": "2026-12-16",
+   "status": "login"
+  },
   "https://www.reviewnote.co.kr/campaigns/1603945": {
    "at": "2026-12-15",
    "status": "login"
@@ -163891,6 +164247,10 @@
    "status": "login"
   },
   "https://www.reviewnote.co.kr/campaigns/1606391": {
+   "at": "2026-12-16",
+   "status": "login"
+  },
+  "https://www.reviewnote.co.kr/campaigns/1606503": {
    "at": "2026-12-16",
    "status": "login"
   },
