@@ -13650,6 +13650,20 @@
    "verification_reason": "폼 페이지를 찾을 수 없음",
    "verification_status": "unverified"
   },
+  "nv-34bba8df6f": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/BCZkfOEjhhy",
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/crms3400/224519128703",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/crms3400/224519128703",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
+  },
   "nv-34f64a0d5d": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSfrvNBkVa0CE21ly9BYsGa-FnOhAV0G14LUcxI6pRQM44H_pA/viewform",
    "destination_checked": false,
@@ -16295,6 +16309,20 @@
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review"
+  },
+  "nv-504b130429": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": null,
+   "original_url": null,
+   "verification_code": "mismatch",
+   "verification_evidence_url": "https://form.naver.com/response/Hd3dHLeLyPf",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified"
   },
   "nv-5051c2bc36": {
    "candidate_url": "https://form.naver.com/response/BCG1ZquLGOc",
@@ -21000,6 +21028,20 @@
    "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
    "verification_status": "unverified"
   },
+  "nv-83d5acbb76": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/1o5TUKDfESN",
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/bsdonggublog/224515793095",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/bsdonggublog/224515793095",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified"
+  },
   "nv-83e79e0bf0": {
    "candidate_url": null,
    "destination_checked": false,
@@ -24024,6 +24066,20 @@
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
   },
+  "nv-a7cc7162e8": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScYVAo8p2r8Ol5c5Zu50IQxWhj965uhoq2iikjXBBkLu1hcjg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScYVAo8p2r8Ol5c5Zu50IQxWhj965uhoq2iikjXBBkLu1hcjg/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-a7ee447548": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdUH5gkB5cBVpS_CP99fpUy9-PJmoVz36Pu-QtPh8A9GnyoIA/viewform",
    "destination_checked": false,
@@ -24303,6 +24359,20 @@
    "verification_grade": "C",
    "verification_reason": "공지에 연결된 폼이 마감되었거나 없음",
    "verification_status": "unverified"
+  },
+  "nv-accbe8f970": {
+   "candidate_url": null,
+   "destination_checked": true,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA/viewform",
+   "last_checked_at": "2026-12-16",
+   "link_evidence": "official_notice",
+   "original_url": "https://blog.naver.com/ecolove6262/224519107264",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://blog.naver.com/ecolove6262/224519107264",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified"
   },
   "nv-acd3919c6e": {
    "candidate_url": null,
@@ -138517,6 +138587,10 @@
   },
   "https://form.naver.com/response/1nu38Gnq9wQ": {
    "at": "2026-11-09",
+   "status": "login"
+  },
+  "https://form.naver.com/response/1o5TUKDfESN": {
+   "at": "2026-12-16",
    "status": "login"
   },
   "https://form.naver.com/response/1oT0wErlUL4": {
