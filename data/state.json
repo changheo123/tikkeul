@@ -420,6 +420,7 @@
   "nv-2ab5962465": "nv-db0226984a",
   "nv-2af935f195": "nv-0143356e70",
   "nv-2b04e36118": "nv-601920517f",
+  "nv-2c025adb29": "dk-7f38fbc8f6",
   "nv-2c15efbc46": "dk-5deeb734fe",
   "nv-2c67667f91": "dk-2fe9cb4704",
   "nv-2c89d7020c": "eh-c3ad71a7c8",
@@ -796,6 +797,7 @@
   "nv-82d6a64d9b": "dk-4839ee1d27",
   "nv-831fb59be1": "nv-0143356e70",
   "nv-8354efdcc5": "nv-40e9ace36e",
+  "nv-837e62879f": "nv-5fcbc30764",
   "nv-839c25d8e5": "nv-32c204f5da",
   "nv-83a749c2a1": "nv-828a2cdcd9",
   "nv-83b8a346c4": "nv-0899e8774e",
@@ -1033,6 +1035,7 @@
   "nv-b568bab938": "nv-40e9ace36e",
   "nv-b5e56b838b": "nv-0143356e70",
   "nv-b639030474": "nv-575034eff8",
+  "nv-b63a3f8aca": "nv-a2130fff02",
   "nv-b67c8a1cb3": "nv-46f2be2d89",
   "nv-b6f079babd": "nv-0143356e70",
   "nv-b7738880e3": "nv-090d66fa15",
@@ -1102,6 +1105,7 @@
   "nv-c27bfa1c32": "nv-ac41b42cd0",
   "nv-c27f655cf7": "dk-60110973cd",
   "nv-c2dd7fee61": "nv-00dc8c6ee9",
+  "nv-c30532c7b2": "dk-0b9c2829ac",
   "nv-c31048e99b": "nv-268f509038",
   "nv-c3192e11da": "nv-12112e3075",
   "nv-c37310bbd5": "nv-a2130fff02",
@@ -1125,6 +1129,7 @@
   "nv-c67dec0739": "nv-02822c5ca5",
   "nv-c6cc4737a4": "dk-d74ce5e98f",
   "nv-c6dbcca385": "nv-aca892d92f",
+  "nv-c70f57b508": "eh-d60c807820",
   "nv-c75555a376": "nv-a39db5dd17",
   "nv-c785525613": "eh-36d8ef1139",
   "nv-c7a9cc0f5c": "nv-2dedca1669",
@@ -1270,6 +1275,7 @@
   "nv-e738badee8": "nv-5cb4eca7e3",
   "nv-e7d5b75ee5": "nv-090d66fa15",
   "nv-e80c2aeae0": "nv-0143356e70",
+  "nv-e82c66899a": "nv-7c67a97ee2",
   "nv-e83ef659f4": "nv-b3ee9a601a",
   "nv-e85a78decd": "nv-090d66fa15",
   "nv-e88e23333f": "nv-0143356e70",
@@ -1293,6 +1299,7 @@
   "nv-eb7fa0aa30": "nv-011a662eea",
   "nv-ebf42d5cec": "nv-b65e0b854f",
   "nv-ec2ec335b2": "nv-45f00b65e8",
+  "nv-ec66832947": "dk-4281837e51",
   "nv-ec7bd15299": "nv-0143356e70",
   "nv-ecc25f39ec": "nv-0e308bc88f",
   "nv-eced65fe3c": "nv-3210087411",
@@ -1325,6 +1332,7 @@
   "nv-f12fe86ffa": "nv-3cd8f3b5ed",
   "nv-f14874bcdc": "nv-45f00b65e8",
   "nv-f16dcca8cd": "nv-02822c5ca5",
+  "nv-f1708f95ed": "nv-7c67a97ee2",
   "nv-f1cf7c6769": "dk-d74ce5e98f",
   "nv-f2683914b8": "nv-0143356e70",
   "nv-f28ad4d825": "nv-6c59a60975",
@@ -5911,7 +5919,7 @@
   "https://vo.la/O5a6KCv": "https://m.blog.naver.com/ok_hira/224442524892"
  },
  "fails": {
-  "busan": 2,
+  "busan": 3,
   "contestkorea": 0,
   "danawa": 0,
   "ddalkak": 0,
@@ -5920,9 +5928,9 @@
   "events_kr": 0,
   "gangnam": 1,
   "gonggongevent": 0,
-  "korissue": 9,
-  "korissue_orgs": 9,
-  "mohw": 1,
+  "korissue": 10,
+  "korissue_orgs": 10,
+  "mohw": 0,
   "mrblog": 0,
   "naver": 0,
   "reviewnote": 0,
@@ -5931,7 +5939,7 @@
   "touredu": 0,
   "wevity": 0,
   "yuvent": 0,
-  "zzalzzal": 223
+  "zzalzzal": 224
  },
  "korissue": {
   "parents": {
@@ -12195,8 +12203,8 @@
  },
  "lastOk": {
   "busan": "2026-12-17T07:46:35+09:00",
-  "contestkorea": "2026-12-17T09:35:00+09:00",
-  "danawa": "2026-12-17T09:35:00+09:00",
+  "contestkorea": "2026-12-17T11:33:30+09:00",
+  "danawa": "2026-12-17T11:33:30+09:00",
   "ddalkak": "2026-12-17T09:35:00+09:00",
   "eventhouse": "2026-12-17T10:36:35+09:00",
   "eventhouse_search": "2026-12-17T08:40:46+09:00",
@@ -12204,9 +12212,9 @@
   "gonggongevent": "2026-12-17T09:35:00+09:00",
   "korissue": "2026-12-17T01:42:05+09:00",
   "korissue_orgs": "2026-12-17T01:42:05+09:00",
-  "mohw": "2026-12-17T09:35:00+09:00",
+  "mohw": "2026-12-17T11:33:30+09:00",
   "mrblog": "2026-12-17T09:35:00+09:00",
-  "naver": "2026-12-17T09:35:00+09:00",
+  "naver": "2026-12-17T11:33:30+09:00",
   "reviewnote": "2026-12-17T09:35:00+09:00",
   "rss_feeds": "2026-12-17T05:55:23+09:00",
   "sbs": "2026-12-17T09:35:00+09:00",
@@ -12217,8 +12225,8 @@
  },
  "lastRun": {
   "busan": "2026-12-17T07:46:35+09:00",
-  "contestkorea": "2026-12-17T09:35:00+09:00",
-  "danawa": "2026-12-17T09:35:00+09:00",
+  "contestkorea": "2026-12-17T11:33:30+09:00",
+  "danawa": "2026-12-17T11:33:30+09:00",
   "ddalkak": "2026-12-17T09:35:00+09:00",
   "eventhouse": "2026-12-17T10:36:35+09:00",
   "eventhouse_search": "2026-12-17T08:40:46+09:00",
@@ -12226,13 +12234,13 @@
   "gonggongevent": "2026-12-17T09:35:00+09:00",
   "korissue": "2026-12-17T01:42:05+09:00",
   "korissue_orgs": "2026-12-17T01:42:05+09:00",
-  "mohw": "2026-12-17T09:35:00+09:00",
+  "mohw": "2026-12-17T11:33:30+09:00",
   "mrblog": "2026-12-17T09:35:00+09:00",
-  "naver": "2026-12-17T09:35:00+09:00",
+  "naver": "2026-12-17T11:33:30+09:00",
   "reviewnote": "2026-12-17T09:35:00+09:00",
   "rss_feeds": "2026-12-17T05:55:23+09:00",
   "sbs": "2026-12-17T09:35:00+09:00",
-  "telegram": "2026-12-17T09:35:00+09:00",
+  "telegram": "2026-12-17T11:33:30+09:00",
   "touredu": "2026-12-17T09:35:00+09:00",
   "wevity": "2026-12-17T05:55:23+09:00",
   "youtube": "2026-12-17T09:35:00+09:00",
@@ -12491,7 +12499,7 @@
   }
  },
  "naver": {
-  "calls": 1084,
+  "calls": 1353,
   "date": "2026-12-17"
  },
  "shortlinks": {
@@ -19845,6 +19853,12 @@
    "status": "error",
    "to": "https://forms.gle/xNX3DA16KEB5sk3PA"
   },
+  "https://forms.gle/xPEEURpty1Vz5ZQe6": {
+   "at": "2026-12-17",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScE5BUznKbJUCyzC7JzCEmXcAf-NUS_ncAZSsVBp35YqpttgQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScE5BUznKbJUCyzC7JzCEmXcAf-NUS_ncAZSsVBp35YqpttgQ/viewform?usp=send_form"
+  },
   "https://forms.gle/xVqGmeWyR8jyeDH36": {
    "at": "2026-11-17",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSc0-Dbj3B9OaCZdGUDtjJ6801JgZg0BM2yoVCU21YW3SeOFPg/viewform",
@@ -21104,6 +21118,12 @@
    "final": "https://form.naver.com/response/Cpn9oTnfMNc",
    "status": "form",
    "to": "https://form.naver.com/response/Cpn9oTnfMNc"
+  },
+  "https://naver.me/GEdG02tu": {
+   "at": "2026-12-17",
+   "final": "https://form.naver.com/response/J2U084tB7In",
+   "status": "form",
+   "to": "https://form.naver.com/response/J2U084tB7In"
   },
   "https://naver.me/GEdxk6mr": {
    "at": "2026-12-02",
