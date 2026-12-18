@@ -973,6 +973,7 @@
   "nv-9682850bb9": "nv-2ee77a58df",
   "nv-96f852208d": "nv-07d4ad08bf",
   "nv-97363bc654": "nv-7856ab6a09",
+  "nv-97384ac07b": "nv-422926b983",
   "nv-977fd6f0fd": "nv-2ee77a58df",
   "nv-979882f83d": "nv-0e82aada73",
   "nv-979fbe3518": "nv-2ee77a58df",
@@ -1356,8 +1357,10 @@
   "nv-e0aa9e2208": "nv-3195502bd3",
   "nv-e0dd7e0b6f": "nv-c3fd3abff4",
   "nv-e0de802bd6": "nv-0143356e70",
+  "nv-e102d0b74c": "nv-79d8b001dd",
   "nv-e1137c2a7f": "nv-ccb0622b79",
   "nv-e1330f275c": "nv-2dedca1669",
+  "nv-e1802e7a11": "nv-8605f4e204",
   "nv-e1b52e1a5d": "nv-02822c5ca5",
   "nv-e1b8534096": "nv-3195502bd3",
   "nv-e1ba5bc604": "dk-0dc9e2b88e",
@@ -1875,7 +1878,10 @@
    "13423": "ck-b0b1dc04b8",
    "13425": "ck-9e0ffa01ac",
    "13428": "ck-5128964863",
-   "13429": "skip:유료 조건: 구매"
+   "13429": "skip:유료 조건: 구매",
+   "13433": "ck-ea101ce67f",
+   "13434": "ck-599c74e712",
+   "13435": "ck-8dbc934369"
   }
  },
  "ddalkakPages": {
@@ -6043,7 +6049,7 @@
   "https://vo.la/O5a6KCv": "https://m.blog.naver.com/ok_hira/224442524892"
  },
  "fails": {
-  "busan": 25,
+  "busan": 26,
   "contestkorea": 0,
   "danawa": 0,
   "ddalkak": 0,
@@ -6052,8 +6058,8 @@
   "events_kr": 0,
   "gangnam": 1,
   "gonggongevent": 0,
-  "korissue": 6,
-  "korissue_orgs": 6,
+  "korissue": 7,
+  "korissue_orgs": 7,
   "mohw": 0,
   "mrblog": 0,
   "naver": 0,
@@ -6063,7 +6069,7 @@
   "touredu": 0,
   "wevity": 0,
   "yuvent": 0,
-  "zzalzzal": 246
+  "zzalzzal": 247
  },
  "korissue": {
   "parents": {
@@ -12823,8 +12829,8 @@
  },
  "lastOk": {
   "busan": "2026-12-17T07:46:35+09:00",
-  "contestkorea": "2026-12-18T07:16:36+09:00",
-  "danawa": "2026-12-18T07:16:36+09:00",
+  "contestkorea": "2026-12-18T09:48:11+09:00",
+  "danawa": "2026-12-18T09:48:11+09:00",
   "ddalkak": "2026-12-18T07:16:36+09:00",
   "eventhouse": "2026-12-18T09:09:11+09:00",
   "eventhouse_search": "2026-12-18T09:09:11+09:00",
@@ -12834,7 +12840,7 @@
   "korissue_orgs": "2026-12-18T03:53:49+09:00",
   "mohw": "2026-12-18T09:09:11+09:00",
   "mrblog": "2026-12-18T07:16:36+09:00",
-  "naver": "2026-12-18T07:16:36+09:00",
+  "naver": "2026-12-18T09:48:11+09:00",
   "reviewnote": "2026-12-18T07:16:36+09:00",
   "rss_feeds": "2026-12-18T08:13:36+09:00",
   "sbs": "2026-12-18T07:16:36+09:00",
@@ -12845,8 +12851,8 @@
  },
  "lastRun": {
   "busan": "2026-12-17T07:46:35+09:00",
-  "contestkorea": "2026-12-18T07:16:36+09:00",
-  "danawa": "2026-12-18T07:16:36+09:00",
+  "contestkorea": "2026-12-18T09:48:11+09:00",
+  "danawa": "2026-12-18T09:48:11+09:00",
   "ddalkak": "2026-12-18T07:16:36+09:00",
   "eventhouse": "2026-12-18T09:09:11+09:00",
   "eventhouse_search": "2026-12-18T09:09:11+09:00",
@@ -12856,11 +12862,11 @@
   "korissue_orgs": "2026-12-18T03:53:49+09:00",
   "mohw": "2026-12-18T09:09:11+09:00",
   "mrblog": "2026-12-18T07:16:36+09:00",
-  "naver": "2026-12-18T07:16:36+09:00",
+  "naver": "2026-12-18T09:48:11+09:00",
   "reviewnote": "2026-12-18T07:16:36+09:00",
   "rss_feeds": "2026-12-18T08:13:36+09:00",
   "sbs": "2026-12-18T07:16:36+09:00",
-  "telegram": "2026-12-18T07:16:36+09:00",
+  "telegram": "2026-12-18T09:48:11+09:00",
   "touredu": "2026-12-18T07:16:36+09:00",
   "wevity": "2026-12-18T08:13:36+09:00",
   "youtube": "2026-12-18T07:16:36+09:00",
@@ -12993,12 +12999,11 @@
    "1160881": "유료 조건: 결제,주문 시"
   },
   "naver": {
-   "https://blog.naver.com/apptech72/224517530423": "요약에 경품·날짜 없음",
+   "https://blog.naver.com/apptech72/224517530423": "유료 조건: 구매",
    "https://blog.naver.com/chaggobi/224514392524": "요약에 경품·날짜 없음",
    "https://blog.naver.com/ddoovlyy/224519117744": "마감된 행사",
-   "https://blog.naver.com/ddoovlyy/224519145403": "요약에 경품·날짜 없음",
+   "https://blog.naver.com/ddoovlyy/224519145403": "마감된 행사",
    "https://blog.naver.com/esc431/224517085601": "마감된 행사",
-   "https://blog.naver.com/hannah_8114/224519898486": "마감된 행사",
    "https://blog.naver.com/historia315/224517485625": "기간·경품·참여 방법 모두 확인 안 됨",
    "https://blog.naver.com/mclip_kr/224515621863": "요약에 경품·날짜 없음",
    "https://blog.naver.com/meunggussi/224516558488": "마감된 행사",
@@ -13015,7 +13020,8 @@
    "https://blog.naver.com/silumin/224517362910": "기간·경품·참여 방법 모두 확인 안 됨",
    "https://blog.naver.com/silumin/224517453903": "마감된 행사",
    "https://blog.naver.com/silumin/224517582504": "요약에 경품·날짜 없음",
-   "https://blog.naver.com/silumin/224519298439": "마감된 행사",
+   "https://blog.naver.com/silumin/224519298439": "요약에 경품·날짜 없음",
+   "https://blog.naver.com/silumin/224521150796": "요약에 경품·날짜 없음",
    "https://blog.naver.com/soul0126/224520367034": "기간·경품·참여 방법 모두 확인 안 됨",
    "https://blog.naver.com/sunwhon/224516613296": "요약에 경품·날짜 없음",
    "https://blog.naver.com/universedia04/224517122218": "요약에 경품·날짜 없음",
@@ -13135,7 +13141,7 @@
   }
  },
  "naver": {
-  "calls": 1163,
+  "calls": 1457,
   "date": "2026-12-18"
  },
  "shortlinks": {
@@ -21640,6 +21646,12 @@
    "final": "https://form.naver.com/response/IzzwVUdEA3q",
    "status": "form",
    "to": "https://form.naver.com/response/IzzwVUdEA3q"
+  },
+  "https://naver.me/FYrZiPSX": {
+   "at": "2026-12-18",
+   "final": "https://form.naver.com/response/7oVz6h2GEU2",
+   "status": "form",
+   "to": "https://form.naver.com/response/7oVz6h2GEU2"
   },
   "https://naver.me/FZoMwtEl": {
    "at": "2026-11-27",
