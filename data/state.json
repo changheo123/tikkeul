@@ -6054,6 +6054,7 @@
    "376": "ek-b6e2efd8ff",
    "377": "ek-be4d979ef9",
    "378": "skip:이벤트 신호 없음",
+   "379": "ek-c829eb96ce",
    "38": "skip:이벤트 신호 없음",
    "39": "ek-ca3512f4df",
    "40": "ek-af3e133428",
@@ -6117,7 +6118,7 @@
   "https://vo.la/O5a6KCv": "https://m.blog.naver.com/ok_hira/224442524892"
  },
  "fails": {
-  "busan": 32,
+  "busan": 33,
   "contestkorea": 0,
   "danawa": 0,
   "ddalkak": 0,
@@ -6126,8 +6127,8 @@
   "events_kr": 0,
   "gangnam": 1,
   "gonggongevent": 0,
-  "korissue": 0,
-  "korissue_orgs": 0,
+  "korissue": 1,
+  "korissue_orgs": 1,
   "mohw": 0,
   "mrblog": 0,
   "naver": 0,
@@ -6137,7 +6138,7 @@
   "touredu": 0,
   "wevity": 0,
   "yuvent": 0,
-  "zzalzzal": 253
+  "zzalzzal": 254
  },
  "korissue": {
   "parents": {
@@ -12904,13 +12905,13 @@
   "contestkorea": "2026-12-18T15:40:03+09:00",
   "danawa": "2026-12-18T15:40:03+09:00",
   "ddalkak": "2026-12-18T14:35:57+09:00",
-  "eventhouse": "2026-12-18T15:40:03+09:00",
-  "eventhouse_search": "2026-12-18T12:42:04+09:00",
-  "events_kr": "2026-12-18T15:40:03+09:00",
+  "eventhouse": "2026-12-18T16:55:42+09:00",
+  "eventhouse_search": "2026-12-18T16:55:42+09:00",
+  "events_kr": "2026-12-18T16:55:42+09:00",
   "gonggongevent": "2026-12-18T14:35:57+09:00",
   "korissue": "2026-12-18T15:40:03+09:00",
   "korissue_orgs": "2026-12-18T15:40:03+09:00",
-  "mohw": "2026-12-18T15:40:03+09:00",
+  "mohw": "2026-12-18T16:55:42+09:00",
   "mrblog": "2026-12-18T14:35:57+09:00",
   "naver": "2026-12-18T15:40:03+09:00",
   "reviewnote": "2026-12-18T14:35:57+09:00",
@@ -12926,13 +12927,13 @@
   "contestkorea": "2026-12-18T15:40:03+09:00",
   "danawa": "2026-12-18T15:40:03+09:00",
   "ddalkak": "2026-12-18T14:35:57+09:00",
-  "eventhouse": "2026-12-18T15:40:03+09:00",
-  "eventhouse_search": "2026-12-18T12:42:04+09:00",
-  "events_kr": "2026-12-18T15:40:03+09:00",
+  "eventhouse": "2026-12-18T16:55:42+09:00",
+  "eventhouse_search": "2026-12-18T16:55:42+09:00",
+  "events_kr": "2026-12-18T16:55:42+09:00",
   "gonggongevent": "2026-12-18T14:35:57+09:00",
   "korissue": "2026-12-18T15:40:03+09:00",
   "korissue_orgs": "2026-12-18T15:40:03+09:00",
-  "mohw": "2026-12-18T15:40:03+09:00",
+  "mohw": "2026-12-18T16:55:42+09:00",
   "mrblog": "2026-12-18T14:35:57+09:00",
   "naver": "2026-12-18T15:40:03+09:00",
   "reviewnote": "2026-12-18T14:35:57+09:00",
@@ -13016,9 +13017,7 @@
    "323286": "기간·경품·참여 방법 모두 확인 안 됨",
    "323349": "기간·경품·참여 방법 모두 확인 안 됨"
   },
-  "events_kr": {
-   "378": "이벤트 신호 없음"
-  },
+  "events_kr": {},
   "gonggongevent": {
    "12월 10일 마감 공공이벤트 4건 모음｜제목·원문 링크 정리": "종료·안내 글",
    "12월 10일 마감｜대법원 고마운 사람 태그 댓글 이벤트｜네이버페이 5만": "종료·안내 글",
@@ -15945,6 +15944,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSe0i-lyF8g4_UWOiFgeiawYvkWU1QRzjjyqEYzQFRy34sEXwA/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSe0i-lyF8g4_UWOiFgeiawYvkWU1QRzjjyqEYzQFRy34sEXwA/viewform?usp=send_form"
+  },
+  "https://forms.gle/JvpTTVc1HXS4EFga9": {
+   "at": "2026-12-18",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSciHNG-Mth9zPEgBHpyxgPVBFiR6kmNIgKWNAvAQyTEWcLHEQ/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSciHNG-Mth9zPEgBHpyxgPVBFiR6kmNIgKWNAvAQyTEWcLHEQ/viewform?usp=send_form"
   },
   "https://forms.gle/K2vbuZQKvFZFUDjR6": {
    "at": "2026-12-10",
