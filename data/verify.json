@@ -25956,6 +25956,20 @@
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
   },
+  "nv-b5df06774e": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScdPgr6ik747le0FWxcunDw5sLGfx9J7y8og0MYuQtwPJgtjg/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2026-12-19",
+   "link_evidence": "event_text",
+   "original_url": null,
+   "verification_code": "form_forbidden",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "접근이 제한된 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review"
+  },
   "nv-b60e45a808": {
    "candidate_url": null,
    "destination_checked": false,
@@ -141176,6 +141190,10 @@
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScdEfQKLGTFPvwHpzs0MbTKHZvp-5M3joO1wwVfHieu9nMowQ/viewform": {
    "at": "2026-12-03",
+   "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScdPgr6ik747le0FWxcunDw5sLGfx9J7y8og0MYuQtwPJgtjg/viewform": {
+   "at": "2026-12-19",
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScdSzOIfEBILrDRzmoocuJnokV6YCUIIs_SoSzlT-yOFJjvZw/viewform": {
