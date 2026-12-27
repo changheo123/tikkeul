@@ -170,9 +170,13 @@ def test_full_prize_list_and_html():
     assert _el(title="맥북 받자", prize="상품 1명", prizeAll=["커피 쿠폰 10명"])[0] == []
     from lxml import html as LH
     from collector.sources import aggregators as A
-    page = """<div class='g' id='89508'><b> ● [행안부] 퀴즈 풀고 에어팟 받자 이벤트!!</b></div><div class='gsub'>
+    # 마감일을 고정하면 그날이 지나 종료로 빠져 테스트가 깨진다. 오늘 기준 상대 날짜로 쓴다.
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    s, e, a = (today + dt.timedelta(days=n) for n in (-3, 10, 12))
+    period = f"{s.month}/{s.day:02d}~ {e.month}/{e.day:02d} ({a.month}/{a.day:02d})"
+    page = f"""<div class='g' id='89508'><b> ● [행안부] 퀴즈 풀고 에어팟 받자 이벤트!!</b></div><div class='gsub'>
     <p>ㆍ응모번호ㆍ 인스타 89508-010</p><p>ㆍ주최회사ㆍ<b>행정안전부<span class='sitemore' onclick="gow('?parent=20978&keyword=%EA%B5%AD');"></span></b></p>
-    <p>ㆍ응모형태ㆍ퀴즈/퍼즐</p><p>ㆍ경품내역ㆍ에어팟-1명</p><p>ㆍ응모기간ㆍ11/01~ 12/30 (12/31)</p>
+    <p>ㆍ응모형태ㆍ퀴즈/퍼즐</p><p>ㆍ경품내역ㆍ에어팟-1명</p><p>ㆍ응모기간ㆍ{period}</p>
     <p>ㆍ응모주소ㆍ<a href='https://www.instagram.com/p/AbC/'>응모주소</a> <a href='https://naver.me/x1'>폼양식</a></p><p>ㆍ응모메모ㆍ① 팔로우 ② 댓글</p>
     <div class='gsort' id='gift1'>ㆍ에어팟-1명<br>ㆍ커피-30명</div></div>"""
     st, evs, sk, seen = {}, [], {}, []
@@ -907,16 +911,21 @@ def test_eventhouse_go4_redirect_is_the_form():
 def test_struck_period_is_not_next_year():
     from lxml import html as H
     from collector.sources import aggregators as A
-    page = """<div class='g' id='1'><b> ● [기관] 지난 퀴즈 이벤트!!</b></div><div class='gsub'>
+    # 날짜를 고정하면 그날이 지나 테스트가 깨진다(12-20 이후 수집 중단). 오늘 기준 앞으로 올 날짜로 쓴다.
+    # 연도 없는 일정이 올해 미래로 해석되는데 취소선이면, 지난해로 되돌려 종료 처리해야 한다.
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    s, e, a = (today + dt.timedelta(days=n) for n in (3, 10, 13))
+    period = f"{s.month}/{s.day:02d}~ {e.month}/{e.day:02d} ({a.month}/{a.day:02d})"
+    page = f"""<div class='g' id='1'><b> ● [기관] 지난 퀴즈 이벤트!!</b></div><div class='gsub'>
     <p>ㆍ응모번호ㆍ 홈페이지 12345-001</p><p>ㆍ경품내역ㆍ커피-10명</p>
-    <p>ㆍ응모기간ㆍ<strike>12/01~ 12/20 (12/25)</strike></p>
+    <p>ㆍ응모기간ㆍ<strike>{period}</strike></p>
     <p>ㆍ응모주소ㆍ<a href='https://city.example/old'>응모주소</a></p></div>"""
     events, skipped, seen = [], {}, []
     assert A._kor_page(H.fromstring("<div>" + page + "</div>"), {}, events, skipped, seen) == 1
-    assert events[0]["forceEnded"] is True and events[0]["end"].startswith("2025-12-")
+    assert events[0]["forceEnded"] is True and events[0]["end"].startswith(f"{e.year - 1}-{e.month:02d}-")
     # 게시일이 있으면 그 해로 맞춰 이미 지난 행사는 진행 중으로 돌아오지 않는다
     pub = "https://www.instagram.com/p/DQ-tORpkmXU/"
-    page2 = page.replace("https://city.example/old", pub).replace("12/01~ 12/20 (12/25)", "11/13~ 11/20 (11/25)")
+    page2 = page.replace("https://city.example/old", pub).replace(period, "11/13~ 11/20 (11/25)")
     events = []
     assert A._kor_page(H.fromstring("<div>" + page2 + "</div>"), {}, events, skipped, seen) == 1
     assert events == []
