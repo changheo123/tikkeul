@@ -6365,18 +6365,18 @@
   "https://vo.la/O5a6KCv": "https://m.blog.naver.com/ok_hira/224442524892"
  },
  "fails": {
-  "busan": 99,
+  "busan": 100,
   "contestkorea": 0,
   "danawa": 0,
   "ddalkak": 0,
   "eventhouse": 0,
   "eventhouse_search": 0,
-  "events_kr": 11,
+  "events_kr": 12,
   "gangnam": 1,
   "gonggongevent": 0,
-  "korissue": 56,
-  "korissue_orgs": 56,
-  "mohw": 1,
+  "korissue": 57,
+  "korissue_orgs": 57,
+  "mohw": 0,
   "mrblog": 0,
   "naver": 0,
   "reviewnote": 0,
@@ -6385,7 +6385,7 @@
   "touredu": 0,
   "wevity": 0,
   "yuvent": 0,
-  "zzalzzal": 320
+  "zzalzzal": 321
  },
  "korissue": {
   "parents": {
@@ -13576,20 +13576,20 @@
   "contestkorea": "2026-12-28T00:49:01+09:00",
   "danawa": "2026-12-28T00:49:01+09:00",
   "ddalkak": "2026-12-27T23:47:06+09:00",
-  "eventhouse": "2026-12-28T00:49:01+09:00",
+  "eventhouse": "2026-12-28T02:13:13+09:00",
   "eventhouse_search": "2026-12-27T23:47:06+09:00",
   "events_kr": "2026-12-20T23:53:24+09:00",
   "gonggongevent": "2026-12-27T23:47:06+09:00",
   "korissue": "2026-12-19T04:00:24+09:00",
   "korissue_orgs": "2026-12-19T04:00:24+09:00",
-  "mohw": "2026-12-27T23:47:06+09:00",
+  "mohw": "2026-12-28T02:13:13+09:00",
   "mrblog": "2026-12-27T23:47:06+09:00",
   "naver": "2026-12-28T00:49:01+09:00",
   "reviewnote": "2026-12-27T23:47:06+09:00",
-  "rss_feeds": "2026-12-27T19:20:10+09:00",
+  "rss_feeds": "2026-12-28T02:13:13+09:00",
   "sbs": "2026-12-27T23:47:06+09:00",
   "touredu": "2026-12-27T23:47:06+09:00",
-  "wevity": "2026-12-27T19:20:10+09:00",
+  "wevity": "2026-12-28T02:13:13+09:00",
   "yuvent": "2026-12-27T23:47:06+09:00",
   "zzalzzal": "2026-12-08T08:01:05+09:00"
  },
@@ -13598,21 +13598,21 @@
   "contestkorea": "2026-12-28T00:49:01+09:00",
   "danawa": "2026-12-28T00:49:01+09:00",
   "ddalkak": "2026-12-27T23:47:06+09:00",
-  "eventhouse": "2026-12-28T00:49:01+09:00",
+  "eventhouse": "2026-12-28T02:13:13+09:00",
   "eventhouse_search": "2026-12-27T23:47:06+09:00",
   "events_kr": "2026-12-20T23:53:24+09:00",
   "gonggongevent": "2026-12-27T23:47:06+09:00",
   "korissue": "2026-12-19T04:00:24+09:00",
   "korissue_orgs": "2026-12-19T04:00:24+09:00",
-  "mohw": "2026-12-27T23:47:06+09:00",
+  "mohw": "2026-12-28T02:13:13+09:00",
   "mrblog": "2026-12-27T23:47:06+09:00",
   "naver": "2026-12-28T00:49:01+09:00",
   "reviewnote": "2026-12-27T23:47:06+09:00",
-  "rss_feeds": "2026-12-27T19:20:10+09:00",
+  "rss_feeds": "2026-12-28T02:13:13+09:00",
   "sbs": "2026-12-27T23:47:06+09:00",
   "telegram": "2026-12-28T00:49:01+09:00",
   "touredu": "2026-12-27T23:47:06+09:00",
-  "wevity": "2026-12-27T19:20:10+09:00",
+  "wevity": "2026-12-28T02:13:13+09:00",
   "youtube": "2026-12-27T23:47:06+09:00",
   "yuvent": "2026-12-27T23:47:06+09:00",
   "zzalzzal": "2026-12-08T08:01:05+09:00"
@@ -14130,6 +14130,12 @@
    "final": null,
    "status": "not_form",
    "to": "https://www.3o3campus.co.kr/event/theyoonplus_earlybird?utm_source=outchannel&utm_medium=youtube&utm_campaign=3o3_Teamyun261224_3o3campus_long02"
+  },
+  "https://bit.ly/Happy-MBB": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "not_form",
+   "to": "https://www.audiolibrary.com.co/MBB/Happy"
   },
   "https://bit.ly/sieonschool": {
    "at": "2026-12-07",
@@ -32029,6 +32035,54 @@
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=318927&go=4"
   },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=318974&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=318974&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319019&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319019&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319022&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319022&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319036&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319036&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319038&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319038&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319054&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319054&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319055&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319055&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319086&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319086&go=4"
+  },
   "https://www.eventhouse.kr/site/fgo.php?fnum=319103&go=4": {
    "at": "2026-12-20",
    "final": null,
@@ -32041,20 +32095,158 @@
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319110&go=4"
   },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319121&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319121&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319131&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319131&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319135&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319135&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319177&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319177&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319211&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319211&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319278&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319278&go=4"
+  },
   "https://www.eventhouse.kr/site/fgo.php?fnum=319283&go=4": {
    "at": "2026-12-20",
    "final": null,
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319283&go=4"
   },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319376&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319376&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319438&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319438&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319466&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319466&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319467&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319467&go=4"
+  },
   "https://www.eventhouse.kr/site/fgo.php?fnum=319470&go=4": {
-   "at": "2026-12-20",
+   "at": "2026-12-28",
    "final": null,
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319470&go=4"
   },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319472&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319472&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319477&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319477&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319487&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319487&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319501&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319501&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319574&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319574&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319607&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319607&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319613&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319613&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319628&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319628&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319635&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319635&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319637&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319637&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319640&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319640&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319664&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319664&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319681&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319681&go=4"
+  },
   "https://www.eventhouse.kr/site/fgo.php?fnum=319689&go=4": {
-   "at": "2026-12-20",
+   "at": "2026-12-28",
    "final": null,
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319689&go=4"
@@ -32065,11 +32257,227 @@
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319708&go=4"
   },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319728&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319728&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319744&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319744&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319763&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319763&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319783&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319783&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319801&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319801&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319825&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319825&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319842&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319842&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319843&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319843&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319845&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319845&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319859&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319859&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319861&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319861&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319871&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319871&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319885&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319885&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319901&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319901&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319905&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319905&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=319987&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=319987&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320027&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320027&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320064&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320064&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320068&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320068&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320105&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320105&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320115&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320115&go=4"
+  },
   "https://www.eventhouse.kr/site/fgo.php?fnum=320135&go=4": {
-   "at": "2026-12-20",
+   "at": "2026-12-28",
    "final": null,
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320135&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320169&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320169&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320172&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320172&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320181&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320181&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320210&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320210&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320222&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320222&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320255&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320255&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320257&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320257&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320278&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320278&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320279&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320279&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320297&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320297&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320367&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320367&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320376&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320376&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320386&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320386&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320397&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320397&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320401&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320401&go=4"
   },
   "https://www.eventhouse.kr/site/fgo.php?fnum=320408&go=4": {
    "at": "2026-12-18",
@@ -32077,17 +32485,83 @@
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320408&go=4"
   },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320412&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320412&go=4"
+  },
   "https://www.eventhouse.kr/site/fgo.php?fnum=320414&go=4": {
-   "at": "2026-12-20",
+   "at": "2026-12-28",
    "final": null,
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320414&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320436&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320436&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320438&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320438&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320451&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320451&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320455&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320455&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320460&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320460&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320520&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320520&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320524&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320524&go=4"
   },
   "https://www.eventhouse.kr/site/fgo.php?fnum=320575&go=4": {
    "at": "2026-12-27",
    "final": null,
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320575&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320581&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320581&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320594&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320594&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=320598&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=320598&go=4"
   },
   "https://www.eventhouse.kr/site/fgo.php?fnum=320632&go=4": {
    "at": "2026-12-27",
@@ -32124,6 +32598,18 @@
    "final": null,
    "status": "error",
    "to": "https://www.eventhouse.kr/site/fgo.php?fnum=321180&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=321330&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=321330&go=4"
+  },
+  "https://www.eventhouse.kr/site/fgo.php?fnum=321367&go=4": {
+   "at": "2026-12-28",
+   "final": null,
+   "status": "error",
+   "to": "https://www.eventhouse.kr/site/fgo.php?fnum=321367&go=4"
   },
   "https://www.eventhouse.kr/site/fgo.php?fnum=321376&go=4": {
    "at": "2026-11-29",
