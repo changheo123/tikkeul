@@ -938,6 +938,82 @@
    "verified_at": "2026-12-15",
    "who": null
   },
+  "ck-aeb8bbaa16": {
+   "addedAt": "2026-12-29T17:33:10+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": "https://share.beautifulstore.org/event/170",
+   "checked": null,
+   "count": 20,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": "2027-01-31",
+   "endTime": null,
+   "entry_type": "website",
+   "entry_url": null,
+   "firstSeen": "2026-12-29",
+   "formChecked": "2026-12-29",
+   "formLinks": [],
+   "formScanV": 2,
+   "form_url": null,
+   "grade": "C",
+   "id": "ck-aeb8bbaa16",
+   "is_restricted": false,
+   "issues": [
+    "원문 링크 접속"
+   ],
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "robots",
+   "link_evidence": "source_row",
+   "listUrl": "https://www.contestkorea.com/boad/bd_event/egoread.php?bd=11&seq=13475",
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "아름다운가게",
+   "original_url": null,
+   "place": null,
+   "platHint": null,
+   "prize": "기프티콘 쿠폰 (20명)",
+   "proof_reason": null,
+   "rawText": "아름다운가게\n조회수\n37\n물건의 생은 한번으로 끝나지 않으니까!\n아래 물품기부 가능 품목 중 하나를 골라\n내 물건이 새로운 주인에게 건네는 유쾌한 or 따뜻한 한마디를 남겨주세요!\n이벤트 기간 :\n~2027. 01. 31(일)\n당첨 발표 :\n2월 초\n당첨 선물 :\n기프티콘 쿠폰 (20명)\n참여 방법 :\nSTEP1) 물품기부 가능 품목 하나를 고르기!\nSTEP2) 물건이 새로운 주인에게 건네는 유쾌한 or 따뜻한 한마디 남기기!",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "ck-aeb8bbaa16",
+     "src": "ck",
+     "url": "https://share.beautifulstore.org/event/170"
+    }
+   ],
+   "src": "ck",
+   "srcUrls": [
+    "https://share.beautifulstore.org/event/170",
+    "https://www.contestkorea.com/boad/bd_event/egoread.php?bd=11&seq=13475"
+   ],
+   "start": "2026-12-24",
+   "status": "active",
+   "steps": [
+    ") 물품기부 가능 품목 하나를 고르기!",
+    ") 물건이 새로운 주인에게 건네는 유쾌한 or 따뜻한 한마디 남기기!"
+   ],
+   "tags": [],
+   "title": "<아름다운가게> 물건의 두번째 생 : 신춘문예",
+   "updatedAt": "2026-12-29T17:33:10+09:00",
+   "url": "https://share.beautifulstore.org/event/170",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "robots.txt로 페이지를 읽지 않음 (이벤트 글에 적힌 주소)",
+   "verification_status": "needs_review",
+   "verified_at": null,
+   "who": null
+  },
   "ck-aeced72b9e": {
    "addedAt": "2026-12-27T13:22:57+09:00",
    "announce": null,
@@ -3619,12 +3695,18 @@
      "id": "dk-2c4833c9f1",
      "src": "dk",
      "url": "https://ddalkak.work/events/poba-2027-blank-quiz-2612"
+    },
+    {
+     "id": "nv-b316a4ea13",
+     "src": "nv",
+     "url": "https://blog.naver.com/sos7406/224535464495"
     }
    ],
    "src": "dk",
    "srcUrls": [
     "https://ddalkak.work/events/poba-2027-blank-quiz-2612",
-    "https://form.naver.com/response/JdlQjG2o2YQ"
+    "https://form.naver.com/response/JdlQjG2o2YQ",
+    "https://blog.naver.com/sos7406/224535464495"
    ],
    "start": "2026-12-28",
    "status": "active",
@@ -3633,7 +3715,7 @@
     "로그인 필요"
    ],
    "title": "2027년 달라지는 행정공제회 행공이의 빈칸 퀴즈",
-   "updatedAt": "2026-12-29T10:53:52+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://form.naver.com/response/JdlQjG2o2YQ",
    "verification_evidence_url": "https://form.naver.com/response/JdlQjG2o2YQ",
    "verification_grade": "B",
@@ -4412,6 +4494,11 @@
      "id": "nv-60d950fab4",
      "src": "nv",
      "url": "https://lwmm.tistory.com/234"
+    },
+    {
+     "id": "nv-a13c75b765",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/191"
     }
    ],
    "src": "dk",
@@ -4430,7 +4517,8 @@
     "https://blog.naver.com/onz13/224531127305",
     "https://blog.naver.com/rndyddjr09/224526806431",
     "https://cafe.naver.com/aipromptlab26/1306",
-    "https://lwmm.tistory.com/234"
+    "https://lwmm.tistory.com/234",
+    "https://cafe.naver.com/goosehotdeal/191"
    ],
    "start": "2026-12-01",
    "status": "active",
@@ -4441,7 +4529,7 @@
     "로그인 필요"
    ],
    "title": "TS매거진 겨울호 오늘도 무사고 안전수칙 퀴즈 이벤트",
-   "updatedAt": "2026-12-28T18:10:49+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
    "verification_grade": "B",
@@ -90876,6 +90964,11 @@
      "id": "nv-a0e0e8d8ac",
      "src": "nv",
      "url": "https://cafe.naver.com/newsfeed/30575"
+    },
+    {
+     "id": "nv-b51ddc08bc",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/193"
     }
    ],
    "src": "eh",
@@ -90891,7 +90984,8 @@
     "https://blog.naver.com/aaeb1183/224525161389",
     "https://blog.naver.com/shcofield/224533680817",
     "https://blog.naver.com/damitex/224534969222",
-    "https://cafe.naver.com/newsfeed/30575"
+    "https://cafe.naver.com/newsfeed/30575",
+    "https://cafe.naver.com/goosehotdeal/193"
    ],
    "start": "2026-12-01",
    "status": "active",
@@ -90901,7 +90995,7 @@
    ],
    "tags": [],
    "title": "월간 통상 12월 퀴즈풀고 커피 받자 이벤트!! N",
-   "updatedAt": "2026-12-29T11:51:05+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://tongsangnews.kr/common/post/event.html",
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
    "verification_grade": "B",
@@ -194919,6 +195013,80 @@
    "url": "https://blog.naver.com/ghch127/224485802931",
    "who": null
   },
+  "nv-01bd5a1d45": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": "https://form.naver.com/response/7oxwQciehvj",
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": null,
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/ZdFq2dQR17qmAsXXA",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+    "https://form.naver.com/response/7oxwQciehvj",
+    "https://form.naver.com/response/AfJ4VwFUBhq"
+   ],
+   "form_url": "https://form.naver.com/response/7oxwQciehvj",
+   "grade": "C",
+   "id": "nv-01bd5a1d45",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "event_text",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "윈윈 체험단(맛집/리뷰/배송/기자) & 이벤트=경품/쿠폰/기프티콘",
+   "original_url": null,
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "https://forms.gle/ZdFq2dQR17qmAsXXA · 한국콘텐츠진흥원(KOCCA) 2026년 SNS 이용 만족도 조사 (내일 12/30... 시각과 경품은 공식 페이지에서 한 번 더 확인해 주세요. 출처: 응모천국 https://eungcheon.com",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-01bd5a1d45",
+     "src": "nv",
+     "url": "https://cafe.naver.com/rev/18669"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/rev/18669"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "화요일 오늘 마감 설문 2개, 내일은 애플워치·네이버페이 450명 넘게 있어요",
+   "updatedAt": "2026-12-29T17:34:33+09:00",
+   "url": "https://cafe.naver.com/rev/18669",
+   "verification_evidence_url": null,
+   "verification_grade": "B",
+   "verification_reason": "로그인이 필요한 폼이라 내용을 확인하지 못함 (이벤트 글에 적힌 폼)",
+   "verification_status": "needs_review",
+   "verified_at": null,
+   "who": null
+  },
   "nv-01c03c57e6": {
    "addedAt": "2026-12-20T12:02:53+09:00",
    "announce": null,
@@ -201757,7 +201925,9 @@
     "https://docs.google.com/forms/d/e",
     "https://form.naver.com/response/KPHI7f3KADj",
     "https://forms.gle/ymCaqDiAke5FqVLj6",
-    "https://form.naver.com/response/HGXHQpO0R8Z"
+    "https://form.naver.com/response/HGXHQpO0R8Z",
+    "https://form.naver.com/response/CYkx3TaltTQ",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM"
    ],
    "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
    "grade": "C",
@@ -201840,6 +202010,16 @@
      "id": "nv-177e24c9ef",
      "src": "nv",
      "url": "https://blog.naver.com/jjanmoney888/224535200193"
+    },
+    {
+     "id": "nv-3b49b7541e",
+     "src": "nv",
+     "url": "https://blog.naver.com/navilllera/224535526796"
+    },
+    {
+     "id": "nv-9a8ab4b477",
+     "src": "nv",
+     "url": "https://blog.naver.com/tamay/224535483082"
     }
    ],
    "src": "nv",
@@ -201854,7 +202034,9 @@
     "https://blog.naver.com/fet45/224534829641",
     "https://blog.naver.com/am70110/224534810836",
     "https://blog.naver.com/gam604/224534943489",
-    "https://blog.naver.com/jjanmoney888/224535200193"
+    "https://blog.naver.com/jjanmoney888/224535200193",
+    "https://blog.naver.com/navilllera/224535526796",
+    "https://blog.naver.com/tamay/224535483082"
    ],
    "start": null,
    "status": "active",
@@ -201863,7 +202045,7 @@
     "원문 미확인"
    ],
    "title": "2026년 12월 카카오뱅크 트래블 체크카드·Npay 티머니 충전 혜택 & 경....",
-   "updatedAt": "2026-12-29T14:50:00+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/apptech72/224532866253",
    "verification_evidence_url": "https://blog.naver.com/apptech72/224532866253",
    "verification_grade": "C",
@@ -204517,7 +204699,8 @@
     "https://blog.naver.com/98violet_yj/224532865522",
     "https://blog.naver.com/kimdm82/224533293966",
     "https://info.korail.com/info/selectBbsNttView.do?bbsNo=200&integrDeptCode&key=910&nttNo=27711&pageIndex=1&searchCnd=all&searchCtgry&searchKrwd",
-    "https://gonggongevent.blogspot.com/2026/12/korail-best-service-dec31.html"
+    "https://gonggongevent.blogspot.com/2026/12/korail-best-service-dec31.html",
+    "https://blog.naver.com/kim808070/224535397175"
    ],
    "start": null,
    "status": "active",
@@ -204526,7 +204709,7 @@
     "원문 미확인"
    ],
    "title": "[이벤트] 2026 코레일 Best 서비스 투표 (아메리카노)",
-   "updatedAt": "2026-12-28T10:04:16+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/sosoger/224520674095",
    "verification_evidence_url": "https://blog.naver.com/sosoger/224520674095",
    "verification_grade": "A",
@@ -207090,6 +207273,11 @@
      "id": "nv-1bc18c04ec",
      "src": "nv",
      "url": "https://cafe.naver.com/quizlivequiz/476049"
+    },
+    {
+     "id": "nv-64ae1b1de9",
+     "src": "nv",
+     "url": "https://blog.naver.com/december_170/224535556527"
     }
    ],
    "src": "nv",
@@ -207106,7 +207294,8 @@
     "https://cafe.naver.com/aipromptlab26/1450",
     "https://blog.naver.com/geobuga/224532664327",
     "https://blog.naver.com/badguy21/224533355179",
-    "https://cafe.naver.com/quizlivequiz/476049"
+    "https://cafe.naver.com/quizlivequiz/476049",
+    "https://blog.naver.com/december_170/224535556527"
    ],
    "start": "2026-12-21",
    "status": "active",
@@ -207115,7 +207304,7 @@
     "원문 미확인"
    ],
    "title": "[이번주 뭐받지?] 연말 응모 이벤트 모음 2탄 새해 첫 주까지 응모 ....",
-   "updatedAt": "2026-12-29T14:50:00+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/honeybeetable/224532832850",
    "verification_evidence_url": null,
    "verification_grade": "C",
@@ -207250,7 +207439,10 @@
     "https://form.naver.com/response/8KdmBcTRjYg",
     "https://form.naver.com/response/GHLJH3u8",
     "https://form.naver.com/response/LKLgrxNgNZs",
-    "https://form.naver.com/response/JF5JNqldAvq"
+    "https://form.naver.com/response/JF5JNqldAvq",
+    "https://forms.gle/pa7EFZL894hpsiGj8",
+    "https://form.naver.com/response/Gd9NxO7tNxg",
+    "https://form.naver.com/response/KR6kMKBvSHQ"
    ],
    "form_url": "https://docs.google.com/forms/d/e",
    "grade": "C",
@@ -207491,7 +207683,11 @@
     "https://blog.naver.com/tlsah1869/224534882958",
     "https://blog.naver.com/dddd1122_/224535101276",
     "https://blog.naver.com/love4mama/224535183726",
-    "https://blog.naver.com/98violet_yj/224535168633"
+    "https://blog.naver.com/98violet_yj/224535168633",
+    "https://cafe.naver.com/goosehotdeal/194",
+    "https://cafe.naver.com/goosehotdeal/190",
+    "https://cafe.naver.com/goosehotdeal/192",
+    "https://blog.naver.com/universedia04/224535409490"
    ],
    "start": null,
    "status": "active",
@@ -207500,7 +207696,7 @@
     "원문 미확인"
    ],
    "title": "12월 31일 마감 공공기관 무료 이벤트 3건 | 코레일 국민투표·농어촌....",
-   "updatedAt": "2026-12-29T14:50:00+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/sme_growth_partners/224528486914",
    "verification_evidence_url": null,
    "verification_grade": "C",
@@ -224213,6 +224409,65 @@
    "verified_at": null,
    "who": null
   },
+  "nv-189bd247a8": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-0abce19d3c",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/pa7EFZL894hpsiGj8",
+    "https://docs.google.com/forms/d/e"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e",
+   "grade": "C",
+   "id": "nv-189bd247a8",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "법제처 — 2026년 알기 쉬운 입법예고 설문 조사 https://forms.gle/pa7EFZL894hpsiGj8 4. 부산항만공사... ⚠️ 경품·마감 시각은 주최 측 사정으로 바뀔 수 있으니 응모 전 공식 페이지에서 확인하세요.... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-189bd247a8",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/194"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/194"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/24 이월 경품 설문 4종 — 생물지기 컬쳐랜드 2만원·통일플러스 스타벅스 ....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/194",
+   "who": null
+  },
   "nv-18a1f4adc2": {
    "addedAt": "2026-12-27T13:28:57+09:00",
    "announce": null,
@@ -229750,7 +230005,8 @@
     "https://forms.gle/TPYXSkG5xMyVCcvr9",
     "https://forms.gle/JBsPwwv9t31wMZkT9",
     "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM",
-    "https://form.naver.com/response/ApDx91weTF0"
+    "https://form.naver.com/response/ApDx91weTF0",
+    "https://forms.gle/TyoWWnLe5Uwt8GiH9"
    ],
    "form_url": "https://form.naver.com/response/9y1ZKj5HJeS",
    "grade": "C",
@@ -229873,6 +230129,16 @@
      "id": "nv-de6d6cb354",
      "src": "nv",
      "url": "https://blog.naver.com/realize620/224535167490"
+    },
+    {
+     "id": "nv-259d6a5bae",
+     "src": "nv",
+     "url": "https://blog.naver.com/axis_shopping/224535513176"
+    },
+    {
+     "id": "nv-68536c561c",
+     "src": "nv",
+     "url": "https://blog.naver.com/sbong2006/224535402590"
     }
    ],
    "src": "nv",
@@ -229895,7 +230161,9 @@
     "https://blog.naver.com/8688win/224535098974",
     "https://blog.naver.com/zero_1201/224534906777",
     "https://blog.naver.com/lhh0535/224535270125",
-    "https://blog.naver.com/realize620/224535167490"
+    "https://blog.naver.com/realize620/224535167490",
+    "https://blog.naver.com/axis_shopping/224535513176",
+    "https://blog.naver.com/sbong2006/224535402590"
    ],
    "start": "2026-12-21",
    "status": "active",
@@ -229904,7 +230172,7 @@
     "원문 미확인"
    ],
    "title": "[~12/30] 한국콘텐츠진흥원 SNS 만족도 조사 네이버페이 1만원권 250명 ....",
-   "updatedAt": "2026-12-29T14:50:00+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/december_170/224532714035",
    "verification_evidence_url": "https://blog.naver.com/december_170/224532714035",
    "verification_grade": "A",
@@ -239109,6 +239377,64 @@
    "verified_at": null,
    "who": null
   },
+  "nv-259d6a5bae": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-1dcb7a0057",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/9y1ZKj5HJeS"
+   ],
+   "form_url": "https://form.naver.com/response/9y1ZKj5HJeS",
+   "grade": "C",
+   "id": "nv-259d6a5bae",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "AXIS 쇼핑 노트",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "https://form.naver.com/response/9y1ZKj5HJeS <> 이미지는 이해를 돕기 위해 AI로 작성됨 폼은 총 3페이지로 되어 있어요. 페이지를 넘기면서 빠뜨린 항목이 없는지 살펴본 뒤 제출하는 게 좋습니다. 이미지는... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-259d6a5bae",
+     "src": "nv",
+     "url": "https://blog.naver.com/axis_shopping/224535513176"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/axis_shopping/224535513176"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "네이버페이 1만원 추첨 250명, KOCCA 설문 마감은 언제?",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/axis_shopping/224535513176",
+   "who": null
+  },
   "nv-25a8db2b95": {
    "addedAt": "2026-12-28T14:08:55+09:00",
    "announce": "2027-01-08",
@@ -241938,7 +242264,8 @@
     "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform",
     "https://form.naver.com/response/9y1ZKj5HJeS",
     "https://form.naver.com/response/APdqZKtiNhC",
-    "https://form.naver.com/response/HGXHQpO0R8Z"
+    "https://form.naver.com/response/HGXHQpO0R8Z",
+    "https://forms.gle/betsS7m2U916azwe8"
    ],
    "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform",
    "grade": "C",
@@ -242001,6 +242328,11 @@
      "id": "nv-5a6ec2ac2f",
      "src": "nv",
      "url": "https://blog.naver.com/bbaa7411/224535039452"
+    },
+    {
+     "id": "nv-815998cec0",
+     "src": "nv",
+     "url": "https://blog.naver.com/phw1678/224535553974"
     }
    ],
    "src": "nv",
@@ -242011,7 +242343,8 @@
     "https://blog.naver.com/98violet_yj/224532980243",
     "https://blog.naver.com/teco2000/224532841918",
     "https://cafe.naver.com/quizlivequiz/476010",
-    "https://blog.naver.com/bbaa7411/224535039452"
+    "https://blog.naver.com/bbaa7411/224535039452",
+    "https://blog.naver.com/phw1678/224535553974"
    ],
    "start": null,
    "status": "active",
@@ -242020,7 +242353,7 @@
     "원문 미확인"
    ],
    "title": "2026 서울시 자살예방센터 10대 뉴스 | 올해의 사업 투표",
-   "updatedAt": "2026-12-29T11:51:05+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://cafe.naver.com/engmstudy/3233632",
    "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform",
    "verification_grade": "B",
@@ -243949,6 +244282,65 @@
    "title": "[문화체육관광부] 국가정상화 프로젝트 캠페인 만족도 조사 경품 이벤트",
    "updatedAt": "2026-12-13T20:25:59+09:00",
    "url": "https://cafe.naver.com/postmore/114638",
+   "who": null
+  },
+  "nv-28eafa359c": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-47eecf3587",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/T0FhTaeowhGtjLz5aA8xLg"
+   ],
+   "form_url": "https://form.naver.com/response/T0FhTaeowhGtjLz5aA8xLg",
+   "grade": "C",
+   "id": "nv-28eafa359c",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "대전꽃집 꽃차림",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "com/flowercharrim/ 꽃차림의 빠른 업로드 소식은 인스타를 통해 확인해 주세요 :) https://form.naver.com/response/T0FhTaeowhGtjLz5aA8xLg 예약은 주문서를 통해서 진행합니다 :) #월평동꽃집 #대전월평동꽃집 #꽃차림... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-28eafa359c",
+     "src": "nv",
+     "url": "https://blog.naver.com/flowercharrim/224535509253"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/flowercharrim/224535509253"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "인스타 참여",
+    "원문 미확인"
+   ],
+   "title": "월평동꽃집 꽃차림, 졸업식에 선물하기 좋은 코랄 장미 꽃다발",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/flowercharrim/224535509253",
    "who": null
   },
   "nv-28f5759a06": {
@@ -251402,6 +251794,11 @@
      "id": "nv-cc03409876",
      "src": "nv",
      "url": "https://blog.naver.com/s-u-j-i-/224534889707"
+    },
+    {
+     "id": "nv-b35917fa54",
+     "src": "nv",
+     "url": "https://blog.naver.com/vvall/224535550959"
     }
    ],
    "src": "nv",
@@ -251413,7 +251810,8 @@
     "https://blog.naver.com/am70110/224533315205",
     "https://blog.naver.com/98violet_yj/224533577035",
     "https://blog.naver.com/khsu730/224533917832",
-    "https://blog.naver.com/s-u-j-i-/224534889707"
+    "https://blog.naver.com/s-u-j-i-/224534889707",
+    "https://blog.naver.com/vvall/224535550959"
    ],
    "start": null,
    "status": "active",
@@ -251422,7 +251820,7 @@
     "원문 미확인"
    ],
    "title": "[꿀방울] CJ상품권 1만원권(100명) · 군산시 공식 홍보채널 이용 만족도 조사 ....",
-   "updatedAt": "2026-12-29T09:01:28+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://cafe.naver.com/eventrader/201",
    "verification_evidence_url": "https://form.naver.com/response/K2yehtXILkv",
    "verification_grade": "B",
@@ -255370,6 +255768,11 @@
      "id": "nv-ad6a43b646",
      "src": "nv",
      "url": "https://blog.naver.com/ansl1/224535276913"
+    },
+    {
+     "id": "nv-9b9e7345e8",
+     "src": "nv",
+     "url": "https://blog.naver.com/robotdad/224535500540"
     }
    ],
    "src": "nv",
@@ -255387,7 +255790,8 @@
     "https://blog.naver.com/haha5nu2/224534774736",
     "https://blog.naver.com/eunzzoi/224534429256",
     "https://blog.naver.com/huchi0070/224535110836",
-    "https://blog.naver.com/ansl1/224535276913"
+    "https://blog.naver.com/ansl1/224535276913",
+    "https://blog.naver.com/robotdad/224535500540"
    ],
    "start": "2026-12-23",
    "status": "active",
@@ -255396,7 +255800,7 @@
     "원문 미확인"
    ],
    "title": "어린이안전 자가진단 후기, 평소 알려준 안전수칙을 아이는 기억할....",
-   "updatedAt": "2026-12-29T14:50:00+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/ke_aisuying/224534347749",
    "verification_evidence_url": "https://blog.naver.com/ke_aisuying/224534347749",
    "verification_grade": "A",
@@ -266619,6 +267023,66 @@
    "verified_at": null,
    "who": null
   },
+  "nv-3a11a7c714": {
+   "addedAt": "2026-12-29T17:34:34+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-0abce19d3c",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e",
+    "https://form.naver.com/response/Gd9NxO7tNxg",
+    "https://form.naver.com/response/KR6kMKBvSHQ"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e",
+   "grade": "C",
+   "id": "nv-3a11a7c714",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "한국수목원정원관리원 — 한수정 사보 2026 가을·겨울호 만족도 조사 https://docs.google.com/forms/d/e... ⚠️ 경품·마감 시각은 주최 측 사정으로 바뀔 수 있으니 응모 전 공식 페이지에서 확인하세요.... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-3a11a7c714",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/190"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/190"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/19 이월 경품 설문 3종 — 재정경제부 정책제안 문화상품권 2만원 200명·한....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/190",
+   "who": null
+  },
   "nv-3a2546d7d5": {
    "addedAt": "2026-12-29T11:51:00+09:00",
    "announce": null,
@@ -266748,6 +267212,65 @@
    "verification_reason": "이벤트 글에 적힌 게시물이지만 약관·robots상 내용을 읽을 수 없음",
    "verification_status": "needs_review",
    "verified_at": null,
+   "who": null
+  },
+  "nv-3a39e8869f": {
+   "addedAt": "2026-12-29T17:34:34+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-0abce19d3c",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e",
+    "https://form.naver.com/response/1sMoU0ZbSt3"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e",
+   "grade": "C",
+   "id": "nv-3a39e8869f",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "한국농어촌공사 — <흙사랑 물사랑> 11+12월호 퀴즈 이벤트 https://docs.google.com/forms/d/e... ⚠️ 경품·마감 시각은 주최 측 사정으로 바뀔 수 있으니 응모 전 공식 페이지에서 확인하세요. 무수익... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-3a39e8869f",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/192"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/192"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/22 이월 경품 설문 2종 — 코레일 베스트 서비스 아메리카노 500명·농어촌....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/192",
    "who": null
   },
   "nv-3a4442a096": {
@@ -267655,6 +268178,66 @@
    "title": "12월 첫째 주 무료 경품·설문 이벤트 7선 (네이버페이·커피·상품권)",
    "updatedAt": "2026-12-05T03:38:22+09:00",
    "url": "https://blog.naver.com/tlsah1869/224499222990",
+   "who": null
+  },
+  "nv-3b49b7541e": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-076b374704",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+    "https://form.naver.com/response/CYkx3TaltTQ",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+   "grade": "C",
+   "id": "nv-3b49b7541e",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "NaVilLeRa",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "2026년 연말 막차로 12월 30일~31일 마감되는 무료 경품·퀴즈·설문 이벤트 4곳을 공식... do - 공식 구글폼: https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform 2)... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-3b49b7541e",
+     "src": "nv",
+     "url": "https://blog.naver.com/navilllera/224535526796"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/navilllera/224535526796"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/30~31 마감 무로그인 무료 이벤트 4곳 총정리! (네페 1만·투썸·커피....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/navilllera/224535526796",
    "who": null
   },
   "nv-3b4b512978": {
@@ -279841,6 +280424,78 @@
    "verified_at": "2026-12-06",
    "who": null
   },
+  "nv-44897c3706": {
+   "addedAt": "2026-12-29T17:34:34+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": null,
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhGgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+    "https://form.naver.com/response/4uyajkjGD3r"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhGgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+   "grade": "C",
+   "id": "nv-44897c3706",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": null,
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "original_url": null,
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhGgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform 2. SK브로드밴드(B world) — B world 리뉴얼 기념 경품 이벤트 https://www.bworld.co.kr/benefit/event/bworld-renewal-entry 3. 씨울프... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-44897c3706",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/198"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/198"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/28 이월 경품 설문 8종 — 국민통합위 150명·B world 106명(맥북·다이슨)·농....",
+   "updatedAt": "2026-12-29T17:34:34+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/198",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "폼 페이지를 찾을 수 없음",
+   "verification_status": "unverified",
+   "verified_at": null,
+   "who": null
+  },
   "nv-449092577c": {
    "addedAt": "2026-12-29T01:23:44+09:00",
    "announce": null,
@@ -284100,12 +284755,18 @@
      "id": "nv-33d52a4a1e",
      "src": "nv",
      "url": "https://blog.naver.com/flowercharrim/224520417598"
+    },
+    {
+     "id": "nv-28eafa359c",
+     "src": "nv",
+     "url": "https://blog.naver.com/flowercharrim/224535509253"
     }
    ],
    "src": "nv",
    "srcUrls": [
     "https://blog.naver.com/flowercharrim/224511283747",
-    "https://blog.naver.com/flowercharrim/224520417598"
+    "https://blog.naver.com/flowercharrim/224520417598",
+    "https://blog.naver.com/flowercharrim/224535509253"
    ],
    "start": null,
    "status": "active",
@@ -284115,7 +284776,7 @@
     "원문 미확인"
    ],
    "title": "도안동꽃집 파스텔 꽃다발 라넌큘러스 리시안셔스 선물용으로 만들....",
-   "updatedAt": "2026-12-17T17:20:19+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/flowercharrim/224511283747",
    "verification_evidence_url": "https://blog.naver.com/flowercharrim/224511283747",
    "verification_grade": "A",
@@ -291556,6 +292217,77 @@
    "url": "https://cafe.naver.com/brandpool/32268",
    "who": null
   },
+  "nv-4dfec944ff": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": true,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": "https://form.naver.com/response/FIwQ758h4Yt",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/FIwQ758h4Yt"
+   ],
+   "form_url": "https://form.naver.com/response/FIwQ758h4Yt",
+   "grade": "C",
+   "id": "nv-4dfec944ff",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "official_notice",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "서울 중구청 블로그",
+   "original_url": "https://blog.naver.com/junggu4u/224535376085",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "아울러, 설문에 참여하고 경품에 응모하신 분 중 추첨을 통해 200명에게 모바일 커피... 조사내용 : 응답자 정보, 서비스 제공, 만족도 등 조사 https://form.naver.com/response/FIwQ758h4Yt... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-4dfec944ff",
+     "src": "nv",
+     "url": "https://blog.naver.com/junggu4u/224535376085"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/junggu4u/224535376085"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "「서울 중구청 홈페이지 만족도 조사」 설문 이벤트 기간 연장 / 2017....",
+   "updatedAt": "2026-12-29T17:34:33+09:00",
+   "url": "https://blog.naver.com/junggu4u/224535376085",
+   "verification_evidence_url": "https://blog.naver.com/junggu4u/224535376085",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified",
+   "verified_at": "2026-12-29",
+   "who": null
+  },
   "nv-4e024cd931": {
    "addedAt": "2026-12-27T13:29:05+09:00",
    "announce": null,
@@ -292911,6 +293643,11 @@
      "id": "nv-eda819e47f",
      "src": "nv",
      "url": "https://blog.naver.com/kichoon2da/224534951347"
+    },
+    {
+     "id": "nv-88ae80d304",
+     "src": "nv",
+     "url": "https://blog.naver.com/tamay/224535436818"
     }
    ],
    "src": "nv",
@@ -292920,7 +293657,8 @@
     "https://blog.naver.com/berrybling_/224534107310",
     "https://cafe.naver.com/eventrader/207",
     "https://blog.naver.com/98violet_yj/224535075155",
-    "https://blog.naver.com/kichoon2da/224534951347"
+    "https://blog.naver.com/kichoon2da/224534951347",
+    "https://blog.naver.com/tamay/224535436818"
    ],
    "start": null,
    "status": "active",
@@ -292929,7 +293667,7 @@
     "원문 미확인"
    ],
    "title": "연말~1월 10일 무료 기프티콘 이벤트 4곳 총정리 | 수달코리아·한국....",
-   "updatedAt": "2026-12-29T11:51:05+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/sos7406/224532827557",
    "verification_evidence_url": null,
    "verification_grade": "C",
@@ -293905,7 +294643,7 @@
    "destination_checked": false,
    "elec": [],
    "elec_models": [],
-   "end": null,
+   "end": "2027-01-11",
    "endTime": null,
    "entry_type": "form",
    "entry_url": null,
@@ -293960,14 +294698,14 @@
     "https://blog.naver.com/aapl_farmer/224535165459",
     "https://blog.naver.com/xoghd5864/224534356428"
    ],
-   "start": null,
+   "start": "2026-12-28",
    "status": "active",
    "steps": [],
    "tags": [
     "원문 미확인"
    ],
    "title": "12월 29일 로그인 없이 응모한 무료 기프티콘 이벤트 4곳 | 대구 퀴즈....",
-   "updatedAt": "2026-12-29T14:50:00+09:00",
+   "updatedAt": "2026-12-29T17:34:33+09:00",
    "url": "https://blog.naver.com/aapl_farmer/224535165459",
    "verification_evidence_url": null,
    "verification_grade": "C",
@@ -320881,6 +321619,64 @@
    "verified_at": null,
    "who": null
   },
+  "nv-64ae1b1de9": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": "2027-01-11",
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-0aa95923c6",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/KPHI7f3KADj"
+   ],
+   "form_url": "https://form.naver.com/response/KPHI7f3KADj",
+   "grade": "C",
+   "id": "nv-64ae1b1de9",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "디셈버의 알짜노트",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "설문 참여자 중 총 220명을 추첨하여 경품을 제공한다고 합니다. 참여 기간과 경품 구성, 설문 참여... ▼ 만족도 조사 참여 바로가기 ▼ https://form.naver.com/response/KPHI7f3KADj ⸻  참여 마감 및 당첨자 발표... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-64ae1b1de9",
+     "src": "nv",
+     "url": "https://blog.naver.com/december_170/224535556527"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/december_170/224535556527"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "[1/5 마감] 배달의민족 5만원권·올리브영 1만원권·커피 쿠폰 총 220명....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/december_170/224535556527",
+   "who": null
+  },
   "nv-64c4cf051d": {
    "addedAt": "2026-12-05T03:32:14+09:00",
    "announce": null,
@@ -325980,6 +326776,67 @@
    "verified_at": null,
    "who": null
   },
+  "nv-68536c561c": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-1dcb7a0057",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/TyoWWnLe5Uwt8GiH9",
+    "https://form.naver.com/response/9y1ZKj5HJeS"
+   ],
+   "form_url": "https://form.naver.com/response/9y1ZKj5HJeS",
+   "grade": "C",
+   "id": "nv-68536c561c",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": true,
+   "org": "경품줍줍 다이어리",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": "구글폼에 구독 인증 사진과..",
+   "rawText": "com/p/DhAUK6WTKqu/ / 참여 폼 https://forms.gle/TyoWWnLe5Uwt8GiH9 경품: 네이버페이 5천원권, 추첨 100명 참여: 생태관광 SNS 채널(블로그·페이스북·인스타그램)을 구독하고, 구글폼에 구독 인증 사진과... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-68536c561c",
+     "src": "nv",
+     "url": "https://blog.naver.com/sbong2006/224535402590"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/sbong2006/224535402590"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "팔로우 필요",
+    "인스타 참여",
+    "원문 미확인"
+   ],
+   "title": "[12/30 마감] 경품 이벤트 TOP 5 — 네이버페이·상품권 총 1,120명",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/sbong2006/224535402590",
+   "who": null
+  },
   "nv-686fafbd6c": {
    "addedAt": "2026-12-05T03:31:45+09:00",
    "announce": null,
@@ -330665,6 +331522,78 @@
    "title": "<이달의 건강소식 - 항생제 내성 예방 방법>",
    "updatedAt": "2026-12-05T03:38:22+09:00",
    "url": "https://blog.naver.com/koreadca/224494812503",
+   "who": null
+  },
+  "nv-6c822a72d8": {
+   "addedAt": "2026-12-29T17:34:34+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": null,
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
+    "https://form.naver.com/response/KPHI7f3KADj"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
+   "grade": "C",
+   "id": "nv-6c822a72d8",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": null,
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "original_url": null,
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform 6.... ⚠️ 경품·마감 시각은 주최 측 사정으로 바뀔 수 있으니 응모 전 공식 페이지에서 확인하세요. 무수익 정보... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-6c822a72d8",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/195"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/195"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/25 이월 경품 설문 7종 — 서울시교육청 커피 450명·치킨·케이크·피자 45....",
+   "updatedAt": "2026-12-29T17:34:34+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/195",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
+   "verification_grade": "C",
+   "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
+   "verification_status": "unverified",
+   "verified_at": null,
    "who": null
   },
   "nv-6c853a8b84": {
@@ -349402,6 +350331,64 @@
    "url": "https://cafe.naver.com/onepieceholicplus/6270074",
    "who": null
   },
+  "nv-7b2c9c4e6c": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-d7381abc76",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR",
+   "grade": "C",
+   "id": "nv-7b2c9c4e6c",
+   "is_restricted": false,
+   "kind": "퀴즈",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "폐지줍는 랄랄라랄라랄",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "마감: 2026년 12월 31일 경품: 커피 기프티콘 10명 추첨 퀴즈 정답 가로: 탄소국경조정제도... html 실제 구글폼 응모 페이지 https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-7b2c9c4e6c",
+     "src": "nv",
+     "url": "https://blog.naver.com/tamay/224535481377"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/tamay/224535481377"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "[12/31 마감] 월간 통상 12월 퀴즈 정답, 커피 기프티콘 10명",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/tamay/224535481377",
+   "who": null
+  },
   "nv-7b2f0b5a9e": {
    "addedAt": "2026-12-10T15:45:44+09:00",
    "announce": null,
@@ -349592,6 +350579,77 @@
    "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified",
    "verified_at": null,
+   "who": null
+  },
+  "nv-7b74a6b3d0": {
+   "addedAt": "2026-12-29T17:34:31+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": "2027-01-05",
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLScpiZcdF2OMsVEi983_TJqbW6cMB_www9pmOTGtKG-QQMLyyw/viewform",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/7YRCDVbiY1Y7VWHu7"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScpiZcdF2OMsVEi983_TJqbW6cMB_www9pmOTGtKG-QQMLyyw/viewform",
+   "grade": "C",
+   "id": "nv-7b74a6b3d0",
+   "is_restricted": false,
+   "kind": "투표",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "official_notice",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "금연, 그래 좋아!",
+   "original_url": "https://blog.naver.com/nosmokeguide9030/224535445642",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "당첨되신 분들께서는 아래 구글폼 링크를 통해 경품 발송을 위한 개인정보를 제출해 주세요! https://forms.gle/7YRCDVbiY1Y7VWHu7 ✔ 당첨자 정보 수집기간 12.29.(화)~1.5.(화) ✔ 이벤트 경품  메가커피 아메리카노... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-7b74a6b3d0",
+     "src": "nv",
+     "url": "https://blog.naver.com/nosmokeguide9030/224535445642"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/nosmokeguide9030/224535445642"
+   ],
+   "start": "2026-12-29",
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "[당첨자발표] 투표 하고 선물 받자! 금연길라잡이 이벤트 당첨자 발....",
+   "updatedAt": "2026-12-29T17:34:31+09:00",
+   "url": "https://blog.naver.com/nosmokeguide9030/224535445642",
+   "verification_evidence_url": "https://blog.naver.com/nosmokeguide9030/224535445642",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified",
+   "verified_at": "2026-12-29",
    "who": null
   },
   "nv-7b8f443f85": {
@@ -355788,6 +356846,66 @@
    "title": "연말 쌀먹 이벤트 모음, 무료 응모만 골랐어요",
    "updatedAt": "2026-12-27T18:22:57+09:00",
    "url": "https://blog.naver.com/eventpick1/224532720436",
+   "who": null
+  },
+  "nv-815998cec0": {
+   "addedAt": "2026-12-29T17:34:31+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-27816fc0d5",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/betsS7m2U916azwe8",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform",
+   "grade": "C",
+   "id": "nv-815998cec0",
+   "is_restricted": false,
+   "kind": "댓글",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "뇸뇸",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "v=M-SFFag6ZyY 응모폼: https://forms.gle/betsS7m2U916azwe8 3. 이수엔 다시세움 — 근육 파열 대처법 영상 구독 이벤트 경품: 신세계 모바일상품권 1만원권 (20명) 참여: 채널 구독, 영상... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-815998cec0",
+     "src": "nv",
+     "url": "https://blog.naver.com/phw1678/224535553974"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/phw1678/224535553974"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "팔로우 필요",
+    "원문 미확인"
+   ],
+   "title": "12월 29일 경품 이벤트·생활정보 모음｜앤더슨벨 백팩·신세계상품....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/phw1678/224535553974",
    "who": null
   },
   "nv-815a671ec9": {
@@ -364796,6 +365914,64 @@
    "url": "https://cafe.naver.com/engmstudy/3220008",
    "who": null
   },
+  "nv-88ae80d304": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-4f290ea526",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/APdqZKtiNhC"
+   ],
+   "form_url": "https://form.naver.com/response/APdqZKtiNhC",
+   "grade": "C",
+   "id": "nv-88ae80d304",
+   "is_restricted": false,
+   "kind": "퀴즈",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "폐지줍는 랄랄라랄라랄",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "수달코리아 멀티 스프레이 출시 기념 수달코리아 네이버폼에서 퀴즈에 답하면 추첨을 통해 경품을... 주최 측 행사 안내 및 실제 응모 https://form.naver.com/response/APdqZKtiNhC 정답 확인: 수달코리아 공식 제품... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-88ae80d304",
+     "src": "nv",
+     "url": "https://blog.naver.com/tamay/224535436818"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/tamay/224535436818"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "[1/8 마감] 수달코리아 멀티 스프레이 퀴즈 정답, 스타벅스 상품권 등....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/tamay/224535436818",
+   "who": null
+  },
   "nv-88c982335c": {
    "addedAt": "2026-12-05T03:31:49+09:00",
    "announce": null,
@@ -364953,6 +366129,79 @@
    "verification_grade": "B",
    "verification_reason": "폼 내용이 이벤트와 일부 일치",
    "verification_status": "needs_review",
+   "verified_at": null,
+   "who": null
+  },
+  "nv-88df6d5445": {
+   "addedAt": "2026-12-29T17:34:34+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": null,
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSfD_CT6qC",
+    "https://form.naver.com/response/K2yehtXILkv",
+    "https://docs.google.com/forms/d/e"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfD_CT6qC",
+   "grade": "C",
+   "id": "nv-88df6d5445",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": null,
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "original_url": null,
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "NH농협카드 — NH pay x 박지훈 광고 온에어 이벤트 https://docs.google.com/forms/d/e/1FAIpQLSfD_CT6qC... ⚠️ 경품·마감 시각은 주최 측 사정으로 바뀔 수 있으니 응모 전 공식 페이지에서 확인하세요.... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-88df6d5445",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/197"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/197"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/27 이월 경품 설문 3종 — NH pay 박지훈 23명·로지텍 LIFT 30명·군산시 CJ 1만....",
+   "updatedAt": "2026-12-29T17:34:34+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/197",
+   "verification_evidence_url": null,
+   "verification_grade": "C",
+   "verification_reason": "폼 페이지를 찾을 수 없음",
+   "verification_status": "unverified",
    "verified_at": null,
    "who": null
   },
@@ -380567,6 +381816,83 @@
    "verified_at": null,
    "who": null
   },
+  "nv-96ca260fc7": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "blog",
+   "entry_url": null,
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSeHKSbxKjcdCf2s5UIxBi5b5FTiA30epXVzxa7X8l",
+    "https://forms.gle/ymCaqDiAke5FqVLj6",
+    "https://docs.google.com/forms/d/e",
+    "https://form.naver.com/response/FJ79E5yC8NY"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeHKSbxKjcdCf2s5UIxBi5b5FTiA30epXVzxa7X8l",
+   "grade": "C",
+   "id": "nv-96ca260fc7",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkFail": 0,
+   "linkStatus": "ok",
+   "link_evidence": null,
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "Less Work More Money",
+   "original_url": null,
+   "place": null,
+   "platHint": "naver",
+   "prize": "경품: 메가커피 상품권 (정답자 중 추첨, 인원 미표기)",
+   "prizeChecked": "2026-12-29",
+   "prizeFrom": "공지",
+   "proof_reason": null,
+   "rawText": "2026년 12월 29일 화요일, 오늘 기준으로 지금 응모 가능한 무료 추첨 경품 이벤트 5건을... https://forms.gle/ymCaqDiAke5FqVLj6 (= https://docs.google.com/forms/d/e/1FAIpQLSeHKSbxKjcdCf2s5UIxBi5b5FTiA30epXVzxa7X8l... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-96ca260fc7",
+     "src": "nv",
+     "url": "https://lwmm.tistory.com/236"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://lwmm.tistory.com/236"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "[무료경품] 12/29 추첨 · 오늘 마감 건설근로자공제회부터 1/8 수달코....",
+   "updatedAt": "2026-12-29T17:34:32+09:00",
+   "url": "https://lwmm.tistory.com/236",
+   "verification_evidence_url": "https://lwmm.tistory.com/236",
+   "verification_grade": "C",
+   "verification_reason": "연 페이지가 정보성 모음 글이라 응모 링크로 확정하지 않음",
+   "verification_status": "unverified",
+   "verified_at": null,
+   "who": null
+  },
   "nv-96f1126335": {
    "addedAt": "2026-12-05T03:32:55+09:00",
    "announce": null,
@@ -384406,6 +385732,64 @@
    "url": "https://cafe.naver.com/koreagift/27739",
    "who": null
   },
+  "nv-9a8ab4b477": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-076b374704",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform",
+   "grade": "C",
+   "id": "nv-9a8ab4b477",
+   "is_restricted": false,
+   "kind": "퀴즈",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "폐지줍는 랄랄라랄라랄",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "이벤트 정보 • 마감: 2026년 12월 30일 • 경품: 네이버 포인트 1만원 교환권 50명... https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform #국민통합위원회... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-9a8ab4b477",
+     "src": "nv",
+     "url": "https://blog.naver.com/tamay/224535483082"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/tamay/224535483082"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "[12/30 마감] 국민통합위원회 웹진 퀴즈 정답, 네이버 포인트 등 150명",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/tamay/224535483082",
+   "who": null
+  },
   "nv-9a9cbf0c94": {
    "addedAt": "2026-12-28T20:14:46+09:00",
    "announce": null,
@@ -385231,6 +386615,65 @@
    "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
    "verification_status": "unverified",
    "verified_at": null,
+   "who": null
+  },
+  "nv-9b9e7345e8": {
+   "addedAt": "2026-12-29T17:34:31+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-317f7404d3",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/G4onPw64cgYNHMFs8"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScK17LEu1Rnjvx_n81RGUxHdKeRG5D1QL5NTDbbrlHu7Gu98Q/viewform",
+   "grade": "C",
+   "id": "nv-9b9e7345e8",
+   "is_restricted": false,
+   "kind": "퀴즈",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "라라루루",
+   "place": null,
+   "platHint": "naver",
+   "prize": "기프티콘",
+   "prizeFrom": "제목",
+   "proof_reason": null,
+   "rawText": "참여하고 경품 받으시면 좋겠어요  참여 방법 ① 안전신문고 앱 접속 → 어린이 계정으로 로그인 ②... 될거예요 :) 이벤트 참여는 꼭 구글폼을 작성해야 한다는 점도 잊지 마세요! https://forms.gle/G4onPw64cgYNHMFs8",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-9b9e7345e8",
+     "src": "nv",
+     "url": "https://blog.naver.com/robotdad/224535500540"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/robotdad/224535500540"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "어린이안전 자가진단 퀴즈풀고 기프티콘 받자!",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/robotdad/224535500540",
    "who": null
   },
   "nv-9bafd8429c": {
@@ -386962,6 +388405,11 @@
      "id": "nv-9c6f79a85d",
      "src": "nv",
      "url": "https://blog.naver.com/98violet_yj/224534367585"
+    },
+    {
+     "id": "nv-c262104416",
+     "src": "nv",
+     "url": "https://title2.tistory.com/273"
     }
    ],
    "src": "nv",
@@ -386969,7 +388417,8 @@
     "https://blog.naver.com/aaeb1183/224532313344",
     "https://blog.naver.com/kimdm82/224533310805",
     "https://blog.naver.com/tv79jh/224533282725",
-    "https://blog.naver.com/98violet_yj/224534367585"
+    "https://blog.naver.com/98violet_yj/224534367585",
+    "https://title2.tistory.com/273"
    ],
    "start": null,
    "status": "active",
@@ -386979,7 +388428,7 @@
     "원문 미확인"
    ],
    "title": "한국지질자원연구원 KIGAM 지질자원사람 만족도조사｜네이버페이 모....",
-   "updatedAt": "2026-12-28T23:10:11+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/aaeb1183/224532313344",
    "verification_evidence_url": "https://blog.naver.com/aaeb1183/224532313344",
    "verification_grade": "A",
@@ -390392,6 +391841,79 @@
    "url": "https://coolenjoy.net/bbs/38/6925148",
    "who": null
   },
+  "nv-a086eaea56": {
+   "addedAt": "2026-12-29T17:34:31+09:00",
+   "announce": "2027-01-03",
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSflroJgjj_llyyr7KQeD9k67eZEFAGp8-Y0yAvGGkYBIfNvCQ/viewform",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/iSFPBFHHnybb7w497"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSflroJgjj_llyyr7KQeD9k67eZEFAGp8-Y0yAvGGkYBIfNvCQ/viewform",
+   "grade": "C",
+   "id": "nv-a086eaea56",
+   "is_restricted": false,
+   "kind": "댓글",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "official_notice",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "대한민국역사박물관 공식 블로그",
+   "original_url": "https://blog.naver.com/much_korea/224535474245",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "당첨자 안내 당첨되신 분들은 경품 수령을 위해 아래 구글폼을 기한 내 작성해 주세요. 구글폼: https://forms.gle/iSFPBFHHnybb7w497 * 인스타그램은 프로필 링크트리 확인! 작성 기한: 2027년 1월 3일까지 ※ 기한... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-a086eaea56",
+     "src": "nv",
+     "url": "https://blog.naver.com/much_korea/224535474245"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/much_korea/224535474245"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "인스타 참여",
+    "유튜브 참여",
+    "원문 미확인"
+   ],
+   "title": "[당첨자 발표]<어서와 박물관은 처음이지?> 유튜브 댓글 이벤트 당첨....",
+   "updatedAt": "2026-12-29T17:34:31+09:00",
+   "url": "https://blog.naver.com/much_korea/224535474245",
+   "verification_evidence_url": "https://blog.naver.com/much_korea/224535474245",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified",
+   "verified_at": "2026-12-29",
+   "who": null
+  },
   "nv-a09cdf909e": {
    "addedAt": "2026-12-11T13:37:15+09:00",
    "announce": null,
@@ -391067,6 +392589,64 @@
    "title": "한국잡월드 만족도조사 올리브영 2만원권 30명, 12/20 마감",
    "updatedAt": "2026-12-15T08:36:01+09:00",
    "url": "https://blog.naver.com/chaggobi/224514391891",
+   "who": null
+  },
+  "nv-a13c75b765": {
+   "addedAt": "2026-12-29T17:34:34+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "dk-35378b6807",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
+   "grade": "C",
+   "id": "nv-a13c75b765",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform 2. 광명시 — 2027년... ⚠️ 경품·마감 시각은 주최 측 사정으로 바뀔 수 있으니 응모 전 공식 페이지에서... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-a13c75b765",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/191"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/191"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/21 이월 경품 설문 2종 — TS매거진 여행용 파우치 50명·광명시 시민과의 ....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/191",
    "who": null
   },
   "nv-a13f7b535d": {
@@ -402078,6 +403658,64 @@
    "verification_reason": "정보성 모음 글이라 응모 링크로 확정하지 않음",
    "verification_status": "unverified",
    "verified_at": null,
+   "who": null
+  },
+  "nv-aa4d3be680": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-08c6b38ddf",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/1sMoU0ZbSt3"
+   ],
+   "form_url": "https://form.naver.com/response/1sMoU0ZbSt3",
+   "grade": "C",
+   "id": "nv-aa4d3be680",
+   "is_restricted": false,
+   "kind": "투표",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "김긍멋",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "보너스 무료 공공 이벤트 3선 (계좌·주식 조건 없음) 1) 코레일 「2026 베스트 서비스 국민투표」 (~2026.12.31 14:00, 아메리카노 500명 추첨): https://form.naver.com/response/1sMoU0ZbSt3 2)... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-aa4d3be680",
+     "src": "nv",
+     "url": "https://blog.naver.com/kim808070/224535397175"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/kim808070/224535397175"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "“월급 300만 원 똑같은데 8,320원 더?” 2027년 1월 1일 확정 변화 7가지",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/kim808070/224535397175",
    "who": null
   },
   "nv-aa6894fd74": {
@@ -414156,6 +415794,65 @@
    "verified_at": null,
    "who": null
   },
+  "nv-b316a4ea13": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "dk-2c4833c9f1",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/JdlQjG2o2YQ"
+   ],
+   "form_url": "https://form.naver.com/response/JdlQjG2o2YQ",
+   "grade": "C",
+   "id": "nv-b316a4ea13",
+   "is_restricted": false,
+   "kind": "댓글",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "으키캬캬로그",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "링크: https://poba.info/26122801 · 응모 폼: https://form.naver.com/response/JdlQjG2o2YQ ────────────── 4. 부산 북구 「희망북구」 카카오톡 채널 구독 이벤트 — 기프티콘 5,000원권 200명... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-b316a4ea13",
+     "src": "nv",
+     "url": "https://blog.naver.com/sos7406/224535464495"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/sos7406/224535464495"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "팔로우 필요",
+    "원문 미확인"
+   ],
+   "title": "1월 31일까지 열려 있는 무료 기프티콘 4곳 | 메가커피·커피 1만원·....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/sos7406/224535464495",
+   "who": null
+  },
   "nv-b32cc9a619": {
    "addedAt": "2026-12-07T19:44:26+09:00",
    "announce": null,
@@ -414306,6 +416003,64 @@
    "verification_reason": "정보성 모음 글이라 응모 링크로 확정하지 않음",
    "verification_status": "unverified",
    "verified_at": null,
+   "who": null
+  },
+  "nv-b35917fa54": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-2e9972b4a1",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/K2yehtXILkv"
+   ],
+   "form_url": "https://form.naver.com/response/K2yehtXILkv",
+   "grade": "C",
+   "id": "nv-b35917fa54",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "13년식~",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "https://form.naver.com/response/K2yehtXILkv 4) 한국농어촌공사 웹진 독자 퀴즈 경품: 배달의민족 5만원권 2명, 투썸 5천원권 20명 마감일: 2026-12-31 참여 링크: https://www.ekr.or.kr/Kkrpub/webzine/2026... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-b35917fa54",
+     "src": "nv",
+     "url": "https://blog.naver.com/vvall/224535550959"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/vvall/224535550959"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12월 마감 무료 설문·퀴즈 경품 이벤트 모음",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/vvall/224535550959",
    "who": null
   },
   "nv-b36eaa9855": {
@@ -417000,6 +418755,64 @@
    "verification_reason": "공식 공지에서 이벤트 일치와 참여 안내를 확인",
    "verification_status": "verified",
    "verified_at": "2026-12-05",
+   "who": null
+  },
+  "nv-b51ddc08bc": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "eh-7b5fc0dac4",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/XLTfK7MViU1tvqmx5"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+   "grade": "C",
+   "id": "nv-b51ddc08bc",
+   "is_restricted": false,
+   "kind": "설문",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "생활의 달인 · 역대가 특가",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "월간 「통상」 — 12월 퀴즈 EVENT https://forms.gle/XLTfK7MViU1tvqmx5 3. 국립한글박물관 — 한박웃음... ⚠️ 경품·마감 시각은 주최 측 사정으로 바뀔 수 있으니 응모 전 공식 페이지에서 확인하세요.... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-b51ddc08bc",
+     "src": "nv",
+     "url": "https://cafe.naver.com/goosehotdeal/193"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/goosehotdeal/193"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "12/23 이월 경품 설문 3종 — 국회예산정책처 재정퀴즈·월간 통상·한글박물....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://cafe.naver.com/goosehotdeal/193",
    "who": null
   },
   "nv-b526ae4b31": {
@@ -428568,6 +430381,64 @@
    "url": "https://cafe.naver.com/goseonglove/288085",
    "who": null
   },
+  "nv-be60165e7b": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": null,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-0abce19d3c",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e",
+   "grade": "C",
+   "id": "nv-be60165e7b",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "DIA PICK",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "연말 공공·기업 경품만 골라 담는 DIA PICK입니다 ✨ 오늘도 달려볼까요?  12월 30일 밤... v=3FNmR6f0lTk  BeFM 응모자 정보 구글 폼 https://docs.google.com/forms/d/e... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-be60165e7b",
+     "src": "nv",
+     "url": "https://blog.naver.com/universedia04/224535409490"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/universedia04/224535409490"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "하남 투썸 30명·던킨 도넛 1만원권 10명, 내일 밤 먼저 닫힌다 · 12월 ....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://blog.naver.com/universedia04/224535409490",
+   "who": null
+  },
   "nv-be631bd8bc": {
    "addedAt": "2026-12-05T03:32:18+09:00",
    "announce": null,
@@ -432931,6 +434802,66 @@
    "url": "https://blog.naver.com/pass_adm/224517518288",
    "who": null
   },
+  "nv-c262104416": {
+   "addedAt": "2026-12-29T17:34:33+09:00",
+   "announce": null,
+   "cand": true,
+   "checked": null,
+   "count": 1181,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "excluded": "nv-9d8f515c3d",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://form.naver.com/response/FJ79E5yC8NY"
+   ],
+   "form_url": "https://form.naver.com/response/FJ79E5yC8NY",
+   "grade": "C",
+   "id": "nv-c262104416",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "휘뚜루 마뚜루~",
+   "place": null,
+   "platHint": "naver",
+   "prize": "[무료 경품 이벤트] 스타벅스 5만 원 3명부터 커피 기프티콘 500명까지 총 678명! 로그인 없이 참여 방법 총정리",
+   "prizeChecked": "2026-12-29",
+   "prizeFrom": "공지",
+   "proof_reason": null,
+   "rawText": "12월이 가고 새해가 코앞인 화요일 아침에 챙겨 둘 무료 경품 다섯 건을 모았습니다. 이번에도... act=view&act2=latest&bid=0051&mid=a11301000000 참여하기: https://form.naver.com/response/FJ79E5yC8NY ■ 3.... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-c262104416",
+     "src": "nv",
+     "url": "https://title2.tistory.com/273"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://title2.tistory.com/273"
+   ],
+   "start": null,
+   "status": "merged",
+   "steps": [],
+   "tags": [
+    "원문 미확인"
+   ],
+   "title": "[무료 경품 이벤트] 스타벅스 5만 원 3명부터 커피 기프티콘 500명까....",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
+   "url": "https://title2.tistory.com/273",
+   "who": null
+  },
   "nv-c264b13aa1": {
    "addedAt": "2026-12-05T03:32:49+09:00",
    "announce": null,
@@ -433693,6 +435624,78 @@
    "title": "SOL ETF :: SOL 마이크론커버드콜 채권혼합 ETF 상장기념퀴즈이벤트 (~12....",
    "updatedAt": "2026-12-05T03:38:22+09:00",
    "url": "https://blog.naver.com/igrape2025i/224502852671",
+   "who": null
+  },
+  "nv-c31c00f026": {
+   "addedAt": "2026-12-29T17:34:31+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSfc_EhSqDsDiKFDEKPAjvkmEQGWolmFeFZWI_5EyiMEm3eKCg/viewform",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/SkBgMAWuwEBdhPjb7"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfc_EhSqDsDiKFDEKPAjvkmEQGWolmFeFZWI_5EyiMEm3eKCg/viewform",
+   "grade": "C",
+   "id": "nv-c31c00f026",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "official_notice",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "한국표준과학연구원 KRISS 공식블로그",
+   "original_url": "https://blog.naver.com/krisspr/224535522350",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "구글폼 링크: https://forms.gle/SkBgMAWuwEBdhPjb7  이벤트 참여 방법 ① 한국표준과학연구원(KRISS) 유튜브... 13.(수)  이벤트 경품: 배달의민족 5천원 기프티콘 20명 당연함 속에 숨겨진 과학 이야기, KRISS 과학토크... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-c31c00f026",
+     "src": "nv",
+     "url": "https://blog.naver.com/krisspr/224535522350"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/krisspr/224535522350"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "유튜브 참여",
+    "원문 미확인"
+   ],
+   "title": "우리가 매일 사용하는 1m, 누가 정했을까? KRISS 과학토크 [사각지대] +....",
+   "updatedAt": "2026-12-29T17:34:31+09:00",
+   "url": "https://blog.naver.com/krisspr/224535522350",
+   "verification_evidence_url": "https://blog.naver.com/krisspr/224535522350",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified",
+   "verified_at": "2026-12-29",
    "who": null
   },
   "nv-c337c83c9b": {
@@ -443189,6 +445192,78 @@
    "verified_at": null,
    "who": null
   },
+  "nv-cb2e4a9935": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgBhxAG0hJKZ8BPttPiy_hB1Geg4VE6D89YOj3ErqsRinttw/viewform",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://forms.gle/McMRK4q6NHLXrh4CA"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgBhxAG0hJKZ8BPttPiy_hB1Geg4VE6D89YOj3ErqsRinttw/viewform",
+   "grade": "C",
+   "id": "nv-cb2e4a9935",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "official_notice",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": true,
+   "org": "해피포인트 공식 블로그",
+   "original_url": "https://blog.naver.com/happypoints/224535403848",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": "com/reel/DhhR0ndyG4Y/ 팔로우 인증 구글폼: https://forms.gle/McMRK4q6",
+   "rawText": "이벤트 기간과 경품은 무엇인가요? 이벤트 기간은 2026년 12월 29일 화요일부터 2027년 1월 4일... com/reel/DhhR0ndyG4Y/ 팔로우 인증 구글폼: https://forms.gle/McMRK4q6NHLXrh4CA 자주 묻는 질문 Q. 해피포인트 케이크... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-cb2e4a9935",
+     "src": "nv",
+     "url": "https://blog.naver.com/happypoints/224535403848"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/happypoints/224535403848"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "팔로우 필요",
+    "원문 미확인"
+   ],
+   "title": "해피포인트 케이크 래플, 배스킨라빈스 크런치 27 큐브 선물 이벤트....",
+   "updatedAt": "2026-12-29T17:34:32+09:00",
+   "url": "https://blog.naver.com/happypoints/224535403848",
+   "verification_evidence_url": "https://blog.naver.com/happypoints/224535403848",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified",
+   "verified_at": "2026-12-29",
+   "who": null
+  },
   "nv-cb38ff1d8e": {
    "addedAt": "2026-12-05T03:32:41+09:00",
    "announce": null,
@@ -445372,6 +447447,78 @@
    "title": "[안내] 2026 프랑스 교육박람회 개최 안내(11/01 (일) 11:00~18:00)",
    "updatedAt": "2026-12-05T12:15:30+09:00",
    "url": "https://www.inu.ac.kr/inufrance/1915/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51ZnJhbmNlJTJGMjkyJTJGNDMxNTU2JTJGYXJ0Y2xWaWV3LmRvJTNG",
+   "who": null
+  },
+  "nv-ccf73693d2": {
+   "addedAt": "2026-12-29T17:34:32+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": null,
+   "checked": null,
+   "count": null,
+   "destination_checked": true,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLSculzqx6Mkp9AOLAZJdRZRX4ALHeRf_yWWYJPG9HeYOS7zUpQ/viewform",
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSculzqx6Mkp9AOLAZJdRZRX4ALHeRf_yWWYJPG9HeYOS7zUpQ/viewform"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSculzqx6Mkp9AOLAZJdRZRX4ALHeRf_yWWYJPG9HeYOS7zUpQ/viewform",
+   "grade": "C",
+   "id": "nv-ccf73693d2",
+   "is_restricted": false,
+   "kind": "기타",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "official_notice",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": null,
+   "needs": [],
+   "needs_proof": false,
+   "org": "품은보|보자기공방·클래스·선물포장",
+   "original_url": "https://blog.naver.com/pumeunbo/224535417595",
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "품은보 보자기 공방 (용인 수지) 문의 : 인스타그램 DM · 카카오톡 · 네이버 톡톡(품은보) 포장 의뢰서 : https://docs.google.com/forms/d/e/1FAIpQLSculzqx6Mkp9AOLAZJdRZRX4ALHeRf_yWWYJPG9HeYOS7zUpQ/viewform #품은보 #보틀포장... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-ccf73693d2",
+     "src": "nv",
+     "url": "https://blog.naver.com/pumeunbo/224535417595"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://blog.naver.com/pumeunbo/224535417595"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "인스타 참여",
+    "원문 미확인"
+   ],
+   "title": "연말·설 선물 보틀 포장, 품은보에서 깔끔하게 준비하세요",
+   "updatedAt": "2026-12-29T17:34:32+09:00",
+   "url": "https://blog.naver.com/pumeunbo/224535417595",
+   "verification_evidence_url": "https://blog.naver.com/pumeunbo/224535417595",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결",
+   "verification_status": "verified",
+   "verified_at": "2026-12-29",
    "who": null
   },
   "nv-cd1d9d2662": {
@@ -458288,12 +460435,18 @@
      "id": "nv-7c69e27b08",
      "src": "nv",
      "url": "https://blog.naver.com/afterwork-automation/224530743042"
+    },
+    {
+     "id": "nv-7b2c9c4e6c",
+     "src": "nv",
+     "url": "https://blog.naver.com/tamay/224535481377"
     }
    ],
    "src": "nv",
    "srcUrls": [
     "https://blog.naver.com/afterwork-automation/224524176765",
-    "https://blog.naver.com/afterwork-automation/224530743042"
+    "https://blog.naver.com/afterwork-automation/224530743042",
+    "https://blog.naver.com/tamay/224535481377"
    ],
    "start": null,
    "status": "active",
@@ -458302,7 +460455,7 @@
     "원문 미확인"
    ],
    "title": "12월 공공기관 퀴즈 이벤트 3곳 정답·마감일·응모 방법 정리",
-   "updatedAt": "2026-12-27T13:29:24+09:00",
+   "updatedAt": "2026-12-29T17:34:46+09:00",
    "url": "https://blog.naver.com/afterwork-automation/224524176765",
    "verification_evidence_url": null,
    "verification_grade": "C",
@@ -461986,6 +464139,78 @@
    "title": "2026-09-14(월) 발표 경품이벤트 81건!!",
    "updatedAt": "2026-12-05T12:54:26+09:00",
    "url": "https://cafe.naver.com/koreagift/30056",
+   "who": null
+  },
+  "nv-dabf2d16a1": {
+   "addedAt": "2026-12-29T17:34:34+09:00",
+   "announce": null,
+   "cand": true,
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+   "checked": null,
+   "count": null,
+   "destination_checked": false,
+   "elec": [],
+   "elec_models": [],
+   "end": null,
+   "endTime": null,
+   "entry_type": "form",
+   "entry_url": null,
+   "firstSeen": "2026-12-29",
+   "formLinks": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform"
+   ],
+   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+   "grade": "C",
+   "id": "nv-dabf2d16a1",
+   "is_restricted": false,
+   "kind": "퀴즈",
+   "lastSeen": "2026-12-29",
+   "last_checked_at": "2026-12-29",
+   "linkChecked": "2026-12-29",
+   "linkStatus": "skip",
+   "link_evidence": "partial_match",
+   "listUrl": null,
+   "max": null,
+   "min": null,
+   "mode": "추첨",
+   "needs": [],
+   "needs_proof": false,
+   "org": "줍줍마실 · 핫딜부터 반품 경품 득템 이벤트 돈되는 생활정보",
+   "original_url": null,
+   "place": null,
+   "platHint": "naver",
+   "prize": null,
+   "proof_reason": null,
+   "rawText": "영상 보기: https://youtu.be/nqCzFhBqSpQ 이벤트 참여하기 https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform 매일 핫딜·경품 소식은 텔레그램에서 받아보세요! 당근... ",
+   "reasons": [],
+   "restriction_note": null,
+   "restriction_reason": null,
+   "sources": [
+    {
+     "id": "nv-dabf2d16a1",
+     "src": "nv",
+     "url": "https://cafe.naver.com/cafemasil/37"
+    }
+   ],
+   "src": "nv",
+   "srcUrls": [
+    "https://cafe.naver.com/cafemasil/37"
+   ],
+   "start": null,
+   "status": "active",
+   "steps": [],
+   "tags": [
+    "유튜브 참여",
+    "원문 미확인"
+   ],
+   "title": "웹드라마 보고 퀴즈 5문항 풀면 네이버페이 1만원 100명 추첨",
+   "updatedAt": "2026-12-29T17:34:34+09:00",
+   "url": "https://cafe.naver.com/cafemasil/37",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review",
+   "verified_at": null,
    "who": null
   },
   "nv-dabf7d1659": {
@@ -492015,7 +494240,8 @@
     "https://form.naver.com/response/8KdmBcTRjYg",
     "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform",
     "https://form.naver.com/response/A2bCh8gFUVm",
-    "https://docs.google.com/forms/d/e/1FAIpQLSccPDL1PzMDJzkNRHQfZ01r7cyCkC8oDC97LMxNY1AkNpKQVA/viewform"
+    "https://docs.google.com/forms/d/e/1FAIpQLSccPDL1PzMDJzkNRHQfZ01r7cyCkC8oDC97LMxNY1AkNpKQVA/viewform",
+    "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform"
    ],
    "form_url": "https://form.naver.com/response/8KdmBcTRjYg",
    "grade": "C",
@@ -492053,13 +494279,19 @@
      "id": "nv-5a5ff7ee16",
      "src": "nv",
      "url": "https://blog.naver.com/nuri-ilsang/224533685472"
+    },
+    {
+     "id": "nv-c872632ac7",
+     "src": "nv",
+     "url": "https://blog.naver.com/nuri-ilsang/224535444052"
     }
    ],
    "src": "nv",
    "srcUrls": [
     "https://blog.naver.com/nuri-ilsang/224531234160",
     "https://blog.naver.com/nuri-ilsang/224532954264",
-    "https://blog.naver.com/nuri-ilsang/224533685472"
+    "https://blog.naver.com/nuri-ilsang/224533685472",
+    "https://blog.naver.com/nuri-ilsang/224535444052"
    ],
    "start": null,
    "status": "merged",
@@ -504242,7 +506474,8 @@
    "excluded": "dk-ce4a65c03b",
    "firstSeen": "2026-12-27",
    "formLinks": [
-    "https://form.naver.com/response/12Gs1ftPefJ"
+    "https://form.naver.com/response/12Gs1ftPefJ",
+    "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb"
    ],
    "form_url": "https://form.naver.com/response/12Gs1ftPefJ",
    "grade": "C",
@@ -556329,7 +558562,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -556408,7 +558641,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -556481,7 +558714,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -556627,7 +558860,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -556700,7 +558933,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -556773,7 +559006,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -556846,7 +559079,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -556919,7 +559152,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557138,7 +559371,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -557211,7 +559444,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557357,7 +559590,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557503,7 +559736,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557576,7 +559809,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557649,7 +559882,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557722,7 +559955,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557793,7 +560026,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -557866,7 +560099,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -557939,7 +560172,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558231,7 +560464,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558304,7 +560537,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558450,7 +560683,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-19",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558596,7 +560829,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558669,7 +560902,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558742,7 +560975,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558815,7 +561048,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -558961,7 +561194,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -559034,7 +561267,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-27",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -559107,7 +561340,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -559324,7 +561557,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -559470,7 +561703,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -559543,7 +561776,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -559614,7 +561847,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -559687,7 +561920,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -559833,7 +562066,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -559979,7 +562212,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -560125,7 +562358,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -560198,7 +562431,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -560342,7 +562575,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -560415,7 +562648,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -560488,7 +562721,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -560561,7 +562794,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -560713,7 +562946,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -560859,7 +563092,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -560932,7 +563165,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -561005,7 +563238,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-19",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -561078,7 +563311,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -561151,7 +563384,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -561224,7 +563457,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -561370,7 +563603,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -561520,7 +563753,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -561593,7 +563826,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -561739,7 +563972,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -561812,7 +564045,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -561958,7 +564191,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-28",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -562104,7 +564337,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "source_row",
@@ -562323,7 +564556,7 @@
    "kind": "체험단",
    "lastSeen": "2026-12-27",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": null,
@@ -562469,7 +564702,7 @@
    "kind": "기타",
    "lastSeen": "2026-12-29",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "partial_match",
@@ -562538,7 +564771,7 @@
    "kind": "기타",
    "lastSeen": "2026-12-20",
    "last_checked_at": "2026-12-28",
-   "linkChecked": "2026-12-28",
+   "linkChecked": "2026-12-29",
    "linkFail": 0,
    "linkStatus": "ok",
    "link_evidence": "official_notice",
@@ -617974,6 +620207,6 @@
   }
  },
  "meta": {
-  "updated": "2026-12-29T16:38:55+09:00"
+  "updated": "2026-12-29T17:32:59+09:00"
  }
 }
