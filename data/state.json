@@ -447,6 +447,7 @@
   "nv-1d59eb9bf2": "nv-2505545128",
   "nv-1d62de7e0d": "nv-01013c8081",
   "nv-1d6ce53607": "nv-090d66fa15",
+  "nv-1da2ff8770": "nv-0edd126e74",
   "nv-1e2f0e10bd": "nv-3aa76abd2f",
   "nv-1e73b418d8": "nv-599860d459",
   "nv-1eb94d8e99": "nv-0a58d2d730",
@@ -609,6 +610,7 @@
   "nv-3c0cfbca45": "nv-db0226984a",
   "nv-3c29dc9288": "nv-1ce9191bd3",
   "nv-3c6dafba61": "dk-99438dc39b",
+  "nv-3c7013503b": "nv-f40a344845",
   "nv-3d063258c6": "nv-076b374704",
   "nv-3d5203b296": "nv-6dcfae7c61",
   "nv-3d723760cc": "nv-08c6b38ddf",
@@ -1080,6 +1082,7 @@
   "nv-87e696c583": "nv-7a74a5c88f",
   "nv-880972ddb5": "nv-0a58d2d730",
   "nv-885bd5729a": "dk-52e1511c3a",
+  "nv-886a3eea4a": "nv-49a478960a",
   "nv-88ae80d304": "nv-4f290ea526",
   "nv-890273eaea": "nv-19d69f114c",
   "nv-894c1606c3": "nv-1e7256f70f",
@@ -1621,6 +1624,7 @@
   "nv-d6d9fcb7b1": "nv-5aee012814",
   "nv-d71bb35810": "nv-73b640a450",
   "nv-d73bc35c64": "nv-ae8da14775",
+  "nv-d76d3aeb38": "nv-454043a5f6",
   "nv-d77e3b7e14": "nv-b70b12d895",
   "nv-d7b203ace5": "nv-b68b312572",
   "nv-d82c7f4ffe": "nv-0aa95923c6",
@@ -1729,6 +1733,7 @@
   "nv-e655b14bbe": "nv-50ca41f0e7",
   "nv-e672ef7f2b": "nv-4ffa1c6b4b",
   "nv-e6bada76e5": "nv-6e5b17ffa6",
+  "nv-e718b83ead": "nv-5002580fbd",
   "nv-e738badee8": "nv-5cb4eca7e3",
   "nv-e74271aaa1": "nv-08c6b38ddf",
   "nv-e782bc4599": "nv-cde0f6ab41",
@@ -1852,6 +1857,7 @@
   "nv-f5e3151a88": "nv-40e9ace36e",
   "nv-f5e4c890e2": "nv-0143356e70",
   "nv-f602ee52f5": "nv-998acf8291",
+  "nv-f6045a6d4a": "dk-8fedfdc3e7",
   "nv-f63e187743": "nv-090d66fa15",
   "nv-f646b08f6a": "nv-29158f1c43",
   "nv-f66653f0ed": "nv-1dcb7a0057",
@@ -2220,7 +2226,9 @@
    "13459": "ck-385b6fee6c",
    "13460": "ck-fe89c2b097",
    "13461": "ck-aeced72b9e",
-   "13475": "ck-aeb8bbaa16"
+   "13475": "ck-aeb8bbaa16",
+   "13484": "ck-5e8ff07840",
+   "13486": "skip:유료 조건: 결제"
   }
  },
  "ddalkakPages": {
@@ -6423,18 +6431,18 @@
   "https://vo.la/O5a6KCv": "https://m.blog.naver.com/ok_hira/224442524892"
  },
  "fails": {
-  "busan": 6,
+  "busan": 7,
   "contestkorea": 0,
   "danawa": 0,
   "ddalkak": 0,
   "eventhouse": 0,
   "eventhouse_search": 0,
-  "events_kr": 67,
+  "events_kr": 68,
   "gangnam": 1,
   "gonggongevent": 0,
-  "korissue": 112,
-  "korissue_orgs": 112,
-  "mohw": 1,
+  "korissue": 113,
+  "korissue_orgs": 113,
+  "mohw": 0,
   "mrblog": 0,
   "naver": 0,
   "reviewnote": 0,
@@ -6443,7 +6451,7 @@
   "touredu": 0,
   "wevity": 0,
   "yuvent": 0,
-  "zzalzzal": 376
+  "zzalzzal": 377
  },
  "korissue": {
   "parents": {
@@ -13631,8 +13639,8 @@
  },
  "lastOk": {
   "busan": "2026-12-30T04:46:02+09:00",
-  "contestkorea": "2026-12-30T08:26:06+09:00",
-  "danawa": "2026-12-30T08:26:06+09:00",
+  "contestkorea": "2026-12-30T10:56:40+09:00",
+  "danawa": "2026-12-30T10:56:40+09:00",
   "ddalkak": "2026-12-30T08:26:06+09:00",
   "eventhouse": "2026-12-30T10:19:25+09:00",
   "eventhouse_search": "2026-12-30T08:26:06+09:00",
@@ -13640,9 +13648,9 @@
   "gonggongevent": "2026-12-30T08:26:06+09:00",
   "korissue": "2026-12-19T04:00:24+09:00",
   "korissue_orgs": "2026-12-19T04:00:24+09:00",
-  "mohw": "2026-12-30T08:26:06+09:00",
+  "mohw": "2026-12-30T10:56:40+09:00",
   "mrblog": "2026-12-30T08:26:06+09:00",
-  "naver": "2026-12-30T08:26:06+09:00",
+  "naver": "2026-12-30T10:56:40+09:00",
   "reviewnote": "2026-12-30T08:26:06+09:00",
   "rss_feeds": "2026-12-30T06:19:36+09:00",
   "sbs": "2026-12-30T08:26:06+09:00",
@@ -13653,8 +13661,8 @@
  },
  "lastRun": {
   "busan": "2026-12-30T04:46:02+09:00",
-  "contestkorea": "2026-12-30T08:26:06+09:00",
-  "danawa": "2026-12-30T08:26:06+09:00",
+  "contestkorea": "2026-12-30T10:56:40+09:00",
+  "danawa": "2026-12-30T10:56:40+09:00",
   "ddalkak": "2026-12-30T08:26:06+09:00",
   "eventhouse": "2026-12-30T10:19:25+09:00",
   "eventhouse_search": "2026-12-30T08:26:06+09:00",
@@ -13662,13 +13670,13 @@
   "gonggongevent": "2026-12-30T08:26:06+09:00",
   "korissue": "2026-12-19T04:00:24+09:00",
   "korissue_orgs": "2026-12-19T04:00:24+09:00",
-  "mohw": "2026-12-30T08:26:06+09:00",
+  "mohw": "2026-12-30T10:56:40+09:00",
   "mrblog": "2026-12-30T08:26:06+09:00",
-  "naver": "2026-12-30T08:26:06+09:00",
+  "naver": "2026-12-30T10:56:40+09:00",
   "reviewnote": "2026-12-30T08:26:06+09:00",
   "rss_feeds": "2026-12-30T06:19:36+09:00",
   "sbs": "2026-12-30T08:26:06+09:00",
-  "telegram": "2026-12-30T08:26:06+09:00",
+  "telegram": "2026-12-30T10:56:40+09:00",
   "touredu": "2026-12-30T08:26:06+09:00",
   "wevity": "2026-12-30T06:19:36+09:00",
   "youtube": "2026-12-30T08:26:06+09:00",
@@ -13677,7 +13685,9 @@
  },
  "lastSkipped": {
   "busan": {},
-  "contestkorea": {},
+  "contestkorea": {
+   "13486": "유료 조건: 결제"
+  },
   "danawa": {},
   "ddalkak": {
    "cw-winter-word-quiz-2612": "마감",
@@ -13789,7 +13799,7 @@
   "mrblog": {},
   "naver": {
    "https://blog.naver.com/apptech72/224535755543": "경품·직통 응모 없음",
-   "https://blog.naver.com/ariche103/224532109287": "요약에 경품·날짜 없음",
+   "https://blog.naver.com/baeksenote/224536355627": "요약에 경품·날짜 없음",
    "https://blog.naver.com/dbsk6614/224532509611": "요약에 경품·날짜 없음",
    "https://blog.naver.com/dddd1122_/224533975777": "요약에 경품·날짜 없음",
    "https://blog.naver.com/eeodlf/224532193795": "마감된 행사",
@@ -13811,10 +13821,10 @@
    "https://blog.naver.com/npsorkr/224534339308": "경품·직통 응모 없음",
    "https://blog.naver.com/sbong2006/224532266644": "요약에 경품·날짜 없음",
    "https://blog.naver.com/soul0126/224532302517": "마감된 행사",
-   "https://blog.naver.com/sujjung7/224531972491": "마감된 행사",
+   "https://blog.naver.com/sunone2019/224536223871": "기간·경품·참여 방법 모두 확인 안 됨",
    "https://blog.naver.com/tlsah1869/224532300866": "마감된 행사",
    "https://blog.naver.com/tlsah1869/224533348904": "마감된 행사",
-   "https://blog.naver.com/wkdgustns32/224533914363": "마감된 행사",
+   "https://blog.naver.com/wkdgustns32/224533914363": "기간·경품·참여 방법 모두 확인 안 됨",
    "https://blog.naver.com/zzz880410/224532367428": "요약에 경품·날짜 없음",
    "https://lwmm.tistory.com/232": "마감된 행사",
    "https://lwmm.tistory.com/236": "기간·경품·참여 방법 모두 확인 안 됨"
@@ -13936,7 +13946,7 @@
   }
  },
  "naver": {
-  "calls": 1144,
+  "calls": 1430,
   "date": "2026-12-30"
  },
  "shortlinks": {
@@ -15776,6 +15786,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSctKBIztwTsZkHBuWb0kacnb4ADhdlFBbm159uMiaeAOfUQiA/viewform?usp=send_form"
   },
+  "https://forms.gle/C1mCjnLbWRzVzyC99": {
+   "at": "2026-12-30",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSf0QjKOTxscWMfBH2DB-VhvJxV41jx1WrIyTgM02_Rh-A9ymw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSf0QjKOTxscWMfBH2DB-VhvJxV41jx1WrIyTgM02_Rh-A9ymw/viewform?usp=send_form"
+  },
   "https://forms.gle/C3RRPSsGw9hJhU9A9": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSeY5Nhf10Mxiz7xuP53YZUABAV_KnwZQMs-iR8Cvqbrar7xgA/viewform",
@@ -16249,6 +16265,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSeiLSyw_ekBlRl9kgBv4eLe--ZAAqJrzoG9NvY4d6E0LZBNjQ/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSeiLSyw_ekBlRl9kgBv4eLe--ZAAqJrzoG9NvY4d6E0LZBNjQ/viewform?usp=send_form"
+  },
+  "https://forms.gle/FzdPQFK4gUvVa9ka6": {
+   "at": "2026-12-30",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSe2P4zl9OqaH1zfKhlSA-1B4zbKOx6tnnX1tSxwPpUlLxHL0g/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSe2P4zl9OqaH1zfKhlSA-1B4zbKOx6tnnX1tSxwPpUlLxHL0g/viewform?usp=send_form"
   },
   "https://forms.gle/FztkSJtgT1fHHAgx5": {
    "at": "2026-12-05",
@@ -18272,6 +18294,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfJ2v426EsxKHYMxyns3etdp8x7lA068EAmRFfXrt8X7y9Kbg/viewform?usp=send_form"
   },
+  "https://forms.gle/WRafLu4qFvGccEA46": {
+   "at": "2026-12-30",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfGxXj7xvg-X3qy8iseuKVndCjTYoYc8_Z9mAgYjqpuck9rBw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfGxXj7xvg-X3qy8iseuKVndCjTYoYc8_Z9mAgYjqpuck9rBw/viewform?usp=send_form"
+  },
   "https://forms.gle/WRc1YcA5UjKEgPGX7": {
    "at": "2026-12-10",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSefUb8RiH4O7WE_tQjEE3C0U1FMewI0XJneIosMFDNeCA19IQ/viewform",
@@ -19988,6 +20016,12 @@
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSeXlQa5xjEdykHFbcdF_TM3SQTvLHWNQ3AOhPjgjOKDDdWiXA/viewform?usp=send_form"
   },
+  "https://forms.gle/j8uCX42i2gvn3Nx4A": {
+   "at": "2026-12-30",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfc_EhSqDsDiKFDEKPAjvkmEQGWolmFeFZWI_5EyiMEm3eKCg/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfc_EhSqDsDiKFDEKPAjvkmEQGWolmFeFZWI_5EyiMEm3eKCg/viewform?usp=send_form"
+  },
   "https://forms.gle/jG7hbzTAXwQ8G1BH6": {
    "at": "2026-12-05",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSe-MgZfsXUhQau-p7WOi6jjk_8FXh4PWShNs_P2JI17_DrM1A/viewform",
@@ -20437,6 +20471,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSfsn0I2MeREeVDyfNAPZfgJ3t4LfAiRYUsZPiDKwb1yLUtyhg/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSfsn0I2MeREeVDyfNAPZfgJ3t4LfAiRYUsZPiDKwb1yLUtyhg/viewform?usp=send_form"
+  },
+  "https://forms.gle/nFxxid4xsdXSA2zr7": {
+   "at": "2026-12-30",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLSfF5b7KameZFV9fktMTHQeggq_5nSGUO5dffc8_mHFIAbel5A/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLSfF5b7KameZFV9fktMTHQeggq_5nSGUO5dffc8_mHFIAbel5A/viewform?usp=send_form"
   },
   "https://forms.gle/nHw6ncZir1gux3Vh8": {
    "at": "2026-12-05",
