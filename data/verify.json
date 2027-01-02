@@ -45486,6 +45486,20 @@
    "verification_reason": "폼 내용이 이벤트와 일치하지 않음",
    "verification_status": "unverified"
   },
+  "nv-5d8aadc7ba": {
+   "candidate_url": null,
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLScaN9BqykK6sDx2K0cOQ3lAgJIdCEgQllbFJnXi99iQswXPbw/viewform",
+   "last_checked_at": "2027-01-02",
+   "link_evidence": "official_notice",
+   "original_url": "https://collable.co/videos/14014186",
+   "verification_code": "official_form",
+   "verification_evidence_url": "https://collable.co/videos/14014186",
+   "verification_grade": "A",
+   "verification_reason": "공식 공지에서 폼으로 직접 연결 (폼 내용은 약관·로그인으로 확인 불가)",
+   "verification_status": "verified"
+  },
   "nv-5d93e75438": {
    "candidate_url": null,
    "destination_checked": false,
@@ -55104,6 +55118,20 @@
    "verification_reason": "응답이 마감된 폼",
    "verification_status": "unverified"
   },
+  "nv-9ed5bc7056": {
+   "candidate_url": "https://form.naver.com/response/FOk75FlxEeG",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2027-01-02",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://form.naver.com/response/FOk75FlxEeG",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
+  },
   "nv-9f0bc61432": {
    "candidate_url": null,
    "destination_checked": false,
@@ -59877,6 +59905,20 @@
    "verification_grade": "A",
    "verification_reason": "공식 공지에서 폼으로 직접 연결",
    "verification_status": "verified"
+  },
+  "nv-c2975af85b": {
+   "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLScVw8E-eOHMOmO_gvuCE_vRtmyA-HigJ_s-74PTYvXKMIWCuA/viewform",
+   "destination_checked": false,
+   "entry_type": "form",
+   "entry_url": null,
+   "last_checked_at": "2027-01-02",
+   "link_evidence": "partial_match",
+   "original_url": null,
+   "verification_code": "form_partial",
+   "verification_evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLScVw8E-eOHMOmO_gvuCE_vRtmyA-HigJ_s-74PTYvXKMIWCuA/viewform",
+   "verification_grade": "B",
+   "verification_reason": "폼 내용이 이벤트와 일부 일치",
+   "verification_status": "needs_review"
   },
   "nv-c2aa96c62c": {
    "candidate_url": "https://docs.google.com/forms/d/e/1FAIpQLSfIoR1MaI9wT_WqzfQYXMVVICDqkjUAnzOwig-mc4BMBQTe4w/viewform",
@@ -167238,6 +167280,12 @@
   ]
  },
  "short": {
+  "https://bit.ly/3RRAaBP": {
+   "at": "2027-01-02",
+   "final": null,
+   "status": "not_form",
+   "to": "https://getrael.co.kr/product/detail.html?product_no=934&utm_source=youtube&utm_medium=influencer&utm_campaign=260608_heavytalker_GETRAEL&utm_id=heavytalker&utm_term=260608_heavytalker_Collection"
+  },
   "https://bit.ly/3VMJMjG": {
    "at": "2026-12-03",
    "final": "https://docs.google.com/forms/d/e/1FAIpQLScWeJyyz0kDcTxhgk_NyKa7poQVR38N6FHofbyQr_DwBB1aqQ/viewform",
@@ -168341,6 +168389,12 @@
    "final": "https://docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform",
    "status": "form",
    "to": "https://docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform?usp=send_form"
+  },
+  "https://forms.gle/KMBt37mQgHz6oWF47": {
+   "at": "2027-01-02",
+   "final": "https://docs.google.com/forms/d/e/1FAIpQLScaN9BqykK6sDx2K0cOQ3lAgJIdCEgQllbFJnXi99iQswXPbw/viewform",
+   "status": "form",
+   "to": "https://docs.google.com/forms/d/e/1FAIpQLScaN9BqykK6sDx2K0cOQ3lAgJIdCEgQllbFJnXi99iQswXPbw/viewform?usp=send_form"
   },
   "https://forms.gle/KN7XJiwnMJHJiSdv6": {
    "at": "2026-12-27",
@@ -171648,6 +171702,10 @@
    "at": "2026-12-14",
    "status": "error"
   },
+  "https://computer.cnu.ac.kr/computer/notice/bachelor.do?mode=view&articleNo=200258": {
+   "at": "2027-01-02",
+   "status": "not_found"
+  },
   "https://coolenjoy.net/bbs/38/6928676": {
    "at": "2026-12-28",
    "status": "error"
@@ -172998,6 +173056,10 @@
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScaHf_nXrDx8PqxwPOiMhlhuaSNGjnINPb0I9PB8eno4uF2vA/viewform": {
    "at": "2026-11-18",
+   "status": "forbidden"
+  },
+  "https://docs.google.com/forms/d/e/1FAIpQLScaN9BqykK6sDx2K0cOQ3lAgJIdCEgQllbFJnXi99iQswXPbw/viewform": {
+   "at": "2027-01-02",
    "status": "forbidden"
   },
   "https://docs.google.com/forms/d/e/1FAIpQLScb0YJxBUPfwuxxY-EyWfQufdOdRxSq8g5UaQ_UjYtXyhb2-Q/viewform": {
