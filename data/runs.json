@@ -1,191 +1,5 @@
 [
  {
-  "active": 4691,
-  "added": 0,
-  "archive": {
-   "alias_pruned": 0,
-   "archived": 0,
-   "files": 0,
-   "shortlinks_pruned": 0,
-   "verify_pruned": 0
-  },
-  "at": "2026-12-14T05:00:42+09:00",
-  "broken": 0,
-  "dates": 0,
-  "elec": 78,
-  "form": {
-   "direct": 0,
-   "eh_checked": 0,
-   "eh_found": 0,
-   "page_err": 0,
-   "page_found": 0,
-   "pages": 0,
-   "short_ok": 0
-  },
-  "formDedupe": 0,
-  "info": {
-   "capped": 0,
-   "excluded": 0,
-   "restored": 0
-  },
-  "links": {
-   "checked": 60,
-   "dead": 0,
-   "error": 0,
-   "ok": 60,
-   "skip": 0
-  },
-  "merged": 0,
-  "notices": {
-   "due": 0,
-   "failed": 0,
-   "fetched": 0,
-   "ok": 0,
-   "pruned": 0,
-   "sec": 0.0,
-   "skipped_budget": 0
-  },
-  "originals": 0,
-  "prizeFill": {
-   "left": 1883,
-   "page": 0,
-   "page_err": 0,
-   "pages": 0,
-   "text": 0,
-   "title": 0,
-   "truncated": {
-    "checked": 0,
-    "err": 0,
-    "restored": 0
-   }
-  },
-  "proof": 496,
-  "pruned": 0,
-  "quality": {
-   "excluded": 0,
-   "flagged": 175,
-   "merged": 0
-  },
-  "rejected": 0,
-  "requests": 103,
-  "restricted": {
-   "restricted": 1734,
-   "review": 72
-  },
-  "sec": 330.2,
-  "seeded": 0,
-  "shifted": {
-   "ended": 0,
-   "realigned": 0
-  },
-  "sources": {
-   "busan": {
-    "error": "ReadTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Read timed out. (read timeout=20)",
-    "status": "error",
-    "trace": "/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Read timed out. (read timeout=20)\n"
-   },
-   "contestkorea": {
-    "status": "wait"
-   },
-   "danawa": {
-    "status": "wait"
-   },
-   "ddalkak": {
-    "status": "wait"
-   },
-   "eventhouse": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.eventhouse.kr/sites/instagram.php?p=1&page=10",
-    "status": "error",
-    "trace": "^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/aggregators.py\", line 142, in _eh_rows\n    d = f.doc(url, encoding=\"utf-8\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.eventhouse.kr/sites/instagram.php?p=1&page=10\n"
-   },
-   "eventhouse_search": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.eventhouse.kr/sites/index.php?mgift=4&smode=1&mgid=1&page=1",
-    "status": "error",
-    "trace": "^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/aggregators.py\", line 142, in _eh_rows\n    d = f.doc(url, encoding=\"utf-8\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.eventhouse.kr/sites/index.php?mgift=4&smode=1&mgid=1&page=1\n"
-   },
-   "events_kr": {
-    "listed": 200,
-    "merged": 0,
-    "new": 0,
-    "requests": 10,
-    "sec": 10.3,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "gangnam": {
-    "status": "off"
-   },
-   "gonggongevent": {
-    "status": "wait"
-   },
-   "korissue": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
-    "status": "error",
-    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
-   },
-   "korissue_orgs": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1297&keyword=%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9E%90%EC%9E%AC%EB%8B%A8",
-    "status": "error",
-    "trace": "word={parents[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=1297&keyword=%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9E%90%EC%9E%AC%EB%8B%A8\n"
-   },
-   "mohw": {
-    "listed": 12,
-    "merged": 0,
-    "new": 0,
-    "requests": 1,
-    "sec": 2.7,
-    "skipped": 0,
-    "status": "ok"
-   },
-   "mrblog": {
-    "status": "wait"
-   },
-   "naver": {
-    "status": "wait"
-   },
-   "reviewnote": {
-    "status": "wait"
-   },
-   "rss_feeds": {
-    "status": "wait"
-   },
-   "sbs": {
-    "status": "wait"
-   },
-   "telegram": {
-    "status": "wait"
-   },
-   "touredu": {
-    "status": "wait"
-   },
-   "wevity": {
-    "status": "wait"
-   },
-   "youtube": {
-    "status": "wait"
-   },
-   "yuvent": {
-    "status": "wait"
-   },
-   "zzalzzal": {
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://zzalzzalboard.xyz/api/events",
-    "status": "error",
-    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/tikkeul/tikkeul/collector/pipeline.py\", line 570, in main\n    r = fn(f, state, sc)\n        ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/extra.py\", line 158, in zzalzzal\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://zzalzzalboard.xyz/api/events\n"
-   }
-  },
-  "total": 7164,
-  "verify": {
-   "checked": 230,
-   "due": 230,
-   "failed": 0,
-   "no_request": 165,
-   "rendered": 25,
-   "requests": 65,
-   "stale_ended": 0
-  },
-  "viaLeft": 528
- },
- {
   "active": 4712,
   "added": 21,
   "archive": {
@@ -62654,6 +62468,233 @@
    "no_request": 0,
    "rendered": 0,
    "requests": 0
+  },
+  "viaLeft": 1994
+ },
+ {
+  "active": 6661,
+  "added": 13,
+  "archive": {
+   "alias_pruned": 0,
+   "archived": 0,
+   "files": 0,
+   "shortlinks_pruned": 0,
+   "verify_pruned": 0
+  },
+  "at": "2027-01-02T19:39:12+09:00",
+  "broken": 0,
+  "dates": 0,
+  "elec": 69,
+  "form": {
+   "direct": 0,
+   "eh_checked": 0,
+   "eh_found": 0,
+   "page_err": 0,
+   "page_found": 0,
+   "pages": 0,
+   "short_ok": 1
+  },
+  "formDedupe": 0,
+  "info": {
+   "capped": 0,
+   "excluded": 0,
+   "restored": 0
+  },
+  "links": {
+   "checked": 60,
+   "dead": 0,
+   "error": 1,
+   "ok": 38,
+   "skip": 606
+  },
+  "merged": 204,
+  "notices": {
+   "due": 0,
+   "failed": 0,
+   "fetched": 0,
+   "ok": 0,
+   "pruned": 0,
+   "sec": 0.0,
+   "skipped_budget": 0
+  },
+  "originals": 0,
+  "prizeFill": {
+   "left": 4066,
+   "page": 0,
+   "page_err": 0,
+   "pages": 0,
+   "text": 0,
+   "title": 0,
+   "truncated": {
+    "checked": 0,
+    "err": 0,
+    "restored": 0
+   }
+  },
+  "proof": 711,
+  "pruned": 1,
+  "quality": {
+   "excluded": 0,
+   "flagged": 502,
+   "merged": 0
+  },
+  "rejected": 0,
+  "requests": 163,
+  "restricted": {
+   "restricted": 1079,
+   "review": 103
+  },
+  "sec": 384.8,
+  "seeded": 0,
+  "shifted": {
+   "ended": 1,
+   "realigned": 1
+  },
+  "sources": {
+   "busan": {
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /minwon/eventresult (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f3022d3c2f0>, 'Connection to www.busan.go.kr timed out. (connect timeout=20)'))",
+    "status": "error",
+    "trace": "kages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /minwon/eventresult (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f3022d3c2f0>, 'Connection to www.busan.go.kr timed out. (connect timeout=20)'))\n"
+   },
+   "contestkorea": {
+    "status": "wait"
+   },
+   "danawa": {
+    "status": "wait"
+   },
+   "ddalkak": {
+    "listed": 45,
+    "merged": 43,
+    "new": 1,
+    "requests": 8,
+    "sec": 8.6,
+    "skipped": 1,
+    "status": "ok"
+   },
+   "eventhouse": {
+    "listed": 2795,
+    "merged": 0,
+    "new": 0,
+    "requests": 75,
+    "sec": 80.0,
+    "skipped": 2251,
+    "status": "ok"
+   },
+   "eventhouse_search": {
+    "listed": 29,
+    "merged": 0,
+    "new": 0,
+    "requests": 19,
+    "sec": 20.5,
+    "skipped": 29,
+    "status": "ok"
+   },
+   "events_kr": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://events.kr/?page=1",
+    "status": "error",
+    "trace": "5))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/events_kr.py\", line 22, in list_ids\n    d = f.doc(f\"{BASE}?page={page}\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://events.kr/?page=1\n"
+   },
+   "gangnam": {
+    "status": "off"
+   },
+   "gonggongevent": {
+    "listed": 60,
+    "merged": 11,
+    "new": 0,
+    "requests": 3,
+    "sec": 3.9,
+    "skipped": 49,
+    "status": "ok"
+   },
+   "korissue": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1",
+    "status": "error",
+    "trace": "keul/tikkeul/collector/sources/aggregators.py\", line 335, in korissue\n    listed += _kor_page(f.doc(f\"{KOR}?option={opt}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?option=1\n"
+   },
+   "korissue_orgs": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=31769&keyword=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%EA%B2%BD%EC%A0%9C%EC%9E%90..",
+    "status": "error",
+    "trace": "s[pid]['kw']}\"), state, events, skipped, seen)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/common.py\", line 84, in doc\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://korissue.mycafe24.com/?parent=31769&keyword=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%EA%B2%BD%EC%A0%9C%EC%9E%90..\n"
+   },
+   "mohw": {
+    "status": "wait"
+   },
+   "mrblog": {
+    "listed": 28,
+    "merged": 22,
+    "new": 3,
+    "requests": 1,
+    "sec": 2.0,
+    "skipped": 3,
+    "status": "ok"
+   },
+   "naver": {
+    "status": "wait"
+   },
+   "reviewnote": {
+    "listed": 87,
+    "merged": 77,
+    "new": 3,
+    "requests": 1,
+    "sec": 0.7,
+    "skipped": 7,
+    "status": "ok"
+   },
+   "rss_feeds": {
+    "status": "wait"
+   },
+   "sbs": {
+    "listed": 16,
+    "merged": 5,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.1,
+    "skipped": 11,
+    "status": "ok"
+   },
+   "telegram": {
+    "status": "wait"
+   },
+   "touredu": {
+    "listed": 0,
+    "merged": 0,
+    "new": 0,
+    "requests": 1,
+    "sec": 1.7,
+    "skipped": 0,
+    "status": "ok"
+   },
+   "wevity": {
+    "status": "wait"
+   },
+   "youtube": {
+    "reason": "YT_API_KEY 없음",
+    "status": "unconfigured"
+   },
+   "yuvent": {
+    "listed": 60,
+    "merged": 46,
+    "new": 6,
+    "requests": 3,
+    "sec": 4.3,
+    "skipped": 8,
+    "status": "ok"
+   },
+   "zzalzzal": {
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://zzalzzalboard.xyz/api/events",
+    "status": "error",
+    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/tikkeul/tikkeul/collector/pipeline.py\", line 570, in main\n    r = fn(f, state, sc)\n        ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/tikkeul/tikkeul/collector/sources/extra.py\", line 158, in zzalzzal\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://zzalzzalboard.xyz/api/events\n"
+   }
+  },
+  "total": 10336,
+  "verify": {
+   "checked": 12,
+   "due": 12,
+   "failed": 0,
+   "no_request": 5,
+   "rendered": 4,
+   "requests": 7,
+   "stale_ended": 0
   },
   "viaLeft": 1994
  }
